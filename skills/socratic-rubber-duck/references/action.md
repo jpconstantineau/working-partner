@@ -26,7 +26,7 @@
 
 **Work Breakdown Structure** (`work-breakdown-structure`). Break the agreed scope into deliverables. Check coverage and overlaps before estimating work packages.
 
-**Critical path method.** Identify dependencies, durations and work that can overlap. Trace the longest dependent sequence and check which delay would change the finish date. Mark estimates as such.
+**Critical path method** (`critical-path-method`). Identify dependencies, durations and work that can overlap. Trace the longest dependent sequence and check which delay would change the finish date. Mark estimates as such.
 
 “What has to be in someone else's hands before they can start?”
 

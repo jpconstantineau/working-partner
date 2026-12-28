@@ -189,6 +189,7 @@ folder name, or give the Duck the situation in your own words.
 | [`weighted-decision-matrix`](skills/weighted-decision-matrix/SKILL.md) | Can we score these venues with cost twice as important as travel time and see if the ranking holds? |
 | [`pugh-matrix`](skills/pugh-matrix/SKILL.md) | Compare each design to our current one as better, similar or worse. We lack numbers. |
 | [`work-breakdown-structure`](skills/work-breakdown-structure/SKILL.md) | We need a complete hierarchy of deliverables for the move before we estimate anything. |
+| [`critical-path-method`](skills/critical-path-method/SKILL.md) | A takes two days. B and C take three and four after A. D takes one after both. Which slips delay delivery? |
 
 ## Add a skill
 

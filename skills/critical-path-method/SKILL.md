@@ -1,0 +1,20 @@
+---
+name: critical-path-method
+description: "Calculate the earliest project finish, critical paths and schedule float from activity durations and dependencies. Use to test which slips affect a deadline."
+---
+
+# Critical Path Method
+
+Use the details already given. In conversation, ask one focused question at a time and wait. When the Duck calls, continue its working note, keep the method unnamed and preserve the user’s decisions.
+
+## Validate the network
+
+List activities, durations in a common unit and immediate predecessors. Check for missing tasks and cycles. State assumptions about calendars, resource availability and dependency types. For simple finish-to-start links with no lag, use elapsed time starting at zero.
+
+## Calculate the schedule
+
+1. Work forward in dependency order. Earliest start is the largest predecessor finish, or zero for roots. Add duration for earliest finish.
+2. Use the largest terminal finish as the project finish. Work backward. Latest finish is the smallest successor latest start, or project finish for terminal activities. Subtract duration for latest start.
+3. Total float equals latest start minus earliest start. Trace every continuous zero-float path from start to finish. Report ties.
+
+Show the activity table, earliest finish and slack against any requested deadline separately. Recalculate a proposed slip and check for a new controlling path. Flag shared resources that prevent parallel work. With missing durations give conditional paths or request the estimate that matters.
