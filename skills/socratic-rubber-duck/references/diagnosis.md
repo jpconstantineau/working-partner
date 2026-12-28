@@ -38,7 +38,7 @@ If everything can wait, ask which item would matter most a month from now. Take 
 
 ## The evidence fits several stories
 
-**Abductive reasoning.** Find a competing explanation for the same facts. Identify one observation the explanations predict differently. Keep the best fit provisional until checked.
+**Abductive reasoning** (`abductive-reasoning`). Find a competing explanation for the same facts. Identify one observation the explanations predict differently. Keep the best fit provisional until checked.
 
 “If the request was never seen, what trace would differ from a request seen but deferred?”
 
