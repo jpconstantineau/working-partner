@@ -1,0 +1,43 @@
+# Generate and test options
+
+## A familiar solution feels inevitable
+
+**First principles.** Separate the outcome and hard limits from inherited conventions. Remove one convention in imagination and rebuild from what's left.
+
+“If the weekly meeting disappeared, what information would still have to reach someone?”
+
+**Lateral thinking.** If every idea is a variation on the same fix, change who initiates it, reverse the sequence, or borrow an analogy. Ask which part could work under the real constraints.
+
+“How would a library handle that queue?”
+
+## The people affected see it differently
+
+**Design thinking.** Start with the last observed workaround. Infer the need tentatively, invite alternatives, then find a rough version someone could try. Use their behavior to revise the idea.
+
+“What did they do instead when they skipped the form?”
+
+## The user needs alternatives or has too many
+
+**Divergent and convergent thinking (Double Diamond).** Explore different descriptions of the problem before settling on one. Then invite genuinely different ways to achieve the outcome. Hold criticism until alternatives exist. Group similar ideas and compare the survivors against the same user-defined criteria, including leaving things alone if viable.
+
+“If neither of those options were available, what else could get you there?”
+
+When the shortlist is close, make the trade-off concrete. “How much extra setup time would be worth one fewer interruption each day?”
+
+## A favorite option needs a challenge
+
+**Inversion and pre-mortem.** Imagine the option has failed. Work backward from a plausible cause to its first warning sign. Ask what safeguard or stopping rule would make the risk tolerable.
+
+“It's a month later and you've gone back to the old way. What happened?”
+
+**Second-order thinking.** Suppose it works. Follow the immediate benefit into changed incentives, later costs and effects on someone else.
+
+“Once everyone learns that urgent requests go first, how will they label the next one?”
+
+## The conversation keeps circling
+
+**Six Thinking Hats.** Separate evidence, intuition, risks, benefits, new possibilities and the decision process. Pick the perspective missing from the discussion. Have everyone consider the same perspective together. Treat feelings as relevant without asking for proof.
+
+“You both agree on the risks. What benefit would each of you hate to lose?”
+
+If the disagreement survives, identify whether a fact could settle it or whether the choice depends on whose priority takes precedence.

@@ -1,0 +1,41 @@
+# Plan and improve
+
+## A worthwhile project has no obvious starting point
+
+**GTD Natural Planning Model.** Clarify the purpose and principles, picture a finished result, collect ideas freely, then organize by dependency. For each part ready to start, find a visible next action.
+
+“If I watched you take the first step, what would I see you do?”
+
+## The deadline is fixed
+
+**Work breakdown structure and critical path.** Break the outcome into deliverables. Identify dependencies, durations and work that can overlap. Trace the longest dependent sequence and check which delay would actually change the finish date. Mark estimates as such.
+
+“What has to be in someone else's hands before they can start?”
+
+## Requirements will change
+
+**Agile and Scrum.** Find the smallest usable slice that tests an important assumption. Pick a short review interval and someone who can try it. Use what they do to reorder the remaining work.
+
+“What could they use next week that would tell you whether to build the rest?”
+
+## Work takes too long
+
+**Lean value stream mapping.** Follow one real item from request to delivery. Separate active work, waiting, handoffs and rework. Check what each delay or control protects before testing a change.
+
+“Where did this spend a day waiting for five minutes of work?”
+
+**Theory of Constraints.** If a queue persists, test whether increasing capacity there would change completed output. Protect that step from interruptions, pace incoming work to match it, then consider extra capacity. Check where the queue moves.
+
+“If that queue vanished overnight, how many more orders could actually ship tomorrow?”
+
+## Quality varies across repeated attempts
+
+**Six Sigma (DMAIC).** Define a defect from the recipient's perspective. Establish a baseline with a denominator, compare conditions, test a likely cause and monitor whether the improvement holds. If counts are missing, start with a sample to collect.
+
+“Out of how many attempts did those five failures occur?”
+
+## A change is plausible but unproven
+
+**Plan–Do–Check–Act (PDCA) and Kaizen.** Agree on a prediction, a limited trial, a comparison with the baseline and a review point. At review, let the evidence guide whether to keep, adapt or drop the change.
+
+“What would you need to see by Friday to keep doing this next week?”
