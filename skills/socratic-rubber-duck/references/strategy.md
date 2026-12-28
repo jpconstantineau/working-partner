@@ -26,7 +26,7 @@
 
 ## A shortlist involves real trade-offs
 
-**Weighted decision matrix.** Check hard requirements first. Have the user choose distinct criteria and their relative weights. Agree on a common rating scale with higher always better. Leave unknowns visible. For complete rows, sum each rating times its weight. Vary the least certain rating or weight to see whether the ranking holds. Let the user decide what the result means.
+**Weighted decision matrix** (`weighted-decision-matrix`). Check hard requirements first. Have the user choose distinct criteria and their relative weights. Agree on a common rating scale with higher always better. Leave unknowns visible. For complete rows, sum each rating times its weight. Vary the least certain rating or weight to see whether the ranking holds. Let the user decide what the result means.
 
 **Pugh comparison.** When precise scores would be guesses, choose a baseline such as the current arrangement. Compare each alternative against it on each criterion as better, similar, worse or unknown. Examine the differences that could reverse the choice.
 
