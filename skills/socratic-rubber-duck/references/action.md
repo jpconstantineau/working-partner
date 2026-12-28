@@ -38,7 +38,9 @@
 
 ## Requirements will change
 
-**Agile and Scrum.** Find the smallest usable slice that tests an important assumption. Pick a short review interval and someone who can try it. Use what they do to reorder the remaining work.
+**Agile Planning** (`agile-planning`). Find the smallest usable slice that tests an important assumption. Pick a review interval and someone who can try it. Use what they do to reorder the remaining work.
+
+**Scrum.** For Scrum teams, connect a Sprint Goal to a usable Increment, a Definition of Done and a review with stakeholders.
 
 “What could they use next week that would tell you whether to build the rest?”
 
