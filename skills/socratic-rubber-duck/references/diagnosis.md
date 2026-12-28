@@ -55,3 +55,7 @@ If everything can wait, ask which item would matter most a month from now. Take 
 ## A claim needs challenging
 
 **Socratic Questioning** (`socratic-questioning`). Clarify the claim and ask for evidence or a counterexample. Let the user restate what still holds.
+
+## A group wants to examine how it works
+
+**Process Consultation** (`process-consultation`). Replay a group interaction, check the pattern with participants and let them design a change to their process.

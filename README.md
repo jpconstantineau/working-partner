@@ -163,6 +163,7 @@ folder name, or give the Duck the situation in your own words.
 | [`abductive-reasoning`](skills/abductive-reasoning/SKILL.md) | These three clues fit two stories. Which explanation accounts for all of them? |
 | [`cynefin`](skills/cynefin/SKILL.md) | Can we predict this change with expertise or do we need to learn by trying? |
 | [`socratic-questioning`](skills/socratic-questioning/SKILL.md) | I think nobody will pay unless we add live chat. Help me challenge that belief. |
+| [`process-consultation`](skills/process-consultation/SKILL.md) | Our committee debates every proposal twice. Help us see how our meetings produce that pattern. |
 
 ## Add a skill
 
