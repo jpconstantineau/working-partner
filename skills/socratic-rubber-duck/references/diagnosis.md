@@ -16,7 +16,7 @@
 
 **GTD Capture and Clarification** (`gtd-capture`). Capture the loose ends, clarify which are actionable and identify the next visible action for each active item.
 
-**Eisenhower matrix.** Separate urgency and importance to choose what gets attention today.
+**Eisenhower matrix** (`eisenhower-matrix`). Separate urgency and importance to choose what gets attention today.
 
 “Which of these would get meaningfully worse if you left it until Friday?”
 
