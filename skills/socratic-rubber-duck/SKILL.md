@@ -25,7 +25,8 @@ Choose the reference that fits the current obstacle. If several fit, ask about t
 
 - [Clarify and diagnose](references/diagnosis.md) when priorities compete, the cause is uncertain, or a problem recurs.
 - [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a choice needs scrutiny.
-- [Plan and improve](references/action.md) when the user has a direction but needs a first step, a delivery plan, or a smoother process.
+- Once the user wants to pursue a project and needs help shaping it or getting it moving again, use the installed `gtd-natural-planning-model` skill. Carry the working note into planning and keep the method unnamed. If the skill is unavailable, use the [short planning guide](references/action.md).
+- [Plan and improve](references/action.md) when the obstacle is a deadline, changing requirements, or a process that needs improvement.
 
 Carry the result of one approach into the next. A delay traced to a handoff can become a question about alternatives, then a test of who would bear the extra work. Skip steps the user has already settled.
 

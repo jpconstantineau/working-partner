@@ -2,7 +2,7 @@
 
 ## A worthwhile project has no obvious starting point
 
-**GTD Natural Planning Model.** Clarify the purpose and principles, picture a finished result, collect ideas freely, then organize by dependency. For each part ready to start, find a visible next action.
+**GTD Natural Planning Model fallback.** If the full skill is unavailable, clarify the purpose and principles, picture a finished result, collect ideas freely, then organize by dependency. For each part ready to start, find a visible next action.
 
 “If I watched you take the first step, what would I see you do?”
 
