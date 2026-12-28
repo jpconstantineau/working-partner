@@ -36,7 +36,9 @@
 
 ## The user needs alternatives or has too many
 
-**Divergent and convergent thinking (Double Diamond).** Explore different descriptions of the problem before settling on one. Then invite genuinely different ways to achieve the outcome. Hold criticism until alternatives exist. Group similar ideas and compare the survivors against the same user-defined criteria, including leaving things alone if viable.
+**Double Diamond** (`double-diamond`). Explore different descriptions of the problem before settling on one. Then develop alternatives and test which to deliver.
+
+**Divergent and convergent thinking.** For a settled question, invite genuinely different ways to achieve the outcome. Hold criticism until alternatives exist. Compare survivors against the same criteria.
 
 “If neither of those options were available, what else could get you there?”
 
