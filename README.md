@@ -9,7 +9,7 @@ want to use the skills. Install the Duck with its companion skills to
 give it access to the full coaching, diagnostic and planning guides.
 
 ```sh
-npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck humble-inquiry sfbc grow-model issue-tree systems-thinking fishbone five-whys gtd-natural-planning-model
+npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck appreciative-inquiry humble-inquiry sfbc grow-model issue-tree systems-thinking fishbone five-whys gtd-natural-planning-model
 ```
 
 Keep just one name after `--skill` to install it on its own. Follow the
@@ -37,6 +37,14 @@ The Duck also includes guides for [breaking down a problem](skills/socratic-rubb
 [weighing strategic choices](skills/socratic-rubber-duck/references/strategy.md)
 and [organizing the work](skills/socratic-rubber-duck/references/action.md).
 These come with the Duck and need no separate installation.
+
+## [Appreciative Inquiry](skills/appreciative-inquiry/SKILL.md)
+
+Use `$appreciative-inquiry` to study a high point, imagine it becoming
+routine and design a practice that the people involved can sustain.
+
+> Our best volunteer night ran smoothly even with a full house.
+> How could we make that experience normal without burning anyone out?
 
 ## [Humble Inquiry](skills/humble-inquiry/SKILL.md)
 

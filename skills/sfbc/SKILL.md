@@ -1,6 +1,6 @@
 ---
 name: sfbc
-description: Guide Solution-Focused Brief Coaching (SFBC). Use when someone asks for solution-focused coaching, wants to build on what already works, or needs help spotting a small improvement after feeling stuck.
+description: Guide Solution-Focused Brief Coaching (SFBC). Use when someone wants a small sign of progress or a manageable next experiment after feeling stuck.
 ---
 
 # Solution-Focused Brief Coaching

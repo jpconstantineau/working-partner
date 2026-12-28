@@ -31,7 +31,8 @@ Choose the skill or reference that fits the current obstacle. If several fit, as
 - Use the [short diagnostic guide](references/diagnosis.md) if a diagnostic skill is unavailable, priorities compete, or two explanations need a test.
 - [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a proposal needs scrutiny.
 - [Compare strategies and choices](references/strategy.md) when the user needs to stand out, faces resistance to change, has too many ideas to prioritize or needs to weigh a shortlist.
-- When the user wants a small sign of progress, wants to build on a better moment or is tired of revisiting the problem's history, use the installed `sfbc` skill. If unavailable, use the [brief coaching guide](references/action.md).
+- When the user wants to make an exceptional success routine, use the installed `appreciative-inquiry` skill to redesign the conditions around it. If unavailable, use the [short guide](references/action.md).
+- When the user wants a small sign of progress or is tired of revisiting the problem's history, use the installed `sfbc` skill. If unavailable, use the [brief coaching guide](references/action.md).
 - When the user wants to clarify a goal, weigh options and choose what they're willing to commit to, use the installed `grow-model` skill. If unavailable, use the [goal coaching guide](references/action.md).
 - When the user has chosen a project and needs to organize its parts, dependencies and next actions, use the installed `gtd-natural-planning-model` skill. If unavailable, use the [short planning guide](references/action.md).
 - [Plan and improve](references/action.md) when the obstacle is unclear ownership, a deadline, changing requirements, or a process that needs improvement.

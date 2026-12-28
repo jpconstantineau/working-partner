@@ -1,5 +1,9 @@
 # Plan and improve
 
+## Make a high point routine
+
+**Appreciative Inquiry fallback.** Reconstruct one success. Imagine it becoming ordinary, identify what made it possible, and design a repeatable trial without relying on heroic effort. Ask how those affected could judge and sustain it.
+
 ## The user needs a small sign of progress
 
 **SFBC fallback.** If the full skill is unavailable, ask what a slightly better day would look like. Look for a time part of that already happened or what helps them manage now. Let them choose something to notice or repeat, without requiring a commitment.
