@@ -50,7 +50,7 @@
 
 “Where did this spend a day waiting for five minutes of work?”
 
-**Theory of Constraints.** If a queue persists, test whether increasing capacity there would change completed output. Protect that step from interruptions, pace incoming work to match it, then consider extra capacity. Check where the queue moves.
+**Theory of Constraints** (`theory-of-constraints`). If a queue persists, test whether increasing capacity there would change completed output. Protect that step from interruptions, pace incoming work to match it, then consider extra capacity. Check where the queue moves.
 
 “If that queue vanished overnight, how many more orders could actually ship tomorrow?”
 

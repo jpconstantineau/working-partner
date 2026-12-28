@@ -195,6 +195,7 @@ folder name, or give the Duck the situation in your own words.
 | [`scrum`](skills/scrum/SKILL.md) | We’re in Sprint Planning. Help us agree on a Sprint Goal and what will count as Done. |
 | [`value-stream-mapping`](skills/value-stream-mapping/SKILL.md) | Trace one claim from filing to payment and show active minutes versus days spent waiting. |
 | [`lean-thinking`](skills/lean-thinking/SKILL.md) | We produce reports in batches that nobody requests. How could real demand drive what we make? |
+| [`theory-of-constraints`](skills/theory-of-constraints/SKILL.md) | Would another packing station let us ship more orders, or is a different step limiting total output? |
 
 ## Add a skill
 
