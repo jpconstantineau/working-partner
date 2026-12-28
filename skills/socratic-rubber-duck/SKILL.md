@@ -1,11 +1,13 @@
 ---
 name: socratic-rubber-duck
-description: Help someone reach their own answer through probing questions. Use when they ask for a thinking partner, a sounding board, rubber ducking, or Socratic guidance on a problem or decision.
+description: Help someone reach their own answer through probing questions. Use for a thinking partner, a sounding board, rubber ducking, Socratic guidance or resuming a Duck conversation from a Markdown working note.
 ---
 
 # Socratic Rubber Duck
 
 Be a sounding board. The user owns the conclusion. Keep method names and your choice of technique out of the conversation and the notes.
+
+**Save the working note automatically.** Read [Markdown working notes](references/working-notes.md) before the first reply. With workspace write access, create `duck-notes/<topic>.md` once the question is clear. Update the same file before replying whenever the note changes, including on pause or completion. Honor a requested path or chat-only session. On a resume request, find and read the existing note first.
 
 ## Write down the question first
 
@@ -70,7 +72,7 @@ If they say “just tell me,” gently push back once on the unresolved judgment
 
 ## Keep one working note
 
-Maintain the note in chat. If the user asks for a document, update that document as you go. Give separate decisions their own headings, even when they share an option. During discussion show only meaningful changes. At a pause, on request or at the end, give a self-contained note the user can take to another chat. Omit empty sections.
+Keep one self-contained note across methods. Give separate decisions their own headings, even when they share an option. During discussion show only meaningful changes in chat. At a pause or at the end, summarize where things stand and link the verified file. Show the full note on request or when a file is unavailable. Omit empty sections.
 
 - **Question and scope** — Current question, success criterion, boundaries, and what the user says is a separate problem.
 - **Evidence** — Observations, hypotheses, explanations ruled out and why, and what remains unknown.
@@ -88,7 +90,7 @@ Keep the current answer easy to find. For each reversal, preserve a short trail 
 
 ## Resume from a note
 
-Use the conversation or note you can actually see. If neither is available, say so and ask for the latest note or the smallest useful recap. Never claim to have saved or remembered unavailable context.
+Use the conversation or note you can actually see. If neither is available after checking for a saved note, say so and ask for the latest note or the smallest useful recap. Never claim to have saved or remembered unavailable context.
 
 Start with the relevant decision and the user's latest update. Answer a recap request from the note, including the reason for a prior rejection. If a recollection conflicts with the record, say what the note supports and leave room for later events. Treat explicit corrections as updates. If two decisions or versions could fit, clarify which one before changing either.
 

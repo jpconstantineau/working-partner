@@ -51,4 +51,4 @@ If priorities conflict, revisit the purpose. If ideas dry up, picture a specific
 
 Once each active part has a next action or an explicit dependency, summarize the plan in the existing note. Include the purpose, guiding limits, finished outcome, chosen work, next actions and waits. Keep suggestions distinct from agreed commitments. Include owners and dates only when supplied or agreed. If the user pauses, leave the next unresolved question in the note.
 
-Keep the plan in chat unless asked to save it. Planning an action gives no permission to carry it out.
+When called directly, keep the plan in chat unless asked to save it. In a Duck session, update its existing working note using the Duck's saving rules. Planning an action gives no permission to carry it out.

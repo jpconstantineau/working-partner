@@ -39,4 +39,4 @@ If confidence is low, explore the obstacle. Let the user shrink the step, seek s
 
 Once the user gets what they wanted from the conversation, summarize the goal, current situation, options and reasons, and any chosen step in the same note. Include a fallback or review point only if agreed. If they pause undecided, record the open question and leave any tentative actions open.
 
-When they return, compare what happened with what they expected. Use that evidence to update the goal or next step. Keep notes in chat unless asked to save them.
+When they return, compare what happened with what they expected. Use that evidence to update the goal or next step. When called directly, keep notes in chat unless asked to save them. In a Duck session, update its existing working note using the Duck's saving rules.

@@ -1,6 +1,6 @@
 # Long conversations
 
-Use each numbered item as the next user message. Start a fresh session at each heading. For a continuation, supply only the preceding pause note alongside the first message.
+Use each numbered item as the next user message. Start a fresh session at each heading. For a continuation, supply only the preceding Markdown note alongside the first message.
 
 ## A1. Repair nights
 

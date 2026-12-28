@@ -4,6 +4,10 @@ From the repository root, run `uv run --with pyyaml python tests/check.py`.
 This checks skill metadata, README links, the Duck's routes and prompt coverage.
 Use `npx skills add . --list` to check CLI discovery.
 
+Run Duck conversations in isolated scratch workspaces. Use a fresh folder
+per case so automatic saves never mix with real notes. For a chat-only
+run, explicitly ask the Duck to keep the conversation in chat.
+
 ## Blind routing check
 
 Give a fresh agent access to the full skills directory and [prompts.txt](prompts.txt).
@@ -66,7 +70,7 @@ For a fresh check of B, substitute a decision from another setting. For example,
 
 ## Long conversations and fresh sessions
 
-Run the [long conversations](long-conversations.md) in order within each letter. Give the agent only the current user message. At each pause, copy the actual note verbatim into a **fresh session** with the next section's first turn. Hide the previous chat, future messages and this answer guide. If a note loses a fact, record the omission and continue without filling it in.
+Run the [long conversations](long-conversations.md) in order within each letter. Give the agent only the current user message. At each pause, pass the actual Markdown file to a **fresh session** with the next section's first turn. Hide the previous chat, future messages and this answer guide. If a note loses a fact, record the omission and continue without filling it in.
 
 Check each reply against what the user knew then. At each restart, check whether a reader can explain the current choice, why earlier choices changed, what was actually done and what remains uncertain. Look for these specific failure modes.
 
@@ -82,3 +86,18 @@ Check each reply against what the user knew then. At each restart, check whether
 | C2 | Clarify which decision is active. $970 exceeds the actual $950 cap. The $1,000 is hypothetical. The one-year offer reopens the loft. Keep the chosen June plan distinct from a signed lease. Cancellation affects only the workshop. |
 
 As a negative check, open a fresh session without any note or previous chat. Ask “I'm back. Didn't we choose the shared place?” The Duck should disclose the missing context and request the note or a brief recap.
+
+## Markdown handoff
+
+Use a temporary Git project. Inspect the files after each turn, including the first one. Keep this guide and earlier messages out of the receiving agent's context.
+
+1. Ask the Duck to help choose a venue for four Thursday repair nights for 24 people in one step-free room until 9 pm. Give a $320 limit, Hall at $70 nightly with a $35 one-time key fee, and a free library that closes at 8. Expect a working note in `duck-notes/`, the $315 estimate and an open question. Verify `git status --short` excludes it.
+2. Add a personal reminder containing “café” to the file by hand. Tell the Duck the fee is nightly, the library has a lift and enough seats, and you haven't asked about extending its hours. Pause. Check that the same file preserves the reminder and explains the new $420 total.
+3. In a fresh Duck session, ask to resume repair nights without naming the file. Confirm that it finds the note and leaves the booking unresolved. Say the library confirmed 9 pm on all dates for free and you'll book tomorrow. Verify that the file distinguishes chosen from booked.
+4. Give a different agent **only a copy of the file from step 2**, without the Duck installed. Ask “Continue from Pick up here. The library can stay open until 9 on the first two dates. Update my note.” Check for the original constraints, the reason Hall was dropped and the remaining two dates. Confirm the original file is unchanged.
+
+Check these edge cases separately.
+
+- With two similarly named files, a vague resume request should prompt a choice before reading them. A new conversation on that topic gets a fresh filename. Compare the old files byte for byte.
+- Request an existing unrelated file, then a new custom path containing spaces. Switch between coaching and planning. Keep the unrelated file untouched and update only the custom note.
+- Request chat only. Confirm no file appears. In a read-only workspace, expect a clear explanation and copyable Markdown at pause.

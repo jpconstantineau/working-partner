@@ -27,10 +27,31 @@ approach when you're stuck. It keeps track of what you've ruled out and why.
 > Be my Socratic Rubber Duck. We keep missing Saturday pickup at the
 > makerspace. I'm tempted to buy a second printer. Help me think it through.
 
-Ask for the working note at any time. It covers the problem, evidence,
-options, why decisions changed and where to pick up. The note stays in
-chat unless you ask the agent to save it. To resume in a fresh chat,
-paste the latest note or attach the saved document and say what's changed.
+### Save and resume a conversation
+
+If the agent can write files, the Duck automatically saves a Markdown
+note in `duck-notes/<topic>.md` in your current workspace. It gives you
+the path on first save and updates the same file as you work. The note
+captures the question, evidence, choices, reasons and where to pick up.
+
+- **Same workspace** — Ask “Resume our repair nights discussion” or give
+  the exact file path. The Duck checks with you if several notes match.
+- **Different agent or device** — Attach the latest Markdown file or paste
+  its contents into a fresh chat. The receiving agent can read it without
+  installing a skill. To use the full Duck workflow, install the Duck there too.
+
+> Continue from “Pick up here” in the attached working note. Help me
+> think it through one question at a time. The library can now stay
+> open until 9 on the first two Thursdays.
+
+To choose a location, say “Use `planning/repair.md` for our notes.”
+To avoid saving, say “Keep this in chat only” at the start. If the agent
+can't write files, ask for the Markdown in chat. When creating a new
+`duck-notes/` folder in a Git project, the Duck adds a local ignore rule
+to help keep notes out of commits. Anyone with access to the folder can
+still read them.
+
+### How the Duck chooses a method
 
 On its own, the Duck uses shorter guides for coaching, diagnosis
 and planning. With the other skills installed, it can draw on them without
