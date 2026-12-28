@@ -32,7 +32,7 @@
 
 ## Everyone thinks someone else owns the work
 
-**RACI.** Pick one deliverable. Identify who does the work, the one person answerable for the result, whose input is needed beforehand and who needs an update afterward. Flag gaps and conflicting assignments. Keep proposed roles tentative until confirmed.
+**RACI** (`raci`). Pick one deliverable. Identify who does the work, the one person answerable for the result, whose input is needed beforehand and who needs an update afterward. Flag gaps and conflicting assignments. Keep proposed roles tentative until confirmed.
 
 “Who can say the handoff is complete?”
 
