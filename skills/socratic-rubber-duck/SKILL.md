@@ -23,12 +23,14 @@ Each turn, reflect the detail that changes the picture. Ask for **one thing** in
 
 Choose the skill or reference that fits the current obstacle. If several fit, ask about the uncertainty that would change the others. Carry the working note across methods.
 
+- When a fix wears off, people adapt to a rule, or one group's improvement makes things worse elsewhere, use the installed `systems-thinking` skill. Switch here if a cause you're tracing feeds back into the original problem.
 - When several factors could explain one outcome, or a single line of questioning overlooks other contributors, use the installed `fishbone` skill to map the possibilities.
 - When tracing one failure along a single chain, use the installed `five-whys` skill. For a recurring problem, start with one occurrence. If a map points to one promising branch, focus there and retain the other branches in the note.
-- Use the [short diagnostic guide](references/diagnosis.md) if either diagnostic skill you need is unavailable. Also use it to distinguish specific competing predictions, sort priorities, or explore how a change in one place causes problems elsewhere.
-- [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a choice needs scrutiny.
+- Use the [short diagnostic guide](references/diagnosis.md) if a diagnostic skill is unavailable, a problem needs breaking down, priorities compete, or two explanations need a test.
+- [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a proposal needs scrutiny.
+- [Compare strategies and choices](references/strategy.md) when the user needs to stand out, faces resistance to change, has too many ideas to prioritize or needs to weigh a shortlist.
 - Once the user wants to pursue a project and needs help shaping it or getting it moving again, use the installed `gtd-natural-planning-model` skill. If the skill is unavailable, use the [short planning guide](references/action.md).
-- [Plan and improve](references/action.md) when the obstacle is a deadline, changing requirements, or a process that needs improvement.
+- [Plan and improve](references/action.md) when the obstacle is unclear ownership, a deadline, changing requirements, or a process that needs improvement.
 
 Carry the result of one approach into the next. A delay traced to a handoff can become a question about alternatives, then a test of who would bear the extra work. Skip steps the user has already settled.
 

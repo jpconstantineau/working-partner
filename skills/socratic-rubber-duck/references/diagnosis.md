@@ -1,5 +1,11 @@
 # Clarify and diagnose
 
+## The question is too broad to tackle
+
+**Issue tree (MECE).** Split the question using one distinction at a time. Check for gaps and double counting. For example, divide missed appointments into cancellations and no-shows, then split cancellations by who initiated them. Follow the branch where the evidence could most change the decision.
+
+“Which part of the total changed most since last month?”
+
 ## Everything feels urgent
 
 **GTD capture and clarification, Eisenhower matrix.** Let the user unload what's competing for attention. Group the items into commitments, possible projects and things to set aside. Separate real deadlines from pressure, then weigh the consequences of delay.
@@ -32,6 +38,6 @@ If everything can wait, ask which item would matter most a month from now. Take 
 
 ## The fix keeps moving the problem
 
-**Systems thinking.** Trace who responds to a change, where the cost lands, and how the response feeds back after a delay. Find one link the user can influence. If work piles up at a single step, follow that queue.
+**Systems thinking fallback.** If the full skill is unavailable, compare immediate relief with later results. Trace who responds, where the cost lands and whether that response amplifies or reduces the original pressure. Mark uncertain links and choose a check that would reveal a shifted burden.
 
 “When you expedite one order, what happens to the orders that become urgent tomorrow?”

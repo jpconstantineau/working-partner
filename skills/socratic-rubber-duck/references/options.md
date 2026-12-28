@@ -1,5 +1,23 @@
 # Generate and test options
 
+## A complaint leaves no room for ideas
+
+**How Might We.** Preserve the real constraint and identify who needs what. Reframe the complaint as an invitation with room for several solutions. Let the user correct the goal.
+
+“How could customers get through setup without adding another support shift?”
+
+**Reverse brainstorming.** When positive prompts stall, invite ways to make the experience worse. Pick a recognizable failure and reverse it into a concrete improvement to try.
+
+“If we wanted people to give up halfway through setup, what would we make them do?”
+
+## Every draft looks like the last one
+
+**SCAMPER.** Pick one feature of an existing product or process. Try one change at a time. Substitute, combine, adapt, modify, put it to another use, eliminate or reverse it. Keep the variations that still serve the goal.
+
+“What would happen if participants chose their project before the workshop?”
+
+**Crazy 8s.** If the user edits every idea before it exists, invite a quick round of eight rough sketches or one-line alternatives. Defer judgment. If they stall, offer a contrasting example. Then look for one surprising detail worth developing.
+
 ## A familiar solution feels inevitable
 
 **First principles.** Separate the outcome and hard limits from inherited conventions. Remove one convention in imagination and rebuild from what's left.

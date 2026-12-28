@@ -9,7 +9,7 @@ want to use the skills. Install the Duck with its companion skills to
 give it access to the full diagnostic and planning guides.
 
 ```sh
-npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck fishbone five-whys gtd-natural-planning-model
+npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck systems-thinking fishbone five-whys gtd-natural-planning-model
 ```
 
 Keep just one name after `--skill` to install it on its own. Follow the
@@ -31,6 +31,25 @@ options, and next step. The note stays in chat unless you ask the agent
 to save it. On its own, the Duck uses shorter guides for diagnosis and
 planning. With the other skills installed, it can draw on them without
 naming the method or asking you to repeat yourself.
+
+The Duck also includes guides for [breaking down a problem](skills/socratic-rubber-duck/references/diagnosis.md),
+[brainstorming alternatives](skills/socratic-rubber-duck/references/options.md),
+[weighing strategic choices](skills/socratic-rubber-duck/references/strategy.md)
+and [organizing the work](skills/socratic-rubber-duck/references/action.md).
+These come with the Duck and need no separate installation.
+
+## [Systems Thinking](skills/systems-thinking/SKILL.md)
+
+Use `$systems-thinking` in Codex to explore a pattern over time, especially
+when a fix wears off or one team's improvement creates work for another.
+
+> Our help desk closes tickets faster since we started rewarding same-day
+> closure. Customers wait longer for a fix and the queue is growing again.
+> Help me understand what's going on.
+
+The agent maps how decisions affect each other, marks uncertain links
+and looks for delayed effects. It helps you pick a [place to intervene](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/)
+and check whether the change improves the overall outcome.
 
 ## [Fishbone (Ishikawa) diagram](skills/fishbone/SKILL.md)
 
