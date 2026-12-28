@@ -16,7 +16,7 @@
 
 “What would happen if participants chose their project before the workshop?”
 
-**Crazy 8s.** If the user edits every idea before it exists, invite a quick round of eight rough sketches or one-line alternatives. Defer judgment. If they stall, offer a contrasting example. Then look for one surprising detail worth developing.
+**Crazy 8s** (`crazy-eights`). If the user edits every idea before it exists, invite a quick round of eight rough sketches or one-line alternatives. Defer judgment. If they stall, offer a contrasting example. Then look for one surprising detail worth developing.
 
 ## A familiar solution feels inevitable
 
