@@ -23,8 +23,9 @@ Each turn, reflect the detail that changes the picture. Ask for **one thing** in
 
 Choose the skill or reference that fits the current obstacle. If several fit, ask about the uncertainty that would change the others. Carry the working note across methods.
 
-- When the user wants to understand why a specific failure happened, use the installed `five-whys` skill. For a recurring problem, start with one occurrence. If the skill is unavailable, use the [short diagnostic guide](references/diagnosis.md).
-- [Clarify and diagnose](references/diagnosis.md) when priorities compete, several explanations fit, or changes in one place cause problems elsewhere. Switch here if tracing a single cause stalls.
+- When several factors could explain one outcome, or a single line of questioning overlooks other contributors, use the installed `fishbone` skill to map the possibilities.
+- When tracing one failure along a single chain, use the installed `five-whys` skill. For a recurring problem, start with one occurrence. If a map points to one promising branch, focus there and retain the other branches in the note.
+- Use the [short diagnostic guide](references/diagnosis.md) if either diagnostic skill you need is unavailable. Also use it to distinguish specific competing predictions, sort priorities, or explore how a change in one place causes problems elsewhere.
 - [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a choice needs scrutiny.
 - Once the user wants to pursue a project and needs help shaping it or getting it moving again, use the installed `gtd-natural-planning-model` skill. If the skill is unavailable, use the [short planning guide](references/action.md).
 - [Plan and improve](references/action.md) when the obstacle is a deadline, changing requirements, or a process that needs improvement.

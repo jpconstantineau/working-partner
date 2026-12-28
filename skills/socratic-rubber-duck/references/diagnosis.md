@@ -20,7 +20,7 @@ If everything can wait, ask which item would matter most a month from now. Take 
 
 “What was the last step that went as expected?”
 
-**Fishbone (Ishikawa).** When the story blames a single person or several factors changed, branch into inputs, tools, working conditions, instructions and handoffs. Compare a successful case before narrowing.
+**Fishbone fallback.** If the full skill is unavailable, put one observed effect at the end of an arrow. Group possible causes on branches such as inputs, tools, working conditions and handoffs. Compare a successful case before narrowing. Keep untested ideas separate from supported causes.
 
 “When the same person got it right, what was different around them?”
 

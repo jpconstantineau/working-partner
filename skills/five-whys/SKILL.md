@@ -24,7 +24,7 @@ Treat an initial explanation or preferred fix as a hypothesis. Start at the firs
 Adapt when the answer changes the investigation.
 
 - **Blame or a vague label.** Translate “someone was careless” into the specific action or omission. Explore what the person could see, what made the action reasonable, or which safeguard failed. “How would they have known the address had changed?”
-- **Several causes.** Keep separate branches. Distinguish what triggered the failure from what let it go unnoticed. Follow the branch most likely to change the next decision and keep the others open.
+- **Several causes.** Distinguish what triggered the failure from what let it go unnoticed. If new leads span different parts of the process during a Duck session, return them to the Duck to map together. Otherwise follow the branch most likely to change the next decision and keep the others open.
 - **A guess, a loop or “I don't know.”** Go back to the last supported link. Compare an instance that worked, look for a record, or identify someone who saw that step. If two explanations fit, ask what would differ between them.
 - **Contradictory evidence.** Revise the affected link and any conclusions that depended on it. Keep the discarded explanation and the reason it no longer fits.
 

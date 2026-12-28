@@ -5,11 +5,11 @@ Skills and methods for humans and AI to think, plan, and work together.
 ## Install
 
 Run the [skills CLI](https://skills.sh/docs/cli) in the project where you
-want to use the skills. Install all three to give the Duck access to
-both the root cause analysis and project planning guides.
+want to use the skills. Install the Duck with its companion skills to
+give it access to the full diagnostic and planning guides.
 
 ```sh
-npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck five-whys gtd-natural-planning-model
+npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck fishbone five-whys gtd-natural-planning-model
 ```
 
 Keep just one name after `--skill` to install it on its own. Follow the
@@ -31,6 +31,20 @@ options, and next step. The note stays in chat unless you ask the agent
 to save it. On its own, the Duck uses shorter guides for diagnosis and
 planning. With the other skills installed, it can draw on them without
 naming the method or asking you to repeat yourself.
+
+## [Fishbone (Ishikawa) diagram](skills/fishbone/SKILL.md)
+
+Use a [Fishbone diagram](https://asq.org/quality-resources/fishbone) when
+several factors could explain one outcome. In Codex, call it directly
+with `$fishbone`.
+
+> Six deliveries missed noon yesterday. We changed the loading schedule,
+> the address labels and the routes. Help me map the possible causes.
+
+The agent draws a diagram in chat, groups related causes, and records
+what the evidence supports or rules out. Once a branch looks promising,
+the Duck can use Five Whys to trace it further while keeping the other
+possibilities in your notes.
 
 ## [Five Whys](skills/five-whys/SKILL.md)
 
