@@ -20,7 +20,7 @@
 
 ## A familiar solution feels inevitable
 
-**First principles.** Separate the outcome and hard limits from inherited conventions. Remove one convention in imagination and rebuild from what's left.
+**First principles** (`first-principles`). Separate the outcome and hard limits from inherited conventions. Remove one convention in imagination and rebuild from what's left.
 
 “If the weekly meeting disappeared, what information would still have to reach someone?”
 

@@ -172,6 +172,7 @@ folder name, or give the Duck the situation in your own words.
 | [`reverse-brainstorming`](skills/reverse-brainstorming/SKILL.md) | We’re out of ideas. Can we invent the worst onboarding experience and flip it around? |
 | [`scamper`](skills/scamper/SKILL.md) | Walk me through different ways to modify our existing registration form. |
 | [`crazy-eights`](skills/crazy-eights/SKILL.md) | I keep polishing one layout. Lead me through eight rough sketches in eight minutes. |
+| [`first-principles`](skills/first-principles/SKILL.md) | What would we actually have to preserve if we designed billing from scratch? |
 
 ## Add a skill
 
