@@ -46,7 +46,9 @@ When the shortlist is close, make the trade-off concrete. “How much extra setu
 
 ## A favorite option needs a challenge
 
-**Inversion and pre-mortem.** Imagine the option has failed. Work backward from a plausible cause to its first warning sign. Ask what safeguard or stopping rule would make the risk tolerable.
+**Inversion** (`inversion`). Before choosing a plan, identify what would guarantee the opposite result. Turn those conditions into guardrails.
+
+**Pre-mortem.** Imagine the chosen plan has failed. Trace a plausible cause to its first warning sign and a safeguard.
 
 “It's a month later and you've gone back to the old way. What happened?”
 

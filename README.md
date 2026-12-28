@@ -177,6 +177,7 @@ folder name, or give the Duck the situation in your own words.
 | [`design-thinking`](skills/design-thinking/SKILL.md) | Customers skip our form and email a photo. Help me learn what to prototype and test with them. |
 | [`double-diamond`](skills/double-diamond/SKILL.md) | We need to choose the right problem first, then explore and test competing solutions. |
 | [`divergent-convergent-thinking`](skills/divergent-convergent-thinking/SKILL.md) | Help us expand beyond our two venue ideas, then narrow the list to three. |
+| [`inversion`](skills/inversion/SKILL.md) | Before we make a plan, what would guarantee we lose our volunteers’ trust? |
 
 ## Add a skill
 
