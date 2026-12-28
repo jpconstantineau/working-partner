@@ -22,7 +22,7 @@ If everything can wait, ask which item would matter most a month from now. Take 
 
 ## It's unclear how to proceed
 
-**Cynefin.** Ask what made a similar situation predictable last time. For a familiar case, check whether the usual procedure still fits. For a technical unknown, identify the evidence or expertise that would settle it. Where people's responses shape the outcome, look for a reversible trial. During active disruption, prioritize immediate stabilization and established emergency procedures.
+**Cynefin** (`cynefin`). Ask what made a similar situation predictable last time. For a familiar case, check whether the usual procedure still fits. For a technical unknown, identify the evidence or expertise that would settle it. Where people's responses shape the outcome, look for a reversible trial. During active disruption, prioritize immediate stabilization and established emergency procedures.
 
 “What would you only learn by trying?”
 
