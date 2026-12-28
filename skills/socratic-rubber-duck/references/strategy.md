@@ -14,7 +14,7 @@
 
 ## A change meets resistance
 
-**Force field analysis.** Name the desired change. Identify what helps it happen and what holds it back. Ask the user which pressure matters most and what need it protects. Look for a way to ease resistance before adding pressure.
+**Force field analysis** (`force-field-analysis`). Name the desired change. Identify what helps it happen and what holds it back. Ask the user which pressure matters most and what need it protects. Look for a way to ease resistance before adding pressure.
 
 “What would make the new handoff less risky for the person taking over?”
 
