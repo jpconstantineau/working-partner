@@ -1,0 +1,24 @@
+---
+name: hypothesis-driven-problem-solving
+description: "Design the smallest decisive test of a proposed explanation when more research keeps delaying a decision."
+---
+
+# Hypothesis-Driven Problem Solving
+
+Use the details already given. In conversation, ask one focused question at a time and wait. When the Duck calls, continue its working note, keep the method unnamed and preserve the user’s decisions.
+
+## State a claim worth testing
+
+Name the decision and what the user would do differently if the claim failed. Turn the leading hunch into a prediction about a group, time window and observable outcome. If no hunch exists, offer a provisional one grounded in their evidence and invite correction.
+
+“What would we expect to see even if the delay had nothing to do with cancellations?”
+
+## Design the check
+
+- Choose a credible rival explanation and a case where its prediction differs. Consider selection effects, missing records and other recent changes.
+- Agree on the smallest comparison and a result that would count against the favorite **before** looking at the outcome. Identify the source, effort and stopping point.
+- If a historical comparison cannot establish cause, say what uncertainty remains. A reversible trial may answer the decision at lower cost.
+
+## Decide what follows
+
+Give a compact test plan with prediction, rival, evidence needed and what each result would change. Keep inconclusive results open. If supplied with findings, update the claim and stop when further information is unlikely to affect the decision.

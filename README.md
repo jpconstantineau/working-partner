@@ -9,10 +9,11 @@ want to use the skills. Install the Duck with its companion skills to
 give it access to the full coaching, diagnostic and planning guides.
 
 ```sh
-npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck appreciative-inquiry humble-inquiry sfbc grow-model issue-tree systems-thinking fishbone five-whys gtd-natural-planning-model
+npx skills add jpconstantineau/working-partner --skill '*'
 ```
 
-Keep just one name after `--skill` to install it on its own. Follow the
+Replace `'*'` with one or more skill names to install a subset. For example,
+`--skill socratic-rubber-duck appreciative-inquiry` installs that pair. Follow the
 prompts to select agents, or append `--agent codex claude-code` to target
 Codex and Claude Code. To install from a local checkout, replace
 `jpconstantineau/working-partner` with the path to that checkout.
@@ -150,6 +151,15 @@ organize the work and identify concrete next actions.
 > We have a room and three volunteers, but I'm unsure where to start.
 
 In Codex, you can call it by typing `$gtd-natural-planning-model`.
+
+## More methods
+
+Each method works independently. In Codex type `$` followed by the linked
+folder name, or give the Duck the situation in your own words.
+
+| Skill | Example request |
+| --- | --- |
+| [`hypothesis-driven-problem-solving`](skills/hypothesis-driven-problem-solving/SKILL.md) | We suspect checkout delays cost us renewals. What evidence would change our rollout decision? |
 
 ## Add a skill
 

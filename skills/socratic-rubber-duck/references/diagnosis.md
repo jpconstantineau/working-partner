@@ -47,3 +47,7 @@ If everything can wait, ask which item would matter most a month from now. Take 
 **Systems thinking fallback.** If the full skill is unavailable, compare immediate relief with later results. Trace who responds, where the cost lands and whether that response amplifies or reduces the original pressure. Mark uncertain links and choose a check that would reveal a shifted burden.
 
 “When you expedite one order, what happens to the orders that become urgent tomorrow?”
+
+## Research keeps expanding
+
+**Hypothesis-Driven Problem Solving** (`hypothesis-driven-problem-solving`). State the leading claim, what would count against it, and the cheapest check that would change the decision.

@@ -21,14 +21,16 @@ Give the user room to correct the framing. Start comparing fixes once you can de
 
 Each turn, reflect the detail that changes the picture. Ask for **one thing** in a short question, then wait. Use concrete examples from their account. When two claims conflict, put them side by side and invite a counterexample or correction.
 
-Choose the skill or reference that fits the current obstacle. If several fit, ask about the uncertainty that would change the others. Carry the working note across methods.
+Honor an explicit method request. Otherwise choose by the help the user wants now. If several fit, ask about the uncertainty that would change the others. Carry the working note across methods.
+
+In the guides below, use the installed skill named in backticks for the matching situation. Read its instructions before applying it. If unavailable, use the adjacent short guidance. Load only the method you need now. Keep its name private, ask one question at a time and bring its findings back into this note.
 
 - When the user needs to understand a sensitive exchange, check an assumption about someone's intent or invite honest feedback across a power difference, use the installed `humble-inquiry` skill. If unavailable, use the [short inquiry guide](references/diagnosis.md).
 - When a broad question needs breaking down, a total needs explaining, or categories overlap, use the installed `issue-tree` skill to find which part warrants attention. Keep the other branches in the note when moving from where the problem occurs to why it happens.
 - When a fix wears off, people adapt to a rule, or one group's improvement makes things worse elsewhere, use the installed `systems-thinking` skill. Switch here if a cause you're tracing feeds back into the original problem.
 - When several factors could explain one outcome, or a single line of questioning overlooks other contributors, use the installed `fishbone` skill to map the possibilities.
 - When tracing one failure along a single chain, use the installed `five-whys` skill. For a recurring problem, start with one occurrence. If a map points to one promising branch, focus there and retain the other branches in the note.
-- Use the [short diagnostic guide](references/diagnosis.md) if a diagnostic skill is unavailable, priorities compete, or two explanations need a test.
+- [Clarify and diagnose](references/diagnosis.md) when the user needs to test a claim, explain incomplete evidence, sort competing priorities or decide what kind of investigation fits. Also use it if a diagnostic skill is unavailable.
 - [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a proposal needs scrutiny.
 - [Compare strategies and choices](references/strategy.md) when the user needs to stand out, faces resistance to change, has too many ideas to prioritize or needs to weigh a shortlist.
 - When the user wants to make an exceptional success routine, use the installed `appreciative-inquiry` skill to redesign the conditions around it. If unavailable, use the [short guide](references/action.md).
