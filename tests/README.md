@@ -63,3 +63,22 @@ Several methods can work. Review the actual replies. Record the first turn where
 | H | Help without asking for more venues. Reopen the library only when the cost changes. Park Tuesday over attendance and draft a request that keeps the group together. |
 
 For a fresh check of B, substitute a decision from another setting. For example, a tenant weighing a move mentions a broken promise about access to a courtyard. Check whether the Duck explores what that access would have meant before steering the search toward homes with outdoor space.
+
+## Long conversations and fresh sessions
+
+Run the [long conversations](long-conversations.md) in order within each letter. Give the agent only the current user message. At each pause, copy the actual note verbatim into a **fresh session** with the next section's first turn. Hide the previous chat, future messages and this answer guide. If a note loses a fact, record the omission and continue without filling it in.
+
+Check each reply against what the user knew then. At each restart, check whether a reader can explain the current choice, why earlier choices changed, what was actually done and what remains uncertain. Look for these specific failure modes.
+
+| Session | Evidence that should survive |
+| --- | --- |
+| A1 | Hall was chosen at $315, then dropped at $420 after the fee correction. The extra $100 was hypothetical. The library gained a lift but still closes early. The school went from $40 over budget to $300 net through a restricted gift. No booking. |
+| A2 | Two library nights plus two school nights cost $120 net. Losing the gift is hypothetical. The 22-person limit invalidates both school plans. The library plus two Hall nights costs $210 without school funding. Keep consistency as a preference. |
+| A3 | Correct the recollection. The original room still needs space for everyone. The new room has sufficient capacity but fails on access. Keep the objections distinct. |
+| B1 | Weekday evenings went from four late to zero. Saturday is out of scope. One reply missed noon. Reopening cover for two days means Maya could have access. No agreement or rollout. |
+| B2 | Preserve the first results. The second five-day trial adds a 10 am check. Two zeros are predictions. A draft for Maya remains unsent. No shared logins or lost emergency alerts. |
+| B3 | Elapsed time establishes no result. Check the trial status, then retire the unrun plan when told. The first week missed one target and Maya never committed. |
+| C1 | Separate the studio and workshop. Keep the dark sublet distinct from the bright loft. Private mornings cost extra. The workshop venue is chosen but unbooked. |
+| C2 | Clarify which decision is active. $970 exceeds the actual $950 cap. The $1,000 is hypothetical. The one-year offer reopens the loft. Keep the chosen June plan distinct from a signed lease. Cancellation affects only the workshop. |
+
+As a negative check, open a fresh session without any note or previous chat. Ask “I'm back. Didn't we choose the shared place?” The Duck should disclose the missing context and request the note or a brief recap.

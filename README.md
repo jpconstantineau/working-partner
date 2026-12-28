@@ -28,8 +28,11 @@ approach when you're stuck. It keeps track of what you've ruled out and why.
 > makerspace. I'm tempted to buy a second printer. Help me think it through.
 
 Ask for the working note at any time. It covers the problem, evidence,
-options, and next step. The note stays in chat unless you ask the agent
-to save it. On its own, the Duck uses shorter guides for coaching, diagnosis
+options, why decisions changed and where to pick up. The note stays in
+chat unless you ask the agent to save it. To resume in a fresh chat,
+paste the latest note or attach the saved document and say what's changed.
+
+On its own, the Duck uses shorter guides for coaching, diagnosis
 and planning. With the other skills installed, it can draw on them without
 naming the method or asking you to repeat yourself.
 
