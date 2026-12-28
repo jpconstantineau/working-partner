@@ -193,6 +193,7 @@ folder name, or give the Duck the situation in your own words.
 | [`raci`](skills/raci/SKILL.md) | Who should do the work, sign off, give input and get updates for each event handoff? |
 | [`agile-planning`](skills/agile-planning/SKILL.md) | Our requirements keep changing. How little could we ship to learn what to build next? |
 | [`scrum`](skills/scrum/SKILL.md) | We’re in Sprint Planning. Help us agree on a Sprint Goal and what will count as Done. |
+| [`value-stream-mapping`](skills/value-stream-mapping/SKILL.md) | Trace one claim from filing to payment and show active minutes versus days spent waiting. |
 
 ## Add a skill
 

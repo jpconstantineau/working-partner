@@ -46,7 +46,7 @@
 
 ## Work takes too long
 
-**Lean value stream mapping.** Follow one real item from request to delivery. Separate active work, waiting, handoffs and rework. Check what each delay or control protects before testing a change.
+**Lean value stream mapping** (`value-stream-mapping`). Follow one real item from request to delivery. Separate active work, waiting, handoffs and rework. Check what each delay or control protects before testing a change.
 
 “Where did this spend a day waiting for five minutes of work?”
 
