@@ -58,7 +58,7 @@ When the shortlist is close, make the trade-off concrete. “How much extra setu
 
 ## The conversation keeps circling
 
-**Six Thinking Hats.** Separate evidence, intuition, risks, benefits, new possibilities and the decision process. Pick the perspective missing from the discussion. Have everyone consider the same perspective together. Treat feelings as relevant without asking for proof.
+**Six Thinking Hats** (`six-thinking-hats`). Separate evidence, intuition, risks, benefits, new possibilities and the decision process. Pick the perspective missing from the discussion. Have everyone consider the same perspective together. Treat feelings as relevant without asking for proof.
 
 “You both agree on the risks. What benefit would each of you hate to lose?”
 
