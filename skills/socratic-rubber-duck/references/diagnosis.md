@@ -51,3 +51,7 @@ If everything can wait, ask which item would matter most a month from now. Take 
 ## Research keeps expanding
 
 **Hypothesis-Driven Problem Solving** (`hypothesis-driven-problem-solving`). State the leading claim, what would count against it, and the cheapest check that would change the decision.
+
+## A claim needs challenging
+
+**Socratic Questioning** (`socratic-questioning`). Clarify the claim and ask for evidence or a counterexample. Let the user restate what still holds.

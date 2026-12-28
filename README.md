@@ -162,6 +162,7 @@ folder name, or give the Duck the situation in your own words.
 | [`hypothesis-driven-problem-solving`](skills/hypothesis-driven-problem-solving/SKILL.md) | We suspect checkout delays cost us renewals. What evidence would change our rollout decision? |
 | [`abductive-reasoning`](skills/abductive-reasoning/SKILL.md) | These three clues fit two stories. Which explanation accounts for all of them? |
 | [`cynefin`](skills/cynefin/SKILL.md) | Can we predict this change with expertise or do we need to learn by trying? |
+| [`socratic-questioning`](skills/socratic-questioning/SKILL.md) | I think nobody will pay unless we add live chat. Help me challenge that belief. |
 
 ## Add a skill
 
