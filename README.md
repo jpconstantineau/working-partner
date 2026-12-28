@@ -168,6 +168,7 @@ folder name, or give the Duck the situation in your own words.
 | [`gtd-capture`](skills/gtd-capture/SKILL.md) | I have a brain dump of errands, promises and ideas. Help me turn it into usable lists. |
 | [`eisenhower-matrix`](skills/eisenhower-matrix/SKILL.md) | Everything is being called urgent. Which deadlines are real and what important work should I protect? |
 | [`how-might-we`](skills/how-might-we/SKILL.md) | Our brief says “build a chatbot.” Can we turn that into a useful design question? |
+| [`brainstorming`](skills/brainstorming/SKILL.md) | Let’s collect ways to welcome new hires. Save any ranking for later. |
 
 ## Add a skill
 

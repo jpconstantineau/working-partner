@@ -59,3 +59,7 @@ When the shortlist is close, make the trade-off concrete. “How much extra setu
 “You both agree on the risks. What benefit would each of you hate to lose?”
 
 If the disagreement survives, identify whether a fact could settle it or whether the choice depends on whose priority takes precedence.
+
+## A group wants ideas before judging them
+
+**Brainstorming** (`brainstorming`). Set a short round, capture suggestions in the contributors’ words and invite someone to build on one. Save criticism for later.
