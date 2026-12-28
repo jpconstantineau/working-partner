@@ -20,7 +20,7 @@
 
 ## The list is too long
 
-**Impact and effort matrix.** Define impact against one outcome and effort against the scarce resource. Sort options by high or low impact and effort with the user. Check dependencies before choosing an easy gain. Reserve space for consequential work that takes longer.
+**Impact and effort matrix** (`impact-effort-matrix`). Define impact against one outcome and effort against the scarce resource. Sort options by high or low impact and effort with the user. Check dependencies before choosing an easy gain. Reserve space for consequential work that takes longer.
 
 “Which change would save the most volunteer time for a single afternoon of setup?”
 
