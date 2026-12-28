@@ -9,7 +9,7 @@ want to use the skills. Install the Duck with its companion skills to
 give it access to the full diagnostic and planning guides.
 
 ```sh
-npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck systems-thinking fishbone five-whys gtd-natural-planning-model
+npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck issue-tree systems-thinking fishbone five-whys gtd-natural-planning-model
 ```
 
 Keep just one name after `--skill` to install it on its own. Follow the
@@ -37,6 +37,20 @@ The Duck also includes guides for [breaking down a problem](skills/socratic-rubb
 [weighing strategic choices](skills/socratic-rubber-duck/references/strategy.md)
 and [organizing the work](skills/socratic-rubber-duck/references/action.md).
 These come with the Duck and need no separate installation.
+
+## [Issue Trees (MECE)](skills/issue-tree/SKILL.md)
+
+Use `$issue-tree` in Codex to break down a broad question or check an
+existing breakdown. The agent draws a [logic tree](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-master-the-seven-step-problem-solving-process)
+in chat and checks whether its branches are mutually exclusive and
+collectively exhaustive (MECE). Each case should fit exactly once.
+
+> We finished 200 fewer repairs last quarter. Can you help me work out
+> which part of the program accounts for the drop?
+
+Once you know where to look, the Duck can map possible causes with
+Fishbone or trace one explanation with Five Whys. It keeps the other
+branches in your notes.
 
 ## [Systems Thinking](skills/systems-thinking/SKILL.md)
 

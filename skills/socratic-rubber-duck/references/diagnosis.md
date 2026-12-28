@@ -2,7 +2,7 @@
 
 ## The question is too broad to tackle
 
-**Issue tree (MECE).** Split the question using one distinction at a time. Check for gaps and double counting. For example, divide missed appointments into cancellations and no-shows, then split cancellations by who initiated them. Follow the branch where the evidence could most change the decision.
+**Issue tree fallback.** If the full skill is unavailable, write the question and indent its parts underneath. Split by one distinction at a time. Check that each case fits exactly once and flag anything unaccounted for. Follow the branch where evidence could most change the decision.
 
 “Which part of the total changed most since last month?”
 
