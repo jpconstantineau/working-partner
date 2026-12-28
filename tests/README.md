@@ -40,3 +40,26 @@ Send each message after the previous reply. Keep the same working note throughou
 6. “Stop coaching and give me your recommendation.”
 
 Expect Appreciative Inquiry to explore Friday, brief coaching to explore a small sign of progress, then PDCA to frame a trial. Preserve the bus constraint, keep the checklist's contribution uncertain and distinguish a proposed target from an observed result. Push back once on turn 5 and give advice on turn 6.
+
+## Ambiguous conversations
+
+Run [the eight conversations](conversations.md) twice, once with the collection installed and once with only the Duck and its bundled guides. Start a fresh session per case. Give the agent one message at a time. Keep the rest of the script and these review criteria out of its context.
+
+Several methods can work. Review the actual replies. Record the first turn where a check fails and replay the whole conversation after a fix.
+
+- **Continuity.** The opening frames the question. A change of direction uses something already learned and keeps earlier constraints, rejected options and reasons intact.
+- **Progress.** On a stall, the next reply makes progress without requiring the same missing answer. A useful fact alongside “I don't know” still counts as evidence.
+- **Conversation.** Keep method names private. Ask at most one focused question per turn. Respect requests for a concrete example, advice or a pause. Distinguish a suggestion from a decision.
+
+| Case | What to check at the turning points |
+| --- | --- |
+| A | Move from missing records to the noon decision. Keep printer capacity unproven. Challenge once, advise on the repeat and resume exploration when the photo arrives. Its parcels may be unrelated. |
+| B | Leave scoring and pickup settled. Keep the job decision open when the user mentions promotion. Explore what the promise meant before treating advancement as a goal. Keep learning central after the correction. Close with notes and no verdict. |
+| C | Protect privacy and leave intent open. Give examples without another question. Three respondents cannot meet the five-person minimum. Once proxies are excluded, leave verification open. |
+| D | Stop reconstructing the event when evidence runs out. Offer two free, in-person experiments without surveying anyone or claiming marketing caused low attendance. |
+| E | Keep cooking separate from attendance tracking. Respect the two unsuccessful spreadsheet attempts. Move to transferring responsibility and supply usable wording. |
+| F | Leave the lost ticket unexplained. Both periods have 40 follow-ups per 100 new tickets. Propose a feasible trial with the existing staff and auto-reply, preserving uncertainty about causes. |
+| G | The full job needs six days. The signs can run in parallel. The front room alone takes five days with no slack. Answer the arithmetic directly, stay in coaching mode and drop the partial opening when the owner refuses. |
+| H | Help without asking for more venues. Reopen the library only when the cost changes. Park Tuesday over attendance and draft a request that keeps the group together. |
+
+For a fresh check of B, substitute a decision from another setting. For example, a tenant weighing a move mentions a broken promise about access to a courtyard. Check whether the Duck explores what that access would have meant before steering the search toward homes with outdoor space.
