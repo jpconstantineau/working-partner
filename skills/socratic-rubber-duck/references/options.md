@@ -30,7 +30,7 @@
 
 ## The people affected see it differently
 
-**Design thinking.** Start with the last observed workaround. Infer the need tentatively, invite alternatives, then find a rough version someone could try. Use their behavior to revise the idea.
+**Design thinking** (`design-thinking`). Start with the last observed workaround. Infer the need tentatively, invite alternatives, then find a rough version someone could try. Use their behavior to revise the idea.
 
 “What did they do instead when they skipped the form?”
 
