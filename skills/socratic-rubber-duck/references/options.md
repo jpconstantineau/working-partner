@@ -52,7 +52,7 @@ When the shortlist is close, make the trade-off concrete. “How much extra setu
 
 “It's a month later and you've gone back to the old way. What happened?”
 
-**Second-order thinking.** Suppose it works. Follow the immediate benefit into changed incentives, later costs and effects on someone else.
+**Second-order thinking** (`second-order-thinking`). Suppose it works. Follow the immediate benefit into changed incentives, later costs and effects on someone else.
 
 “Once everyone learns that urgent requests go first, how will they label the next one?”
 
