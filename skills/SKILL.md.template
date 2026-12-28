@@ -1,0 +1,10 @@
+---
+name: meeting-recap
+description: Summarize meeting notes or a transcript when the user asks for a recap, decisions, or follow-up tasks.
+---
+
+# Meeting recap
+
+1. Read the supplied notes or transcript. Ask for them if missing.
+2. Summarize the outcome in one sentence. Separate confirmed decisions from open questions.
+3. List each action item with its owner and due date. Mark missing details as unspecified.
