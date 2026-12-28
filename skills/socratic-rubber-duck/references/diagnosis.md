@@ -1,5 +1,11 @@
 # Clarify and diagnose
 
+## Someone else's perspective is missing
+
+**Humble Inquiry fallback.** If the full skill is unavailable, acknowledge the impact and separate what happened from what the user thinks it meant. Ask about something genuinely unknown. Consider how authority affects what people can say freely. If the user wants wording, offer an invitation they can adapt.
+
+“I moved us to a vote pretty quickly. How did that discussion go from your side?”
+
 ## The question is too broad to tackle
 
 **Issue tree fallback.** If the full skill is unavailable, write the question and indent its parts underneath. Split by one distinction at a time. Check that each case fits exactly once and flag anything unaccounted for. Follow the branch where evidence could most change the decision.
