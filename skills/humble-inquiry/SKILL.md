@@ -32,3 +32,7 @@ For a follow-up, listen for an unexpected detail and invite the person to elabor
 ## Close or change direction
 
 When the user has the clarity or wording they wanted, stop. At a pause or on request, briefly record what happened, the user's interpretation, what remains unknown and any invitation they chose. Keep identifying details to what the user needs. Carry that understanding forward if they ask to explore options or plan an action.
+
+## When speaking up feels risky
+
+If speaking up carries risk, identify power, prior responses and possible consequences. Offer a voluntary channel, explain what remains open and plan how concerns will be handled. Check the response to dissent. Silence gives no evidence of agreement or a team safety score.

@@ -1,6 +1,6 @@
 ---
 name: six-sigma-dmaic
-description: "Reduce measurable defects or variation in a repeatable process. Use to define a defect, establish rates, test causes and monitor a sustained improvement."
+description: "Analyze defect rates and process variation with DMAIC, SPC, control charts and Pareto analysis. Use to define a defect, establish rates, test causes and monitor a sustained improvement."
 ---
 
 # Six Sigma DMAIC
@@ -16,3 +16,11 @@ Use the details already given. In conversation, ask one focused question at a ti
 5. **Control** by agreeing on a measure, owner, review frequency and response to drift.
 
 Show counts alongside rates. Flag small samples, changed definitions and missing data. If measurement is unreliable, finish with a collection plan. Avoid declaring a lasting improvement from a single favorable batch.
+
+## Look for a signal in comparable data
+
+Plot observations in time order for a change, or paired values for an association. Split by meaningful groups and compare like denominators. Check shifts in mix, missing data and alternative causes before inferring a relationship.
+
+For stability, order comparable observations in time. Check definitions, sample sizes and subgrouping. Distinguish measurements from counts, defects from defective units and constant from varying exposure. For a proportion use a p chart with denominators, for defects per varying exposure consider a u chart. Identify the chart and assumptions before computing. Use a suitable baseline. Control limits describe variation, specifications describe requirements. With insufficient data, ask for a time series and avoid declaring control.
+
+Choose the relevant measure and period, group comparable observations and rank categories. Divide running totals by the full total when positive. Flag omissions, overlaps and rare severe effects separately. Never assume an 80/20 split.

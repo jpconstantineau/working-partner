@@ -48,3 +48,58 @@
 48. End coaching now. Give me a reasoned recommendation for how a three-person editing team should handle final approvals.
 49. Use our existing pump as the reference and mark each concept better, equal or worse on each criterion. I can’t justify numerical scores.
 50. Make a grid for each output showing who performs the work, who owns the result, who is consulted and who gets notified.
+51. For regional bike rentals, how do substitutes, new operators, suppliers and customers squeeze margins?
+52. Our new strategy is clear, but reporting lines, leadership style, staff and incentives still pull different ways. Where are we out of sync?
+53. Before we choose a supplier I want to log what I expect, then compare that prediction with what happens in six months.
+54. Residents, operators and council describe three different systems with different purposes. Sketch each worldview, its boundaries and who could stop a change.
+55. The same export fails only on one workstation. Compare it with a working one by location, time and extent to isolate the difference.
+56. A colleague was quiet, so I decided she opposes the plan. Show me how I got from that detail to that conclusion.
+57. Training hasn’t stopped people plugging the cable into the wrong socket. Can we make that mistake impossible or immediately obvious?
+58. Why is the reorg failing? Explore roles, staff needs, power struggles and the symbolic meaning of the old office as different explanations.
+59. I abandon every productivity system after three days. Help me adopt just one organizing habit at a time.
+60. Help me tell my housemate how I feel about the noise, explain my need for rest and make a request they can decline.
+61. I have folders of client notes, hobbies and finished work. Design a filing layout based on what I’ll need them for.
+62. Write feedback about Pat interrupting twice in yesterday’s review, its effect on the meeting and a way to ask what Pat intended.
+63. Before timing anything, can we agree where onboarding starts and ends, who supplies inputs, who receives outputs and what constrains us?
+64. My head is full. Prompt me about things I may have forgotten, and just write them down for now.
+65. Our in-progress limit is four. Two items are blocked, two are active and a rush order just arrived. Can we pull it in?
+66. Reconstruct yesterday’s near miss from timestamps and show which checks should have caught it before the handoff.
+67. We keep saying we need another developer. Can you challenge the way we’ve defined the problem and compare other ways of seeing it?
+68. Centralizing protects consistency and local control preserves responsiveness. Can we design a third model that preserves both?
+69. Our board needs the recommendation first. Restructure my long memo into a headline answer, grouped reasons and the evidence under each.
+70. Help me make a rapid daily log and decide which unfinished entries to migrate to next month.
+71. I want to write, but every time I sit down my self-doubt gets in the way. Help me imagine success and plan for that moment.
+72. Can we map our subscriber service from the customer offer and channels through partners, revenue and delivery costs?
+73. My supplier wants a minimum order I can't accept. Find what each side needs, fair trades and my best fallback if talks fail.
+74. I’m absolutely certain I can lead this even though I’ve never tried. Help me check whether my confidence is justified.
+75. Attendance rose, so we claim teaching improved. Expose the hidden rule connecting that evidence to our claim and the strongest rebuttal.
+76. A case must be rigid in transit but flexible during loading. How could we resolve the physical contradiction without settling for a midpoint?
+77. The festival plan is going stale by the hour. Help us update our read of events, choose a response and watch what changes next.
+78. I already play piano. My left hand falls behind at transitions. Design short repetitions with specific feedback and a way to test improvement in a new piece.
+79. Compare the extra benefit of a new van with keeping the old one for two years, including what else that cash could do.
+80. Our strategy is to buy a new platform. Help us decide who to serve, how we’ll win and what we’ll deliberately pass up.
+81. When should we switch from leasing extra capacity to building our own, given a long lead time and the risk of locking ourselves in?
+82. Map a first-time guest’s experience from booking online to arriving in person, including where they give up or switch channels.
+83. Review the design of our document sharing app. Trace who should be able to read data across trust boundaries and map misuse risks to protective controls.
+84. We follow our targets perfectly and every fix still makes things worse. Which governing assumption or goal should we question?
+85. Our booking service has backups but we have never restored it. How much downtime and lost work can we tolerate and how would we verify recovery?
+86. I learned something helping at a festival. Help me extract a principle and test whether it carries over to running a class.
+87. Everyone agrees on the goal and sequence, but we’ve never done the work. How far ahead should we commit and what do we need to learn first?
+88. We installed the tool. Can our people, routines, technology and norms actually support consistent next-day service?
+89. We need a strategy dashboard linking staff learning and operations with customer outcomes and financial results.
+90. My lists are stale. Help me check the calendar, loose ends, waits and stalled projects before the new week.
+91. I know the terms but I may be missing a prerequisite. Check my understanding with one practical example and pitch your explanation accordingly.
+92. Our volunteers reacted very differently to the meeting. Facilitate rounds for facts, feelings, meaning and a group decision.
+93. Help me escalate a late shipment to the night shift with the relevant background, our assessment, a request and a way to confirm they understood.
+94. I have a project and a next step but I forget why it deserves my time. What bigger responsibility does it serve?
+95. Who is affected by the move, who has influence and whose voice should we include before the decision?
+96. Should we pay 10 to run a pilot that has a 60% chance of paying 50 and otherwise pays zero? Compare with a guaranteed 15 and show the branches.
+97. We know exactly what works technically, but two teams disagree on the outcome. Is this an alignment problem or do we need more evidence?
+98. I’m a parent, mentor and team lead. Can we protect time for the things I value in each role next week?
+99. Imagine different futures for tourism if fuel costs and remote work both change. Which signals should we watch in each future?
+100. Our quarterly goals are launch a newsletter and host webinars. Turn them into an objective and measurable changes in customer behavior.
+101. Now that the exercise is over, compare the team’s original plan with what actually happened and choose what to sustain or improve.
+102. I have monthly counts and changing enrollment. Which visual and headline would help trustees understand the trend without overstating it?
+103. Give me a quick three-part debrief of today's demo. What happened, why it matters and what to change next.
+104. For each step of order submission, map how it can fail, what a customer sees, how we detect it and whether a retry is safe.
+105. A buyer ditched spreadsheets for us. Help me reconstruct the switch and what progress they were trying to make.

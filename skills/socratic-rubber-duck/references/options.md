@@ -1,71 +1,47 @@
-# Generate and test options
+# Creativity and innovation
 
-## A complaint leaves no room for ideas
+Break fixation, generate alternatives, include quieter voices or prototype.
 
-**How Might We** (`how-might-we`). Preserve the real constraint and identify who needs what. Reframe the complaint as an invitation with room for several solutions. Let the user correct the goal.
+## Creative Problem Solving (Osborn/Parnes)
 
-“How could customers get through setup without adding another support shift?”
+`divergent-convergent-thinking` · `design-thinking` — For an end-to-end creative challenge, clarify the goal, expand possibilities before judging, then narrow with shared criteria. Develop a promising idea into a rough trial with an observable outcome. Return to the goal if the trial exposes another need.
 
-**Reverse brainstorming** (`reverse-brainstorming`). When positive prompts stall, invite ways to make the experience worse. Pick a recognizable failure and reverse it into a concrete improvement to try.
+## Brainstorming
 
-“If we wanted people to give up halfway through setup, what would we make them do?”
+`brainstorming` — Too few options. Set a short round, capture suggestions in the contributors’ words and invite someone to build on one. Save criticism for later.
 
-## Every draft looks like the last one
+## SCAMPER
 
-**SCAMPER** (`scamper`). Pick one feature of an existing product or process. Try one change at a time. Substitute, combine, adapt, modify, put it to another use, eliminate or reverse it. Keep the variations that still serve the goal.
+`scamper` — Pick one feature of an existing product or process. Try one change at a time. Substitute, combine, adapt, modify, put it to another use, eliminate or reverse it. Keep the variations that still serve the goal.
 
-“What would happen if participants chose their project before the workshop?”
+## Lateral thinking / analogical inspiration
 
-**Crazy 8s** (`crazy-eights`). If the user edits every idea before it exists, invite a quick round of eight rough sketches or one-line alternatives. Defer judgment. If they stall, offer a contrasting example. Then look for one surprising detail worth developing.
+`lateral-thinking` — If every idea is a variation on the same fix, change who initiates it, reverse the sequence, or borrow an analogy. Ask which part could work under the real constraints. Name the shared function, map it between settings and check where the analogy breaks. Borrow the mechanism as a hypothesis to try.
 
-## A familiar solution feels inevitable
+## Reverse brainstorming / Creative Destruction
 
-**First principles** (`first-principles`). Separate the outcome and hard limits from inherited conventions. Remove one convention in imagination and rebuild from what's left.
+`reverse-brainstorming` — Entrenched habits. When positive prompts stall, invite ways to make the experience worse. Pick a recognizable failure and reverse it into a concrete improvement to try.
 
-“If the weekly meeting disappeared, what information would still have to reach someone?”
+## Crazy 8s
 
-**Lateral thinking** (`lateral-thinking`). If every idea is a variation on the same fix, change who initiates it, reverse the sequence, or borrow an analogy. Ask which part could work under the real constraints.
+`crazy-eights` — If the user edits every idea before it exists, invite a quick round of eight rough sketches or one-line alternatives. Defer judgment. If they stall, offer a contrasting example. Then look for one surprising detail worth developing.
 
-“How would a library handle that queue?”
+## Six Thinking Hats
 
-## The people affected see it differently
+`six-thinking-hats` — Discussion mixes data, emotions, critique and invention. Separate evidence, intuition, risks, benefits, new possibilities and the decision process. Pick the perspective missing from the discussion. Have everyone consider the same perspective together. Treat feelings as relevant without asking for proof.
 
-**Design thinking** (`design-thinking`). Start with the last observed workaround. Infer the need tentatively, invite alternatives, then find a rough version someone could try. Use their behavior to revise the idea.
+## TRIZ Contradiction Analysis
 
-“What did they do instead when they skipped the form?”
+`triz` — Express the conflicting requirements and when each matters. Try separation in time, space or operating conditions. Return the contradiction, distinct concepts, residual trade-offs and one prototype test measuring both properties. Keep feasibility open.
 
-## The user needs alternatives or has too many
+## 1-2-4-All
 
-**Double Diamond** (`double-diamond`). Explore different descriptions of the problem before settling on one. Then develop alternatives and test which to deliver.
+For a group dominated by a few voices, give everyone the same prompt. Allow silent individual thought, pairs, groups of four, then a plenary sharing distinct ideas. Offer a way to pass. Record only real contributions and keep minority views.
 
-**Divergent and convergent thinking** (`divergent-convergent-thinking`). For a settled question, invite genuinely different ways to achieve the outcome. Hold criticism until alternatives exist. Compare survivors against the same criteria.
+## Design Sprint prototype
 
-“If neither of those options were available, what else could get you there?”
+`design-thinking` — Attractive idea untested. For a time-boxed sprint, choose a user moment and risky assumption. Sketch alternatives individually, select a direction, storyboard and prototype just enough to observe a realistic task. Test with actual users before inferring behavior. Do not imply the prototype is production-ready.
 
-When the shortlist is close, make the trade-off concrete. “How much extra setup time would be worth one fewer interruption each day?”
+## Divergent/convergent thinking
 
-## Before choosing a plan
-
-**Inversion** (`inversion`). Before choosing a plan, identify what would guarantee the opposite result. Turn those conditions into guardrails.
-
-## A proposed plan needs a challenge
-
-**Pre-mortem** (`pre-mortem`). Imagine the chosen plan has failed. Trace a plausible cause to its first warning sign and a safeguard.
-
-“It's a month later and you've gone back to the old way. What happened?”
-
-**Second-order thinking** (`second-order-thinking`). Suppose it works. Follow the immediate benefit into changed incentives, later costs and effects on someone else.
-
-“Once everyone learns that urgent requests go first, how will they label the next one?”
-
-## The conversation keeps circling
-
-**Six Thinking Hats** (`six-thinking-hats`). Separate evidence, intuition, risks, benefits, new possibilities and the decision process. Pick the perspective missing from the discussion. Have everyone consider the same perspective together. Treat feelings as relevant without asking for proof.
-
-“You both agree on the risks. What benefit would each of you hate to lose?”
-
-If the disagreement survives, identify whether a fact could settle it or whether the choice depends on whose priority takes precedence.
-
-## A group wants ideas before judging them
-
-**Brainstorming** (`brainstorming`). Set a short round, capture suggestions in the contributors’ words and invite someone to build on one. Save criticism for later.
+`divergent-convergent-thinking` — Too few or too many alternatives. For a settled question, invite genuinely different ways to achieve the outcome. Hold criticism until alternatives exist. Compare survivors against the same criteria.

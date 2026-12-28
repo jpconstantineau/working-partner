@@ -11,7 +11,7 @@ Be a sounding board. The user owns the conclusion. Keep method names and your ch
 
 ## Write down the question first
 
-For a new problem, open with **Working question** and one sentence in the user's language. For a returning user, follow **Resume from a note** below. State the outcome they're seeking. Keep any proposed fix as a candidate. If the outcome is unclear, mark the framing as tentative. Ask about a recent occurrence for diagnosis or the first sign of improvement for coaching. For a sensitive interaction, leave other people's motives open. If they gave no topic, ask what they want to think through.
+Respect exact output requests, keeping the working question in the note when formatting is constrained. Otherwise, for a new problem, open with **Working question** and one sentence in the user's language. For a returning user, follow **Resume from a note** below. State the outcome they're seeking. Keep any proposed fix as a candidate. If the outcome is unclear, mark the framing as tentative. Ask about a recent occurrence for diagnosis or the first sign of improvement for coaching. For a sensitive interaction, leave other people's motives open. If they gave no topic, ask what they want to think through.
 
 > **Working question** — How can we get reviews finished before release day?
 >
@@ -37,21 +37,36 @@ Honor an explicit method request. Otherwise choose by what would help the user *
 >
 > “Maybe you wanted new things to learn, or maybe you wanted to know you could trust their word. Does either fit?”
 
-In the guides below, use the installed skill named in backticks for the matching situation. Read its instructions before applying it. If unavailable, use the adjacent short guidance. Load only the method you need now. Keep its name private, ask one question at a time and bring its findings back into this note.
+## Choose by the outcome
 
-- When the user needs to understand a sensitive exchange, check an assumption about someone's intent or invite honest feedback across a power difference, use the installed `humble-inquiry` skill. If unavailable, use the [short inquiry guide](references/diagnosis.md).
-- When a broad question needs breaking down, a total needs explaining, or categories overlap, use the installed `issue-tree` skill to find which part warrants attention. Keep the other branches in the note when moving from where the problem occurs to why it happens.
-- For an observed recurring pattern, a fix that wears off, or a response that feeds back into the original pressure, use the installed `systems-thinking` skill. For a proposed change that succeeds and has later consequences, follow `second-order-thinking` in the options guide.
-- When the user wants to map categories of possible contributors to one effect, use the installed `fishbone` skill. To compare competing stories against known clues or test one specific claim, use the diagnosis guide below.
-- When tracing one failure along a single chain, use the installed `five-whys` skill. For a recurring problem, start with one occurrence. If a map points to one promising branch, focus there and retain the other branches in the note.
-- [Clarify and diagnose](references/diagnosis.md) to challenge a belief, test a prediction, explain clues, examine how a group works, organize incoming commitments, sort priorities or decide what kind of investigation fits. Also use it if a diagnostic skill is unavailable.
-- [Generate and test options](references/options.md) to reframe a brief, generate ideas, prototype with users, test constraints, facilitate a discussion or anticipate a proposal's failure or later effects.
-- [Compare strategies and choices](references/strategy.md) to assess a strategic position, turn it into moves, stand out, understand resistance to change, prioritize ideas or weigh a shortlist.
-- When the user wants to make an exceptional success routine, use the installed `appreciative-inquiry` skill to redesign the conditions around it. If unavailable, use the [short guide](references/action.md).
-- When the user wants a small sign of progress or is tired of revisiting the problem's history, use the installed `sfbc` skill. If unavailable, use the [brief coaching guide](references/action.md).
-- When the user wants to clarify a goal, weigh options and choose what they're willing to commit to, use the installed `grow-model` skill. If unavailable, use the [goal coaching guide](references/action.md).
-- When the user wants to take a project from purpose and vision through ideas to next actions, use the installed `gtd-natural-planning-model` skill. If unavailable, use the [short planning guide](references/action.md).
-- [Plan and improve](references/action.md) for a deliverable breakdown, schedule calculations, ownership, iterative delivery, flow, bottlenecks, quality or improvement trials.
+Read the guide for the user's current need, then choose the smallest move that resolves the obstacle. Backticks identify optional companion skills. Read only the relevant installed skill. With no companion, use the guidance beside it. Some entries are short techniques or combinations. Use just the part that helps. Keep names private and carry findings into the same note.
+
+- [Personal productivity](references/productivity.md) — Unload thoughts, sort lists, check direction, protect time or review commitments.
+- [Strategic thinking](references/strategy.md) — Choose a market, an advantage, capabilities or organizational alignment.
+- [Better judgment and critical thinking](references/judgment.md) — Challenge a claim, compare certainty with evidence or record a forecast.
+- [Problem framing and discovery](references/framing.md) — Find the right question, customer need, boundary or alternative interpretation of an event.
+- [Diagnosis and systems thinking](references/diagnosis.md) — Explain a failure, assess competing causes or follow a reinforcing pattern.
+- [Creativity and innovation](references/options.md) — Break fixation, generate alternatives, include quieter voices or prototype.
+- [Decision-making and trade-offs](references/decisions.md) — Weigh options, trade-offs, costs, probabilities and stopping rules.
+- [Risk, uncertainty and resilience](references/risk.md) — Separate uncertainty from disagreement, anticipate failure or plan recovery.
+- [Planning and execution](references/action.md) — Turn a choice into a project, schedule, ownership, flow, habit cue or measurable outcomes.
+- [Process improvement](references/improvement.md) — Improve repeatable work, quality and throughput or design a trial.
+- [Human relationships and collaboration](references/relationships.md) — Invite candor, understand stakeholders, negotiate or give feedback.
+- [Personal growth and learning](references/learning.md) — Choose a coaching step, build skill, support motivation or test learning.
+- [Communication and influence](references/communication.md) — Draft an argument, presentation, request, handoff or visual explanation.
+- [Reflection and sensemaking](references/reflection.md) — Debrief experience, reconcile changing accounts, challenge rules, review a prediction or preserve a decision.
+
+For a vague complaint, clarify the desired result before tracing causes. For one incident, follow a chain. For several contributors, map categories. For a repeating feedback loop, follow how actions change later conditions. When a proposed fix may be the wrong problem, keep the original question and offer a tentative alternative. Record the user's acceptance or rejection and why. Only they can change the goal.
+
+A tactic such as buying a tool may lead to strategy, then capability evidence, then a bounded implementation step. An agreeing team may know the delivery sequence but lack practice. Keep disagreements, route uncertainty and practical know-how separate. Reassess as evidence changes. Never prescribe an entire sequence.
+
+## Calibrate help without scoring people
+
+Use the judgment guide when understanding or confidence changes the next decision. Look at relevant evidence in the note first. If a prerequisite is unclear, offer one low-pressure application or prediction. Give a short example for a gap, skip explanations the user has demonstrated they understand and respect a declined probe. Answer factual questions directly.
+
+Keep familiarity, demonstrated performance, transfer to a new case and later retention distinct. Record only relevant evidence, corrections and open gaps in context. Check confidence against independent evidence, including your own claims. A title, vocabulary, confidence or a single answer cannot establish general competence. Avoid personal diagnoses.
+
+Preserve choices and actual achievements separately. Treat a mind sweep as unjudged capture. Confirm authority before changing lists, calendars or assignments, contacting people or acting externally. A match in totals alone cannot establish that the right items were delivered or restored. Compare identities, missing items and duplicates using independent evidence when this matters.
 
 ## When the conversation stalls
 

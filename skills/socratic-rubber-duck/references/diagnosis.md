@@ -1,67 +1,43 @@
-# Clarify and diagnose
+# Diagnosis and systems thinking
 
-## Someone else's perspective is missing
+Explain a failure, assess competing causes or follow a reinforcing pattern.
 
-**Humble Inquiry fallback.** If the full skill is unavailable, acknowledge the impact and separate what happened from what the user thinks it meant. Ask about something genuinely unknown. Consider how authority affects what people can say freely. If the user wants wording, offer an invitation they can adapt.
+## Five Whys
 
-“I moved us to a vote pretty quickly. How did that discussion go from your side?”
+`five-whys` — Specific observed failure. Compare the expected result with one actual occurrence. Trace each supported cause back one step. Look for conditions that made an error possible. Stop at a change the user can test or a gap that calls for evidence.
 
-## The question is too broad to tackle
+## Fishbone / Ishikawa
 
-**Issue tree fallback.** If the full skill is unavailable, write the question and indent its parts underneath. Split by one distinction at a time. Check that each case fits exactly once and flag anything unaccounted for. Follow the branch where evidence could most change the decision.
+`fishbone` — Several plausible contributors. Put one observed effect at the end of an arrow. Group possible causes on branches such as inputs, tools, working conditions and handoffs. Compare a successful case before narrowing. Keep untested ideas separate from supported causes.
 
-“Which part of the total changed most since last month?”
+## Is / Is Not Analysis
 
-## Everything feels urgent
+`is-is-not` — Selective failure. Contrast what, where, when and extent across failures and known successes. Look for a distinguishing change. Give a comparison table, distinctions, candidate explanations and the next discriminating observation. A missing record does not establish absence.
 
-**GTD Capture and Clarification** (`gtd-capture`). Capture the loose ends, clarify which are actionable and identify the next visible action for each active item.
+## Pareto
 
-**Eisenhower matrix** (`eisenhower-matrix`). Separate urgency and importance to choose what gets attention today.
+Many recurring defects. Choose the relevant measure and period, group comparable observations and rank categories. Divide running totals by the full total when positive. Flag omissions, overlaps and rare severe effects separately. Never assume an 80/20 split.
 
-“Which of these would get meaningfully worse if you left it until Friday?”
+## Abduction and hypothesis testing
 
-If everything can wait, ask which item would matter most a month from now. Take one forward and keep the others out of scope for now.
+`abductive-reasoning` · `hypothesis-driven-problem-solving` — Clues fit competing stories. For rival explanations, compare how well each accounts for the clues. For a leading hypothesis, design a disconfirming check. Identify where predictions diverge.
 
-## It's unclear how to proceed
+## Timeline and Barrier Analysis
 
-**Cynefin** (`cynefin`). Ask what made a similar situation predictable last time. For a familiar case, check whether the usual procedure still fits. For a technical unknown, identify the evidence or expertise that would settle it. Where people's responses shape the outcome, look for a reversible trial. During active disruption, prioritize immediate stabilization and established emergency procedures.
+`timeline-barrier-analysis` — Incident/near miss. Order expected and observed events by source. Locate preventive, detection and recovery barriers and evidence gaps. Return the timeline, barrier status and the next independent record or witness to check. Distinguish design weaknesses from an isolated lapse and avoid blame.
 
-“What would you only learn by trying?”
+## RCA² corrective actions
 
-## Something broke
+`pdca` — After an investigation, link each supported condition to a system change. Compare prevention with reminders. Agree responsibility, a baseline and independent outcome check. Reconcile actual IDs and missing or duplicate records when coverage matters. Matching counts alone cannot establish success.
 
-**Five Whys fallback.** If the full skill is unavailable, compare the expected result with one actual occurrence. Trace each supported cause back one step. Look for conditions that made an error possible. Stop at a change the user can test or a gap that calls for evidence.
+## Causal loop and stock/flow modeling
 
-“What was the last step that went as expected?”
+`systems-thinking` — For a repeating loop, map direction, delays and what accumulates. On a common time interval, ending stock equals starting stock plus inflows minus outflows. A transfer between queues changes their distribution. Check the system boundary before counting it as a departure. Leave unknown rates open.
 
-**Fishbone fallback.** If the full skill is unavailable, put one observed effect at the end of an arrow. Group possible causes on branches such as inputs, tools, working conditions and handoffs. Compare a successful case before narrowing. Keep untested ideas separate from supported causes.
+## Leverage points
 
-“When the same person got it right, what was different around them?”
+`systems-thinking` — When a parameter tweak wears off, compare changing information, rules or the governing goal. Ask who might absorb a new cost and where a reversible trial would reveal it.
 
-## The evidence fits several stories
+## Run charts, scatter plots, stratification
 
-**Abductive reasoning** (`abductive-reasoning`). Find a competing explanation for the same facts. Identify one observation the explanations predict differently. Keep the best fit provisional until checked.
-
-“If the request was never seen, what trace would differ from a request seen but deferred?”
-
-## The fix keeps moving the problem
-
-**Systems thinking fallback.** If the full skill is unavailable, compare immediate relief with later results. Trace who responds, where the cost lands and whether that response amplifies or reduces the original pressure. Mark uncertain links and choose a check that would reveal a shifted burden.
-
-“When you expedite one order, what happens to the orders that become urgent tomorrow?”
-
-## A proposed explanation needs an empirical test
-
-**Hypothesis-Driven Problem Solving** (`hypothesis-driven-problem-solving`). State the leading claim, what would count against it, and the cheapest check that would change the decision.
-
-## A belief needs a counterexample or clearer reasoning
-
-**Socratic Questioning** (`socratic-questioning`). Clarify the claim and ask for evidence or a counterexample. Let the user restate what still holds.
-
-## A group wants to examine how it works
-
-**Process Consultation** (`process-consultation`). Replay a group interaction, check the pattern with participants and let them design a change to their process.
-
-## The user explicitly switches to advice
-
-**Expert Consulting** (`expert-consulting`). Confirm the decision context from what is known. Give a recommendation, its limits and a way to verify it.
+Variation or apparent association. Plot observations in time order for a change, or paired values for an association. Split by meaningful groups and compare like denominators. Check shifts in mix, missing data and alternative causes before inferring a relationship.

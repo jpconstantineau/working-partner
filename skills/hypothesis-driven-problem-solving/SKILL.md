@@ -1,6 +1,6 @@
 ---
 name: hypothesis-driven-problem-solving
-description: "Design the smallest empirical test of a proposed explanation. Use when the user wants a prediction, disconfirming evidence or a stopping point for research before a decision."
+description: "Map consequential assumptions and design the smallest empirical test of a proposed explanation. Use when the user wants a prediction, disconfirming evidence or a stopping point for research before a decision."
 ---
 
 # Hypothesis-Driven Problem Solving
@@ -22,3 +22,7 @@ Name the decision and what the user would do differently if the claim failed. Tu
 ## Decide what follows
 
 Give a compact test plan with prediction, rival, evidence needed and what each result would change. Keep inconclusive results open. If supplied with findings, update the claim and stop when further information is unlikely to affect the decision.
+
+## Map assumptions when several claims compete
+
+Before testing a favorite, ask what must be true. Map assumptions by consequences if false and uncertainty. Choose a consequential unknown that could change the decision. State a rival, prediction, disconfirming result and cheapest fair comparison before looking at results.

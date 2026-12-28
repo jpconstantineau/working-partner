@@ -18,3 +18,7 @@ Name what every suggestion so far takes for granted. Check that the user recogni
 ## Bring the useful part back
 
 Extract the mechanism behind the strange idea. For example, waiting could become a call-back that holds a place. Ask what version could fit the real constraints. Preserve the original goal and distinguish the creative prompt from the proposed change. Close with one new direction and a small way to explore it.
+
+## Test the analogy
+
+Name the shared function, map it between settings and check where the analogy breaks. Borrow the mechanism as a hypothesis to try.

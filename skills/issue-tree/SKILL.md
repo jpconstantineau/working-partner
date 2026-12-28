@@ -46,3 +46,7 @@ Keep observations, hypotheses and proposed actions distinct. A large branch can 
 Compare branches by how much they could change the decision and what evidence is available. For a change over time, compare each branch with its own baseline. Ask about the most consequential uncertainty. If the split leads nowhere, try another organizing principle and retain earlier findings.
 
 Stop expanding a branch when it has an answer, a specific check, or a reason to set it aside. At a pause or conclusion, show the current tree, unresolved gaps, branches set aside and why, and the next check if agreed. In a Duck session, carry the selected branch forward as the narrower question and keep its siblings in the note.
+
+## Check the scope
+
+For overlapping experiences, preserve different perspectives rather than forcing an exclusive classification. Switch to a journey or stakeholder map if the decision depends on whose experience is missing.

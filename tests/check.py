@@ -25,6 +25,33 @@ def numbered(path):
     return rows
 
 
+def check_catalog(index, catalog, guides):
+    """Compare each catalog row with the companion routes in its guide."""
+    sections = catalog.split("\n## ")[1:]
+    assert len(sections) == len(guides) == 14, "Missing or extra outcome group"
+    seen = set()
+    count = 0
+    for section in sections:
+        title = section.splitlines()[0]
+        link = re.search(r"\]\(skills/socratic-rubber-duck/(references/[^)]+)\)", section)
+        assert link and link[1] in guides and link[1] not in seen, title
+        path = link[1]
+        seen.add(path)
+        assert f"[{title}]({path})" in index, title
+        header, *methods = guides[path].split("\n## ")
+        assert header.splitlines()[0] == f"# {title}", path
+        rows = [line for line in section.splitlines() if line.startswith("| [")]
+        assert len(rows) == len(methods) > 0, path
+        for row, method in zip(rows, methods):
+            label, body = method.split("\n", 1)
+            assert body.strip(), label
+            ids = re.findall(r"\]\(skills/([a-z0-9-]+)/SKILL.md\)", row)
+            assert ids == re.findall(r"`([a-z0-9-]+)`", body), (path, label, ids)
+            assert ids or "In the guide" in row, label
+            count += 1
+    return count
+
+
 def check_collection():
     names = set()
     descriptions = set()
@@ -43,17 +70,39 @@ def check_collection():
         names.add(name)
 
     guide = read(DUCK / "SKILL.md")
-    for link in re.findall(r"\]\((references/[^)]+\.md)\)", guide):
-        guide += "\n" + read(DUCK / link)
-    routes = set(re.findall(r"`([a-z0-9-]+)`", guide))
+    guides = {link: read(DUCK / link) for link in re.findall(r"\]\((references/[^)]+\.md)\)", guide)}
+    guides.pop("references/working-notes.md")
+    count = check_catalog(guide, read(ROOT / "METHODS.md"), guides)
+    routes = set(re.findall(r"`([a-z0-9-]+)`", "\n".join(guides.values())))
     assert routes == names - {DUCK.name}, routes ^ (names - {DUCK.name})
+    examples = read(ROOT / "EXAMPLES.md")
+    assert set(re.findall(r"\]\(skills/([a-z0-9-]+)/SKILL.md\)", examples)) == routes
+    for path in [ROOT / "README.md", ROOT / "EXAMPLES.md", ROOT / "METHODS.md", TESTS / "README.md"]:
+        for target in re.findall(r"\]\(([^)]+)\)", read(path)):
+            if "://" not in target:
+                assert (path.parent / target.split("#")[0]).exists(), (path, target)
+
+    techniques = numbered(TESTS / "techniques.txt")
+    key = numbered(TESTS / "technique-key.txt")
+    assert techniques.keys() == key.keys()
+    for value in key.values():
+        group, method = value.split(" / ", 1)
+        methods = guides[f"references/{group}.md"].splitlines()
+        assert f"## {method}" in methods, value
+    for path, guide_text in guides.items():
+        for section in guide_text.split("\n## ")[1:]:
+            title, body = section.split("\n", 1)
+            if not re.search(r"`([a-z0-9-]+)`", body):
+                case = f"{Path(path).stem} / {title}"
+                assert case in key.values(), f"Missing technique case for {case}"
 
     prompts = numbered(TESTS / "prompts.txt")
     expected = numbered(TESTS / "expected.txt")
     assert prompts.keys() == expected.keys(), prompts.keys() ^ expected.keys()
     assert len(set(prompts.values())) == len(prompts), "Duplicate prompt"
     assert names == set(expected.values()), names ^ set(expected.values())
-    print(f"{len(names)} skills, {len(routes)} Duck routes, {len(prompts)} cases")
+    print(f"{len(names)} skills, {len(routes)} companions, {len(guides)} groups, {count} catalog entries")
+    print(f"{len(prompts)} routing cases, {len(techniques)} technique cases")
     return expected
 
 

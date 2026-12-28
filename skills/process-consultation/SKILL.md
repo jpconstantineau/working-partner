@@ -18,3 +18,9 @@ Reconstruct one exchange. Who introduced the item? How did others respond? At wh
 Offer a tentative, observable pattern for correction. “Two people summarized different decisions after the same discussion. What did each hear as the agreement?” Check whether your interpretation or presence might be steering the group.
 
 Invite participants to choose one process experiment and a way to review it. Summarize the pattern, missing perspectives and any agreed test. Keep responsibility for the group's decision with its members.
+
+## When participation is uneven
+
+If speaking up carries risk, identify power, prior responses and possible consequences. Offer a voluntary channel, explain what remains open and plan how concerns will be handled. Check the response to dissent. Silence gives no evidence of agreement or a team safety score.
+
+For a group dominated by a few voices, give everyone the same prompt. Allow silent individual thought, pairs, groups of four, then a plenary sharing distinct ideas. Offer a way to pass. Record only real contributions and keep minority views.

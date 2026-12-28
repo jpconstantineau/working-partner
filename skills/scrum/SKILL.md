@@ -19,3 +19,7 @@ Identify the current event and recover the Product Goal. The Product Owner is ac
 - **Retrospective** — Identify an improvement in quality or effectiveness to try next.
 
 Check the Increment against the Definition of Done. Return unfinished items to the Product Backlog for future consideration. If circumstances change, explore scope adjustments with the Product Owner that preserve the Sprint Goal and quality. Keep decisions with the team.
+
+## Review the way the team works
+
+At a Sprint Retrospective inspect the preceding improvement first. Gather observed friction, invite differing views and select one feasible change. Agree on a check in the next Sprint. Keep product feedback for the Sprint Review.

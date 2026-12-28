@@ -1,75 +1,43 @@
-# Plan and improve
+# Planning and execution
 
-## Make a high point routine
+Turn a choice into a project, schedule, ownership, flow or measurable outcomes.
 
-**Appreciative Inquiry fallback.** Reconstruct one success. Imagine it becoming ordinary, identify what made it possible, and design a repeatable trial without relying on heroic effort. Ask how those affected could judge and sustain it.
+## Natural Planning
 
-## The user needs a small sign of progress
+`gtd-natural-planning-model` — Project is desired but vague. Clarify the purpose and principles, picture a finished result, collect ideas freely, then organize by dependency. For each part ready to start, find a visible next action.
 
-**SFBC fallback.** If the full skill is unavailable, ask what a slightly better day would look like. Look for a time part of that already happened or what helps them manage now. Let them choose something to notice or repeat, without requiring a commitment.
+## Work breakdown structure
 
-“What would be the first clue that tomorrow was a little easier?”
+`work-breakdown-structure` — Large scope. Break the agreed scope into a hierarchy of deliverables. Check coverage and overlaps before estimating work packages.
 
-## The user wants to choose a commitment
+## Critical Path Method
 
-**GROW fallback.** If the full skill is unavailable, clarify the change the user wants, examine a recent attempt and invite alternatives. Let them choose a realistic step and when to try it. Keep tentative ideas open until they commit.
+`critical-path-method` — Dependent schedule. Identify dependencies, durations and work that can overlap. Work forward from zero using the latest predecessor finish, then back from the project finish using the earliest successor start. Total float is latest minus earliest start. Trace every tied zero-float path. Flag unknowns and shared resources.
 
-“What would you feel ready to try the next time this happens?”
+## PERT/three-point estimates and schedule risk
 
-## A worthwhile project has no obvious starting point
+`critical-path-method` — For uncertain durations, elicit optimistic, most likely and pessimistic estimates in common units with reasons. Check their order. A conventional PERT estimate is (optimistic + 4 × most likely + pessimistic) / 6. Recompute paths under plausible ranges and shared delays. An expected path length cannot guarantee completion. Never report simulated odds without an actual model and run.
 
-**GTD Natural Planning Model fallback.** If the full skill is unavailable, clarify the purpose and principles, picture a finished result, collect ideas freely, then organize by dependency. For each part ready to start, find a visible next action.
+## RACI
 
-“If I watched you take the first step, what would I see you do?”
+`raci` — Coordination unclear. Pick one deliverable. Identify who does the work, the one person answerable for the result, whose input is needed beforehand and who needs an update afterward. Flag gaps and conflicting assignments. Keep proposed roles tentative until confirmed.
 
-## Scope and scheduling
+## Scrum
 
-**Work Breakdown Structure** (`work-breakdown-structure`). Break the agreed scope into a hierarchy of deliverables. Check coverage and overlaps before estimating work packages.
+`scrum` — For Scrum teams, connect a Sprint Goal to a usable Increment, a Definition of Done and a review with stakeholders. Work that misses the Definition of Done goes back to the Product Backlog and stays outside the Increment.
 
-**Critical path method** (`critical-path-method`). Identify dependencies, durations and work that can overlap. Trace the longest dependent sequence and check which delay would change the finish date. Mark estimates as such.
+## Agile planning
 
-“What has to be in someone else's hands before they can start?”
+`agile-planning` — Requirements evolve. Find the smallest usable slice that tests an important assumption. Pick a review interval and someone who can try it. Use what they do to reorder the remaining work.
 
-## Everyone thinks someone else owns the work
+## Kanban Flow
 
-**RACI** (`raci`). Pick one deliverable. Identify who does the work, the one person answerable for the result, whose input is needed beforehand and who needs an update afterward. Flag gaps and conflicting assignments. Keep proposed roles tentative until confirmed.
+`kanban` — Excess work in progress or blocking. Count every started unfinished item, including blocked work. At the limit, finish before pulling more or explicitly agree an exception. Inspect age, cycle time, throughput and work in progress. Show a workflow, bottlenecks and a proposed change. Measure started but unfinished items, completed items per period, elapsed age of open work and cycle times of completed work. Review evidence before promising dates.
 
-“Who can say the handoff is complete?”
+## Objectives and Key Results
 
-## Requirements will change
+`okrs` — Goal stated as activities. Name the change for a beneficiary. Separate activities from measurable results with baselines, targets and review dates. Return objective, proposed key results, candidate initiatives and review point. Keep targets provisional until accepted and measure outcomes even when work is complete.
 
-**Agile Planning** (`agile-planning`). Find the smallest usable slice that tests an important assumption. Pick a review interval and someone who can try it. Use what they do to reorder the remaining work.
+## Implementation intentions
 
-**Scrum** (`scrum`). For Scrum teams, connect a Sprint Goal to a usable Increment, a Definition of Done and a review with stakeholders.
-
-“What could they use next week that would tell you whether to build the rest?”
-
-## Work takes too long
-
-**Lean value stream mapping** (`value-stream-mapping`). Follow one real item from request to delivery. Separate active work, waiting, handoffs and rework. Check what each delay or control protects before testing a change.
-
-“Where did this spend a day waiting for five minutes of work?”
-
-**Theory of Constraints** (`theory-of-constraints`). If a queue persists, test whether increasing capacity there would change completed output. Protect that step from interruptions, pace incoming work to match it, then consider extra capacity. Check where the queue moves.
-
-“If that queue vanished overnight, how many more orders could actually ship tomorrow?”
-
-## Quality varies across repeated attempts
-
-**Six Sigma (DMAIC)** (`six-sigma-dmaic`). Define a defect from the recipient's perspective. Establish a baseline with a denominator, compare conditions, test a likely cause and monitor whether the improvement holds. If counts are missing, start with a sample to collect.
-
-“Out of how many attempts did those five failures occur?”
-
-## A change is plausible but unproven
-
-**Plan–Do–Check–Act (PDCA)** (`pdca`). Agree on a prediction, a limited trial, a comparison with the baseline and a review point. Decide whether to keep, adapt or drop the change.
-
-## The team wants an ongoing improvement practice
-
-**Kaizen** (`kaizen`). Help the people doing the work establish a rhythm for surfacing, trying and sharing small improvements.
-
-“What would you need to see by Friday to keep doing this next week?”
-
-## Work is produced ahead of need
-
-**Lean Thinking** (`lean-thinking`). Identify what a customer values, distinguish necessary support from avoidable work and test a smaller batch pulled by real demand.
+`woop` — For an already chosen behavior, connect a visible cue to one specific response and rehearse a fallback. Leave it as a plan until the user reports doing it. Ask separately before creating a reminder.

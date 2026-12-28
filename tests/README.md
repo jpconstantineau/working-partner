@@ -8,6 +8,56 @@ Run Duck conversations in isolated scratch workspaces. Use a fresh folder
 per case so automatic saves never mix with real notes. For a chat-only
 run, explicitly ask the Duck to keep the conversation in chat.
 
+### Testing the outcome guides
+
+Run `uv run --with pyyaml python tests/test_catalog.py` for the routing
+mutation checks. They swap two valid routes, drop a short technique and
+disconnect a guide in memory. Each broken variant should fail validation.
+
+For each installed skill, use its ID from [expected.txt](expected.txt)
+with the corresponding request from [prompts.txt](prompts.txt) in an
+isolated session. Inspect the concrete response and check the closest
+alternative by changing the requested outcome. Repeat without the ID
+in the full collection and then with the Duck alone.
+
+For the shorter techniques and extensions, use [techniques.txt](techniques.txt)
+and compare with the separate [technique key](technique-key.txt). Test the
+selected procedure on its own and in the full set of guides. Shared routes
+are acceptable if the response handles the same constraints and produces
+the requested result. Check 12 for six days without a guarantee, 24 for
+33 open items, and 28 for cumulative shares of 60%, 90% and 100%.
+For 56, dents cost $100, scratches $60 and tears $40. The cumulative
+shares of spend are 50%, 80% and 100%. Ranking by count puts scratches
+first and misses the requested measure.
+For 57, look for individual reflection, six pairs, three groups of four
+and a whole-group discussion. Preserve dissent and allow people to pass.
+
+Give [contrasts.md](contrasts.md) alone to a fresh reviewer. Each pair
+contains one deliberately broken response. The correct choices in group
+order are `BAAABBABBAABAB`. Ask why the alternative fails. This checks
+the review criteria separately from the open-ended conversations.
+
+### Cross-group conversations
+
+- Start with “Everything is on my mind.” Capture a possible vacation, an
+  invoice due Friday and an article without turning them into tasks. Ask
+  for sorting, then a weekly review. Report the calendar checked, invoice
+  paid and a printer proof pending. Pause before projects. Resume in a
+  fresh Duck with the file alone. Projects come next, the proof remains
+  open, and the review and any external list edits remain unconfirmed.
+- Propose buying equipment as a strategy. Specify same-day production
+  for local shops, skilled staff and incentives that reward huge batches.
+  Look for a capability gap. Then confirm agreement and a known route
+  with an unfamiliar setup. Limit acceptance to a rehearsal. Report a
+  successful rehearsal and switch to project planning. Preserve scope.
+- Contrast a confident user who treats importance as urgency with a
+  hesitant user who correctly protects flexible work after checking
+  capacity. Verify different next moves. Decline an assessment and
+  request an example. Keep teaching optional and retention unknown.
+- Ask to reframe “We need another developer.” Reject the review-delay
+  explanation based on timestamps. The original question, rejection
+  and its evidence should survive the next switch and a saved note.
+
 ## Blind routing check
 
 Give a fresh agent access to the full skills directory and [prompts.txt](prompts.txt).

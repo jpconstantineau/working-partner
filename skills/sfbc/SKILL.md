@@ -42,3 +42,7 @@ Offer a **scale** if numbers suit the user. Anchor 10 in the situation they want
 If they want to act, invite a small experiment based on their own example. They can also choose simply to notice when the desired difference appears. If they want to compare options or investigate a cause, follow that request with the findings so far.
 
 Once they have what they came for or ask to pause, briefly capture the desired difference, any helpful conditions, and what they chose to notice or try. Keep possibilities distinct from commitments. On return, ask what changed and adapt even if things stayed the same or got harder.
+
+## When change feels ambivalent
+
+When change feels ambivalent, reflect reasons on both sides without steering. Invite the user's own reasons and confidence to take a step. Respect a decision to wait. Keep this nonclinical and avoid persuasion tactics.

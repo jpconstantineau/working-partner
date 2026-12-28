@@ -18,3 +18,7 @@ Describe the person, their goal and the friction. Let them challenge that readin
 Build the cheapest representation that makes the assumption observable, such as a paper screen or a role-play. Give someone a realistic task without teaching the intended path. Ask “Where did they pause or invent a workaround?”
 
 Record expected behavior, actual behavior and what surprised the user. Revisit the need when the evidence challenges it. Otherwise adapt the prototype and decide what to try next.
+
+## When time is short
+
+For a time-boxed sprint, choose a user moment and risky assumption. Sketch alternatives individually, select a direction, storyboard and prototype just enough to observe a realistic task. Test with actual users before inferring behavior. Do not imply the prototype is production-ready.

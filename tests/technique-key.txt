@@ -1,0 +1,57 @@
+1. framing / Why–How Laddering
+2. learning / Retrieval practice
+3. framing / Gain/loss framing effect (Tversky and Kahneman)
+4. judgment / Heuristics and biases / Kahneman & Tversky
+5. framing / Question Formulation Technique
+6. framing / Problem setting and reflective practice (Donald Schön)
+7. reflection / Scrum Retrospective
+8. risk / Stacey matrix and layered implementation
+9. communication / Duarte Presentation Sparkline
+10. productivity / Pomodoro / time blocking
+11. framing / Interests rather than positions
+12. action / PERT/three-point estimates and schedule risk
+13. options / Lateral thinking / analogical inspiration
+14. productivity / GTD workflow
+15. improvement / A3 thinking
+16. diagnosis / Leverage points
+17. decisions / Structured Decision Making / PrOACT-style
+18. diagnosis / Run charts, scatter plots, stratification
+19. diagnosis / RCA² corrective actions
+20. relationships / Thomas–Kilmann conflict modes
+21. communication / Teach-back
+22. options / Creative Problem Solving (Osborn/Parnes)
+23. communication / PREP
+24. diagnosis / Causal loop and stock/flow modeling
+25. options / 1-2-4-All
+26. risk / ISO 31000 risk management
+27. learning / Self-Determination Theory
+28. diagnosis / Pareto
+29. productivity / WOOP and Mental Contrasting
+30. communication / Situation–Complication–Question
+31. improvement / SPC/control charts
+32. judgment / Actively open-minded thinking
+33. judgment / Hypothesis testing / assumption mapping
+34. communication / Cialdini influence principles
+35. reflection / Decision journal
+36. framing / 5W2H
+37. learning / Revised Bloom's Taxonomy
+38. framing / Affinity/KJ mapping
+39. communication / Closed-loop communication
+40. framing / Cognitive reappraisal (Gross)
+41. options / Design Sprint prototype
+42. reflection / Gibbs Reflective Cycle
+43. risk / Robust Decision Making
+44. communication / CDC Clear Communication Index
+45. decisions / MCDA / swing weighting and sensitivity
+46. learning / Distributed practice
+47. productivity / Weekly roles and Eisenhower priorities
+48. reflection / Blameless postmortem
+49. relationships / Psychological safety (Amy Edmondson)
+50. action / Implementation intentions
+51. reflection / Organizational sensemaking (Weick et al.)
+52. improvement / Model for Improvement / PDSA
+53. learning / Motivational Interviewing principles
+54. decisions / Bounded rationality / satisficing
+55. reflection / Architecture Decision Record
+56. improvement / Pareto analysis
+57. relationships / 1-2-4-All

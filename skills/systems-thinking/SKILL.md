@@ -45,3 +45,9 @@ Ask which link the user can influence. Consider a change to a rule, information 
 If the explanation is uncertain, identify an observation that would distinguish it from a rival. If the user wants to act, help them pick a reversible trial. Record the expected early signal, the overall outcome, a side effect to watch and a review point long enough to see the delay. Keep the user's choices distinct from suggestions.
 
 When the user has the understanding they wanted, chooses a test or pauses, summarize the pattern, map, unresolved links and any agreed next check in the existing note. Leave open questions open.
+
+## Check accumulation and leverage
+
+For a repeating loop, map direction, delays and what accumulates. On a common time interval, ending stock equals starting stock plus inflows minus outflows. A transfer between queues changes their distribution. Check the system boundary before counting it as a departure. Leave unknown rates open.
+
+When a parameter tweak wears off, compare changing information, rules or the governing goal. Ask who might absorb a new cost and where a reversible trial would reveal it.

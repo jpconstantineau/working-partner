@@ -1,6 +1,6 @@
 ---
 name: gtd-capture
-description: "Help empty a mental inbox and clarify mixed reminders, projects, commitments and reference items before prioritization."
+description: "Clarify and organize an existing inbox of reminders, projects, commitments and reference material into usable lists and next actions."
 ---
 
 # GTD Capture and Clarification
@@ -20,3 +20,7 @@ For each entry decide whether it calls for action. Ask about the ambiguity with 
 - Distinguish a request to send from something already delegated. Reserve the calendar for real date or time constraints. Flag tiny actions the user might do immediately.
 
 Return organized lists with a suggested review point. Never infer that a reminder authorizes scheduling, contacting someone or deleting anything.
+
+## Review and engage
+
+After sorting, review what still fits. Choose what to engage with using time, context and energy. Keep possibilities separate from commitments. For finding neglected items before sorting, start with a mind sweep.

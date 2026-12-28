@@ -1,6 +1,6 @@
 ---
 name: critical-path-method
-description: "Calculate the earliest project finish, critical paths and schedule float from activity durations and dependencies. Use to test which slips affect a deadline."
+description: "Calculate earliest finish, critical paths and float from task dependencies, including PERT three-point estimates. Use to test which slips affect a deadline."
 ---
 
 # Critical Path Method
@@ -18,3 +18,7 @@ List activities, durations in a common unit and immediate predecessors. Check fo
 3. Total float equals latest start minus earliest start. Trace every continuous zero-float path from start to finish. Report ties.
 
 Show the activity table, earliest finish and slack against any requested deadline separately. Recalculate a proposed slip and check for a new controlling path. Flag shared resources that prevent parallel work. With missing durations give conditional paths or request the estimate that matters.
+
+## When durations vary
+
+For uncertain durations, elicit optimistic, most likely and pessimistic estimates in common units with reasons. Check their order. A conventional PERT estimate is (optimistic + 4 × most likely + pessimistic) / 6. Recompute paths under plausible ranges and shared delays. An expected path length cannot guarantee completion. Never report simulated odds without an actual model and run.

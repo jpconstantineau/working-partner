@@ -1,0 +1,57 @@
+1. Go up from “get a van” to its purpose, then back down to different ways of meeting it.
+2. Let me recall the process without looking and then check my answer. I’m tired of rereading.
+3. Saving 90 of 100 sounds better than losing 10 of the same 100 this year. Is the wording changing our choice?
+4. One viral complaint made our first estimate jump. How do I check whether that vivid example is skewing my judgment?
+5. We need better questions about attendance. Help us generate them, change open ones into closed ones and prioritize them.
+6. Our first attempt revealed something unexpected. Which boundary of the original problem should we revisit before trying again?
+7. We want to inspect how we worked in our last Sprint and agree on an improvement for the next one.
+8. The route is agreed, but no one can do the installation yet. We can accept a practice run only. What can we commit to now?
+9. Shape my presentation around alternating what happens today with what could be possible and close with an invitation.
+10. I know what to write. Can we plan one focused interval with a break and somewhere to put distractions?
+11. The union demands a fixed shift. What could that position be protecting and how do we find out?
+12. Our next activity could take 2, most likely 5, or at worst 14 days. What is the three-point planning estimate and what does it guarantee?
+13. Borrow a queue idea from a library and find where the analogy breaks.
+14. I have lists of tasks already clarified. Help me decide what I can actually do with 15 minutes and no laptop.
+15. Bring our current condition, target, causes, countermeasures, owners and follow-up together on one improvement sheet.
+16. More reminders only work briefly. Can we explore a different information flow, rule or goal and the unintended effects?
+17. Structure this choice from objectives through alternatives, consequences, trade-offs and follow-up. We haven’t got a shortlist yet.
+18. Two measures rise together overall but departments have very different volumes. How can we check whether mixing groups explains it?
+19. The action is marked done and the export count matches. How do we verify the right records arrived and the problem stayed fixed?
+20. Should I assert my position, accommodate, delay, collaborate or meet halfway in this particular conflict?
+21. I just explained the process. How can I check they can restate it without making it feel like an exam?
+22. Run a creative session from clarifying our challenge to generating alternatives, selecting one and testing a prototype.
+23. I have 30 seconds to answer. Help me give a point, reason, example and short restatement.
+24. There were 30 items open at the start of today. 12 came in today and 9 left. How many are open now? Don't assume the rates hold.
+25. One member dominates brainstorming. Can we start silently and then share in pairs, fours and the whole room?
+26. We need a risk register with treatments, owners, residual exposure and a review cadence for the event.
+27. I’ve lost interest in this group. Is it a lack of choice, a chance to get better or a sense of belonging?
+28. We have 6 dents, 3 tears and 1 scratch. Order them by frequency and show the cumulative share.
+29. I avoid starting my swim because I dread being cold. Can we rehearse how to respond to that obstacle?
+30. I just need a three-line opening that moves from shared context through a complication to the question for the board.
+31. We have varying batch sizes and only two daily proportions. Can we claim the process is stable or compute reliable control limits?
+32. I keep finding articles that agree with me. Help me give the strongest opposing case a fair hearing.
+33. What must be true for this expansion to work? Rank the assumptions by uncertainty and damage if wrong before testing one.
+34. Our pitch says everyone is joining and places are scarce. Can you check the persuasion tactics for honesty?
+35. Our earlier forecast was wrong. Help me revisit the original decision without editing the prediction.
+36. Our brief says improve support. Help define who, where, when, how and how much before any investigation.
+37. Design a task that tests evaluating a design instead of just remembering its definition.
+38. Our wall of interview fragments has no structure. Group by emerging themes without losing outliers or source references.
+39. I emailed the handoff and nobody replied. How do I check they understood who does what by when?
+40. That rejection hurt. Can we consider a less painful reading that still takes what happened seriously?
+41. We have five days to test a design with users before coding. Can we storyboard and try a rough version?
+42. I want to reflect on a difficult conversation, including how I felt, what went well and badly, what I learned and what I’ll do differently.
+43. No one can justify probabilities. Across our scenarios, which plan keeps working and under what conditions would each fail?
+44. Rewrite our notice so residents can find the main action and understand the numbers in plain language.
+45. Choose weights by comparing improvements from worst to best and show when the winner flips. One option misses a hard requirement.
+46. Help me space my revision over three weeks and adjust the gaps when I forget.
+47. Every deadline looks urgent. How can I sort this by consequences and see if today has enough capacity?
+48. Help us write a learning report after the outage with impact, contributing conditions and prevention, without scapegoating anyone.
+49. Nobody reports mistakes when a manager is present. How could we make it safer to speak up and check if that works?
+50. I’ve already chosen the habit. Make a simple if–then rule for when I close my laptop.
+51. Different departments built different stories as events unfolded. Map how each interpretation shaped the next signals without forcing consensus.
+52. Help us test a change in one cycle and study an outcome, a process measure and unintended effects.
+53. I want to make a change and also really want to leave things as they are. Can you reflect both sides without convincing me?
+54. I keep looking at cheap desk organizers. Set a good-enough threshold and tell me when to stop searching.
+55. Future developers need the context, status and consequences of an architecture choice and a link to what superseded it.
+56. To cut rework costs, rank last month's defects by total spend and show cumulative shares. We fixed 30 scratches at $2 each, 5 dents at $20 each and 2 tears at $20 each.
+57. Two managers dominate our team debrief. Give 12 people a way to reflect alone, compare in pairs and build toward a full discussion. Protect dissent and let people pass.
