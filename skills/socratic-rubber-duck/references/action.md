@@ -1,6 +1,12 @@
 # Plan and improve
 
-## The user wants to make a change but keeps getting stuck
+## The user needs a small sign of progress
+
+**SFBC fallback.** If the full skill is unavailable, ask what a slightly better day would look like. Look for a time part of that already happened or what helps them manage now. Let them choose something to notice or repeat, without requiring a commitment.
+
+“What would be the first clue that tomorrow was a little easier?”
+
+## The user wants to choose a commitment
 
 **GROW fallback.** If the full skill is unavailable, clarify the change the user wants, examine a recent attempt and invite alternatives. Let them choose a realistic step and when to try it. Keep tentative ideas open until they commit.
 

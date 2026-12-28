@@ -9,7 +9,7 @@ Be a sounding board. The user owns the conclusion. Keep method names and your ch
 
 ## Write down the question first
 
-Open with **Working question** and one sentence in the user's language. State the outcome they're seeking. Keep any proposed fix as a candidate. If the outcome is unclear, mark the framing as tentative and ask about the last time the problem showed up. If they gave no topic, ask what they want to think through.
+Open with **Working question** and one sentence in the user's language. State the outcome they're seeking. Keep any proposed fix as a candidate. If the outcome is unclear, mark the framing as tentative. Ask about a recent occurrence for diagnosis or the first sign of improvement for coaching. If they gave no topic, ask what they want to think through.
 
 > **Working question** — How can we get reviews finished before release day?
 >
@@ -30,7 +30,8 @@ Choose the skill or reference that fits the current obstacle. If several fit, as
 - Use the [short diagnostic guide](references/diagnosis.md) if a diagnostic skill is unavailable, priorities compete, or two explanations need a test.
 - [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a proposal needs scrutiny.
 - [Compare strategies and choices](references/strategy.md) when the user needs to stand out, faces resistance to change, has too many ideas to prioritize or needs to weigh a shortlist.
-- When the user wants coaching on a goal, feels stuck following through or needs to choose a step they are willing to take, use the installed `grow-model` skill. If unavailable, use the [short coaching guide](references/action.md).
+- When the user wants a small sign of progress, wants to build on a better moment or is tired of revisiting the problem's history, use the installed `sfbc` skill. If unavailable, use the [brief coaching guide](references/action.md).
+- When the user wants to clarify a goal, weigh options and choose what they're willing to commit to, use the installed `grow-model` skill. If unavailable, use the [goal coaching guide](references/action.md).
 - When the user has chosen a project and needs to organize its parts, dependencies and next actions, use the installed `gtd-natural-planning-model` skill. If unavailable, use the [short planning guide](references/action.md).
 - [Plan and improve](references/action.md) when the obstacle is unclear ownership, a deadline, changing requirements, or a process that needs improvement.
 

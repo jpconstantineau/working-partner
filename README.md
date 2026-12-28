@@ -9,7 +9,7 @@ want to use the skills. Install the Duck with its companion skills to
 give it access to the full coaching, diagnostic and planning guides.
 
 ```sh
-npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck grow-model issue-tree systems-thinking fishbone five-whys gtd-natural-planning-model
+npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck sfbc grow-model issue-tree systems-thinking fishbone five-whys gtd-natural-planning-model
 ```
 
 Keep just one name after `--skill` to install it on its own. Follow the
@@ -37,6 +37,18 @@ The Duck also includes guides for [breaking down a problem](skills/socratic-rubb
 [weighing strategic choices](skills/socratic-rubber-duck/references/strategy.md)
 and [organizing the work](skills/socratic-rubber-duck/references/action.md).
 These come with the Duck and need no separate installation.
+
+## [Solution-Focused Brief Coaching (SFBC)](skills/sfbc/SKILL.md)
+
+Use `$sfbc` in Codex to explore what a small improvement would look like
+and what has already helped. The agent can use [scaling questions](https://www.solutionsacademy.com/blog/how-to-make-standard-coaching-questions-dance-in-the-moment)
+to make a small difference easier to describe.
+
+> I'm tired of picking apart why writing is so hard. Last Thursday I got
+> a paragraph down before breakfast. Help me figure out what I could repeat.
+
+The Duck can use SFBC when you want to regain momentum. You can finish
+with something to notice next time or choose an experiment to try.
 
 ## [GROW Model](skills/grow-model/SKILL.md)
 
