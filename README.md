@@ -197,6 +197,7 @@ folder name, or give the Duck the situation in your own words.
 | [`lean-thinking`](skills/lean-thinking/SKILL.md) | We produce reports in batches that nobody requests. How could real demand drive what we make? |
 | [`theory-of-constraints`](skills/theory-of-constraints/SKILL.md) | Would another packing station let us ship more orders, or is a different step limiting total output? |
 | [`six-sigma-dmaic`](skills/six-sigma-dmaic/SKILL.md) | Error counts vary across shifts. Help us compare rates and keep a verified improvement in place. |
+| [`pdca`](skills/pdca/SKILL.md) | We want to try a checklist for a week. Help us decide in advance how to judge the trial. |
 
 ## Add a skill
 
