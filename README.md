@@ -170,6 +170,7 @@ folder name, or give the Duck the situation in your own words.
 | [`how-might-we`](skills/how-might-we/SKILL.md) | Our brief says “build a chatbot.” Can we turn that into a useful design question? |
 | [`brainstorming`](skills/brainstorming/SKILL.md) | Let’s collect ways to welcome new hires. Save any ranking for later. |
 | [`reverse-brainstorming`](skills/reverse-brainstorming/SKILL.md) | We’re out of ideas. Can we invent the worst onboarding experience and flip it around? |
+| [`scamper`](skills/scamper/SKILL.md) | Walk me through different ways to modify our existing registration form. |
 
 ## Add a skill
 

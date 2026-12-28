@@ -12,7 +12,7 @@
 
 ## Every draft looks like the last one
 
-**SCAMPER.** Pick one feature of an existing product or process. Try one change at a time. Substitute, combine, adapt, modify, put it to another use, eliminate or reverse it. Keep the variations that still serve the goal.
+**SCAMPER** (`scamper`). Pick one feature of an existing product or process. Try one change at a time. Substitute, combine, adapt, modify, put it to another use, eliminate or reverse it. Keep the variations that still serve the goal.
 
 “What would happen if participants chose their project before the workshop?”
 
