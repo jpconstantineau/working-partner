@@ -56,7 +56,7 @@
 
 ## Quality varies across repeated attempts
 
-**Six Sigma (DMAIC).** Define a defect from the recipient's perspective. Establish a baseline with a denominator, compare conditions, test a likely cause and monitor whether the improvement holds. If counts are missing, start with a sample to collect.
+**Six Sigma (DMAIC)** (`six-sigma-dmaic`). Define a defect from the recipient's perspective. Establish a baseline with a denominator, compare conditions, test a likely cause and monitor whether the improvement holds. If counts are missing, start with a sample to collect.
 
 “Out of how many attempts did those five failures occur?”
 

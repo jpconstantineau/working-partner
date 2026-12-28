@@ -196,6 +196,7 @@ folder name, or give the Duck the situation in your own words.
 | [`value-stream-mapping`](skills/value-stream-mapping/SKILL.md) | Trace one claim from filing to payment and show active minutes versus days spent waiting. |
 | [`lean-thinking`](skills/lean-thinking/SKILL.md) | We produce reports in batches that nobody requests. How could real demand drive what we make? |
 | [`theory-of-constraints`](skills/theory-of-constraints/SKILL.md) | Would another packing station let us ship more orders, or is a different step limiting total output? |
+| [`six-sigma-dmaic`](skills/six-sigma-dmaic/SKILL.md) | Error counts vary across shifts. Help us compare rates and keep a verified improvement in place. |
 
 ## Add a skill
 
