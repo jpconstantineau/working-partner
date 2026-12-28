@@ -65,3 +65,7 @@
 **Plan–Do–Check–Act (PDCA) and Kaizen.** Agree on a prediction, a limited trial, a comparison with the baseline and a review point. At review, let the evidence guide whether to keep, adapt or drop the change.
 
 “What would you need to see by Friday to keep doing this next week?”
+
+## Work is produced ahead of need
+
+**Lean Thinking** (`lean-thinking`). Identify what a customer values, distinguish necessary support from avoidable work and test a smaller batch pulled by real demand.
