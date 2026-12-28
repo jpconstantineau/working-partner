@@ -48,7 +48,7 @@ When the shortlist is close, make the trade-off concrete. “How much extra setu
 
 **Inversion** (`inversion`). Before choosing a plan, identify what would guarantee the opposite result. Turn those conditions into guardrails.
 
-**Pre-mortem.** Imagine the chosen plan has failed. Trace a plausible cause to its first warning sign and a safeguard.
+**Pre-mortem** (`pre-mortem`). Imagine the chosen plan has failed. Trace a plausible cause to its first warning sign and a safeguard.
 
 “It's a month later and you've gone back to the old way. What happened?”
 

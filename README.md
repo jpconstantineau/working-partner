@@ -178,6 +178,7 @@ folder name, or give the Duck the situation in your own words.
 | [`double-diamond`](skills/double-diamond/SKILL.md) | We need to choose the right problem first, then explore and test competing solutions. |
 | [`divergent-convergent-thinking`](skills/divergent-convergent-thinking/SKILL.md) | Help us expand beyond our two venue ideas, then narrow the list to three. |
 | [`inversion`](skills/inversion/SKILL.md) | Before we make a plan, what would guarantee we lose our volunteers’ trust? |
+| [`pre-mortem`](skills/pre-mortem/SKILL.md) | Assume our September launch failed. What warning signs could we watch for now? |
 
 ## Add a skill
 
