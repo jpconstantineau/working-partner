@@ -167,6 +167,7 @@ folder name, or give the Duck the situation in your own words.
 | [`expert-consulting`](skills/expert-consulting/SKILL.md) | Please stop coaching and recommend a practical sign-off process for our small editorial team. |
 | [`gtd-capture`](skills/gtd-capture/SKILL.md) | I have a brain dump of errands, promises and ideas. Help me turn it into usable lists. |
 | [`eisenhower-matrix`](skills/eisenhower-matrix/SKILL.md) | Everything is being called urgent. Which deadlines are real and what important work should I protect? |
+| [`how-might-we`](skills/how-might-we/SKILL.md) | Our brief says “build a chatbot.” Can we turn that into a useful design question? |
 
 ## Add a skill
 

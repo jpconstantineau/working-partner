@@ -2,7 +2,7 @@
 
 ## A complaint leaves no room for ideas
 
-**How Might We.** Preserve the real constraint and identify who needs what. Reframe the complaint as an invitation with room for several solutions. Let the user correct the goal.
+**How Might We** (`how-might-we`). Preserve the real constraint and identify who needs what. Reframe the complaint as an invitation with room for several solutions. Let the user correct the goal.
 
 “How could customers get through setup without adding another support shift?”
 
