@@ -5,11 +5,11 @@ Skills and methods for humans and AI to think, plan, and work together.
 ## Install
 
 Run the [skills CLI](https://skills.sh/docs/cli) in the project where you
-want to use the skills. Install both to let the Duck draw on the full
-planning guide.
+want to use the skills. Install all three to give the Duck access to
+both the root cause analysis and project planning guides.
 
 ```sh
-npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck gtd-natural-planning-model
+npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck five-whys gtd-natural-planning-model
 ```
 
 Keep just one name after `--skill` to install it on its own. Follow the
@@ -28,7 +28,23 @@ approach when you're stuck. It keeps track of what you've ruled out and why.
 
 Ask for the working note at any time. It covers the problem, evidence,
 options, and next step. The note stays in chat unless you ask the agent
-to save it. The Duck includes a short planning guide for use on its own.
+to save it. On its own, the Duck uses shorter guides for diagnosis and
+planning. With the other skills installed, it can draw on them without
+naming the method or asking you to repeat yourself.
+
+## [Five Whys](skills/five-whys/SKILL.md)
+
+Use [Five Whys](https://asq.org/quality-resources/five-whys) to trace a
+specific failure back to the conditions that made it possible. In Codex,
+call it directly with `$five-whys`.
+
+> Walk me through the 5 Whys. Yesterday's pottery class started 20 minutes
+> late even though the room and instructors were ready.
+
+The agent follows one lead at a time, separates observations from guesses,
+and records why you ruled out an explanation. It can stop before five
+questions or go further. You leave with a change to test or a specific
+way to check what happened.
 
 ## [GTD Natural Planning Model](skills/gtd-natural-planning-model/SKILL.md)
 
@@ -41,9 +57,6 @@ organize the work and identify concrete next actions.
 > We have a room and three volunteers, but I'm unsure where to start.
 
 In Codex, you can call it by typing `$gtd-natural-planning-model`.
-If you're already talking to the Duck, say what you've decided to pursue
-and where you're stuck. The Duck can use the planning skill without
-asking you to repeat yourself or naming the method.
 
 ## Add a skill
 

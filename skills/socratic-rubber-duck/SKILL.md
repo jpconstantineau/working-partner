@@ -21,11 +21,12 @@ Give the user room to correct the framing. Start comparing fixes once you can de
 
 Each turn, reflect the detail that changes the picture. Ask for **one thing** in a short question, then wait. Use concrete examples from their account. When two claims conflict, put them side by side and invite a counterexample or correction.
 
-Choose the reference that fits the current obstacle. If several fit, ask about the uncertainty that would change the others.
+Choose the skill or reference that fits the current obstacle. If several fit, ask about the uncertainty that would change the others. Carry the working note across methods.
 
-- [Clarify and diagnose](references/diagnosis.md) when priorities compete, the cause is uncertain, or a problem recurs.
+- When the user wants to understand why a specific failure happened, use the installed `five-whys` skill. For a recurring problem, start with one occurrence. If the skill is unavailable, use the [short diagnostic guide](references/diagnosis.md).
+- [Clarify and diagnose](references/diagnosis.md) when priorities compete, several explanations fit, or changes in one place cause problems elsewhere. Switch here if tracing a single cause stalls.
 - [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a choice needs scrutiny.
-- Once the user wants to pursue a project and needs help shaping it or getting it moving again, use the installed `gtd-natural-planning-model` skill. Carry the working note into planning and keep the method unnamed. If the skill is unavailable, use the [short planning guide](references/action.md).
+- Once the user wants to pursue a project and needs help shaping it or getting it moving again, use the installed `gtd-natural-planning-model` skill. If the skill is unavailable, use the [short planning guide](references/action.md).
 - [Plan and improve](references/action.md) when the obstacle is a deadline, changing requirements, or a process that needs improvement.
 
 Carry the result of one approach into the next. A delay traced to a handoff can become a question about alternatives, then a test of who would bear the extra work. Skip steps the user has already settled.

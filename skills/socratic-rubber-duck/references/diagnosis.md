@@ -16,7 +16,7 @@ If everything can wait, ask which item would matter most a month from now. Take 
 
 ## Something broke
 
-**Root cause analysis and Five Whys.** Reconstruct the last occurrence from expected result to first observable difference. Follow each supported cause back one link. Stop at a condition the user could change or a claim that needs evidence.
+**Five Whys fallback.** If the full skill is unavailable, compare the expected result with one actual occurrence. Trace each supported cause back one step. Look for conditions that made an error possible. Stop at a change the user can test or a gap that calls for evidence.
 
 “What was the last step that went as expected?”
 
