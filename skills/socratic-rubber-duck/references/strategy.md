@@ -8,7 +8,7 @@
 
 “Which opportunity could you try with the relationships you already have?”
 
-**Blue Ocean Strategy (ERRC).** When every offer looks alike, ask what customers tolerate because everyone does it. Explore what to eliminate or reduce, then where to raise quality or create something missing. Check that the trade frees resources and matters to the intended audience.
+**Blue Ocean Strategy (ERRC)** (`blue-ocean-strategy`). When every offer looks alike, ask what customers tolerate because everyone does it. Explore what to eliminate or reduce, then where to raise quality or create something missing. Check that the trade frees resources and matters to the intended audience.
 
 “What could you stop offering to make room for something people currently have to arrange themselves?”
 

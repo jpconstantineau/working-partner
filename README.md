@@ -183,6 +183,7 @@ folder name, or give the Duck the situation in your own words.
 | [`six-thinking-hats`](skills/six-thinking-hats/SKILL.md) | Our debate keeps mixing risks, gut feelings and facts. Can we all examine one perspective at a time? |
 | [`swot-analysis`](skills/swot-analysis/SKILL.md) | Where do we stand as a small publisher entering this market? Separate our capabilities from outside conditions. |
 | [`tows-matrix`](skills/tows-matrix/SKILL.md) | We have our SWOT. Help us turn those findings into moves we could test. |
+| [`blue-ocean-strategy`](skills/blue-ocean-strategy/SKILL.md) | All the classes in town offer the same things. How could we attract people who skip them entirely? |
 
 ## Add a skill
 
