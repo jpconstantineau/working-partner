@@ -6,10 +6,10 @@ Skills and methods for humans and AI to think, plan, and work together.
 
 Run the [skills CLI](https://skills.sh/docs/cli) in the project where you
 want to use the skills. Install the Duck with its companion skills to
-give it access to the full diagnostic and planning guides.
+give it access to the full coaching, diagnostic and planning guides.
 
 ```sh
-npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck issue-tree systems-thinking fishbone five-whys gtd-natural-planning-model
+npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck grow-model issue-tree systems-thinking fishbone five-whys gtd-natural-planning-model
 ```
 
 Keep just one name after `--skill` to install it on its own. Follow the
@@ -28,8 +28,8 @@ approach when you're stuck. It keeps track of what you've ruled out and why.
 
 Ask for the working note at any time. It covers the problem, evidence,
 options, and next step. The note stays in chat unless you ask the agent
-to save it. On its own, the Duck uses shorter guides for diagnosis and
-planning. With the other skills installed, it can draw on them without
+to save it. On its own, the Duck uses shorter guides for coaching, diagnosis
+and planning. With the other skills installed, it can draw on them without
 naming the method or asking you to repeat yourself.
 
 The Duck also includes guides for [breaking down a problem](skills/socratic-rubber-duck/references/diagnosis.md),
@@ -37,6 +37,20 @@ The Duck also includes guides for [breaking down a problem](skills/socratic-rubb
 [weighing strategic choices](skills/socratic-rubber-duck/references/strategy.md)
 and [organizing the work](skills/socratic-rubber-duck/references/action.md).
 These come with the Duck and need no separate installation.
+
+## [GROW Model](skills/grow-model/SKILL.md)
+
+Use `$grow-model` in Codex for coaching on a personal or professional goal.
+The [GROW Model](https://www.performanceconsultants.com/resources/the-grow-model/)
+guides you through your goal, current reality, options and willingness to act.
+
+> I want to speak up more in team meetings. I often have something to
+> contribute, but the conversation moves on before I say it. Coach me
+> through what I could try next time.
+
+The Duck can use GROW to help you choose a step you want to take. If
+that step becomes a project with several moving parts, the Duck can
+switch to the GTD Natural Planning Model and keep your earlier decisions.
 
 ## [Issue Trees (MECE)](skills/issue-tree/SKILL.md)
 

@@ -30,7 +30,8 @@ Choose the skill or reference that fits the current obstacle. If several fit, as
 - Use the [short diagnostic guide](references/diagnosis.md) if a diagnostic skill is unavailable, priorities compete, or two explanations need a test.
 - [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a proposal needs scrutiny.
 - [Compare strategies and choices](references/strategy.md) when the user needs to stand out, faces resistance to change, has too many ideas to prioritize or needs to weigh a shortlist.
-- Once the user wants to pursue a project and needs help shaping it or getting it moving again, use the installed `gtd-natural-planning-model` skill. If the skill is unavailable, use the [short planning guide](references/action.md).
+- When the user wants coaching on a goal, feels stuck following through or needs to choose a step they are willing to take, use the installed `grow-model` skill. If unavailable, use the [short coaching guide](references/action.md).
+- When the user has chosen a project and needs to organize its parts, dependencies and next actions, use the installed `gtd-natural-planning-model` skill. If unavailable, use the [short planning guide](references/action.md).
 - [Plan and improve](references/action.md) when the obstacle is unclear ownership, a deadline, changing requirements, or a process that needs improvement.
 
 Carry the result of one approach into the next. A delay traced to a handoff can become a question about alternatives, then a test of who would bear the extra work. Skip steps the user has already settled.
