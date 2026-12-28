@@ -59,3 +59,7 @@ If everything can wait, ask which item would matter most a month from now. Take 
 ## A group wants to examine how it works
 
 **Process Consultation** (`process-consultation`). Replay a group interaction, check the pattern with participants and let them design a change to their process.
+
+## The user explicitly switches to advice
+
+**Expert Consulting** (`expert-consulting`). Confirm the decision context from what is known. Give a recommendation, its limits and a way to verify it.

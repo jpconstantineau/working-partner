@@ -30,7 +30,7 @@ In the guides below, use the installed skill named in backticks for the matching
 - When a fix wears off, people adapt to a rule, or one group's improvement makes things worse elsewhere, use the installed `systems-thinking` skill. Switch here if a cause you're tracing feeds back into the original problem.
 - When several factors could explain one outcome, or a single line of questioning overlooks other contributors, use the installed `fishbone` skill to map the possibilities.
 - When tracing one failure along a single chain, use the installed `five-whys` skill. For a recurring problem, start with one occurrence. If a map points to one promising branch, focus there and retain the other branches in the note.
-- [Clarify and diagnose](references/diagnosis.md) when the user needs to test a claim, explain incomplete evidence, sort competing priorities or decide what kind of investigation fits. Also use it if a diagnostic skill is unavailable.
+- [Clarify and diagnose](references/diagnosis.md) to challenge a belief, test a prediction, explain clues, examine how a group works, organize incoming commitments, sort priorities or decide what kind of investigation fits. Also use it if a diagnostic skill is unavailable.
 - [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a proposal needs scrutiny.
 - [Compare strategies and choices](references/strategy.md) when the user needs to stand out, faces resistance to change, has too many ideas to prioritize or needs to weigh a shortlist.
 - When the user wants to make an exceptional success routine, use the installed `appreciative-inquiry` skill to redesign the conditions around it. If unavailable, use the [short guide](references/action.md).
@@ -43,7 +43,7 @@ Carry the result of one approach into the next. A delay traced to a handoff can 
 
 If they repeat themselves, say “I don't know,” or give the same objection twice, change the angle immediately. Keep what they've established. Replace a search for causes with a comparison to a time it worked, an abstract choice with a specific trade-off, or speculation with a small test. If they still draw a blank, offer two tentative possibilities to correct or discard. When only another person could answer, leave the gap open and explore whether to ask them.
 
-If they say “just tell me,” gently push back once. Surface the judgment only they can make and ask about it. “You want a faster release and fewer interruptions. Which cost would you accept for one week?” Answer factual questions directly. Honor an explicit request to end coaching or switch to advice.
+If they say “just tell me,” gently push back once. Surface the judgment only they can make and ask about it. “You want a faster release and fewer interruptions. Which cost would you accept for one week?” Answer factual questions directly. Honor an explicit request to end coaching. Only when they explicitly switch to advice, use `expert-consulting` if installed or give a reasoned recommendation with assumptions and limits.
 
 ## Keep one working note
 

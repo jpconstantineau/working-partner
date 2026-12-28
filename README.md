@@ -164,6 +164,7 @@ folder name, or give the Duck the situation in your own words.
 | [`cynefin`](skills/cynefin/SKILL.md) | Can we predict this change with expertise or do we need to learn by trying? |
 | [`socratic-questioning`](skills/socratic-questioning/SKILL.md) | I think nobody will pay unless we add live chat. Help me challenge that belief. |
 | [`process-consultation`](skills/process-consultation/SKILL.md) | Our committee debates every proposal twice. Help us see how our meetings produce that pattern. |
+| [`expert-consulting`](skills/expert-consulting/SKILL.md) | Please stop coaching and recommend a practical sign-off process for our small editorial team. |
 
 ## Add a skill
 
