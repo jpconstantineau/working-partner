@@ -181,6 +181,7 @@ folder name, or give the Duck the situation in your own words.
 | [`pre-mortem`](skills/pre-mortem/SKILL.md) | Assume our September launch failed. What warning signs could we watch for now? |
 | [`second-order-thinking`](skills/second-order-thinking/SKILL.md) | Suppose free returns boost sales. What happens next to buying habits and operations? |
 | [`six-thinking-hats`](skills/six-thinking-hats/SKILL.md) | Our debate keeps mixing risks, gut feelings and facts. Can we all examine one perspective at a time? |
+| [`swot-analysis`](skills/swot-analysis/SKILL.md) | Where do we stand as a small publisher entering this market? Separate our capabilities from outside conditions. |
 
 ## Add a skill
 

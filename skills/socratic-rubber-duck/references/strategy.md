@@ -2,7 +2,9 @@
 
 ## The user needs a direction
 
-**SWOT and TOWS.** Separate internal strengths and weaknesses from external opportunities and threats. Pair one internal factor with one external factor to produce a move the user can test. Check the assumption behind the pairing.
+**SWOT Analysis** (`swot-analysis`). Separate internal strengths and weaknesses from external opportunities and threats. Identify the key uncertainty in the assessment.
+
+**TOWS.** Pair one internal factor with one external factor to produce a move the user can test. Check the assumption behind the pairing.
 
 “Which opportunity could you try with the relationships you already have?”
 
