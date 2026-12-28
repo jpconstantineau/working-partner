@@ -24,7 +24,9 @@
 
 ## The deadline is fixed
 
-**Work breakdown structure and critical path.** Break the outcome into deliverables. Identify dependencies, durations and work that can overlap. Trace the longest dependent sequence and check which delay would actually change the finish date. Mark estimates as such.
+**Work Breakdown Structure** (`work-breakdown-structure`). Break the agreed scope into deliverables. Check coverage and overlaps before estimating work packages.
+
+**Critical path method.** Identify dependencies, durations and work that can overlap. Trace the longest dependent sequence and check which delay would change the finish date. Mark estimates as such.
 
 “What has to be in someone else's hands before they can start?”
 

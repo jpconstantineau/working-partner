@@ -188,6 +188,7 @@ folder name, or give the Duck the situation in your own words.
 | [`impact-effort-matrix`](skills/impact-effort-matrix/SKILL.md) | Which backlog items could save the most staff time for the least setup work? |
 | [`weighted-decision-matrix`](skills/weighted-decision-matrix/SKILL.md) | Can we score these venues with cost twice as important as travel time and see if the ranking holds? |
 | [`pugh-matrix`](skills/pugh-matrix/SKILL.md) | Compare each design to our current one as better, similar or worse. We lack numbers. |
+| [`work-breakdown-structure`](skills/work-breakdown-structure/SKILL.md) | We need a complete hierarchy of deliverables for the move before we estimate anything. |
 
 ## Add a skill
 
