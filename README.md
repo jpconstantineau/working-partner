@@ -157,6 +157,8 @@ In Codex, you can call it by typing `$gtd-natural-planning-model`.
 Each method works independently. In Codex type `$` followed by the linked
 folder name, or give the Duck the situation in your own words.
 
+### Clarify and diagnose
+
 | Skill | Example request |
 | --- | --- |
 | [`hypothesis-driven-problem-solving`](skills/hypothesis-driven-problem-solving/SKILL.md) | We suspect checkout delays cost us renewals. What evidence would change our rollout decision? |
@@ -167,6 +169,11 @@ folder name, or give the Duck the situation in your own words.
 | [`expert-consulting`](skills/expert-consulting/SKILL.md) | Please stop coaching and recommend a practical sign-off process for our small editorial team. |
 | [`gtd-capture`](skills/gtd-capture/SKILL.md) | I have a brain dump of errands, promises and ideas. Help me turn it into usable lists. |
 | [`eisenhower-matrix`](skills/eisenhower-matrix/SKILL.md) | Everything is being called urgent. Which deadlines are real and what important work should I protect? |
+
+### Generate and test options
+
+| Skill | Example request |
+| --- | --- |
 | [`how-might-we`](skills/how-might-we/SKILL.md) | Our brief says “build a chatbot.” Can we turn that into a useful design question? |
 | [`brainstorming`](skills/brainstorming/SKILL.md) | Let’s collect ways to welcome new hires. Save any ranking for later. |
 | [`reverse-brainstorming`](skills/reverse-brainstorming/SKILL.md) | We’re out of ideas. Can we invent the worst onboarding experience and flip it around? |
@@ -181,6 +188,11 @@ folder name, or give the Duck the situation in your own words.
 | [`pre-mortem`](skills/pre-mortem/SKILL.md) | Assume our September launch failed. What warning signs could we watch for now? |
 | [`second-order-thinking`](skills/second-order-thinking/SKILL.md) | Suppose free returns boost sales. What happens next to buying habits and operations? |
 | [`six-thinking-hats`](skills/six-thinking-hats/SKILL.md) | Our debate keeps mixing risks, gut feelings and facts. Can we all examine one perspective at a time? |
+
+### Compare strategies and choices
+
+| Skill | Example request |
+| --- | --- |
 | [`swot-analysis`](skills/swot-analysis/SKILL.md) | Where do we stand as a small publisher entering this market? Separate our capabilities from outside conditions. |
 | [`tows-matrix`](skills/tows-matrix/SKILL.md) | We have our SWOT. Help us turn those findings into moves we could test. |
 | [`blue-ocean-strategy`](skills/blue-ocean-strategy/SKILL.md) | All the classes in town offer the same things. How could we attract people who skip them entirely? |
@@ -188,6 +200,11 @@ folder name, or give the Duck the situation in your own words.
 | [`impact-effort-matrix`](skills/impact-effort-matrix/SKILL.md) | Which backlog items could save the most staff time for the least setup work? |
 | [`weighted-decision-matrix`](skills/weighted-decision-matrix/SKILL.md) | Can we score these venues with cost twice as important as travel time and see if the ranking holds? |
 | [`pugh-matrix`](skills/pugh-matrix/SKILL.md) | Compare each design to our current one as better, similar or worse. We lack numbers. |
+
+### Plan and improve
+
+| Skill | Example request |
+| --- | --- |
 | [`work-breakdown-structure`](skills/work-breakdown-structure/SKILL.md) | We need a complete hierarchy of deliverables for the move before we estimate anything. |
 | [`critical-path-method`](skills/critical-path-method/SKILL.md) | A takes two days. B and C take three and four after A. D takes one after both. Which slips delay delivery? |
 | [`raci`](skills/raci/SKILL.md) | Who should do the work, sign off, give input and get updates for each event handoff? |
@@ -213,6 +230,10 @@ folder name, or give the Duck the situation in your own words.
    ```sh
    npx skills add . --list
    ```
+
+5. Link the new method in this README and include it in the Duck's
+   relevant guide with a short fallback. Add a prompt and answer to the
+   [collection tests](tests/README.md), then check routing across all skills.
 
 Keep any optional `scripts/`, `references/`, and `assets/` inside the skill's
 folder. See the [Agent Skills specification](https://agentskills.io/specification)

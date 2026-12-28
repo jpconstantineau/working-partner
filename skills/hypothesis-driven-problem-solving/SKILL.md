@@ -1,6 +1,6 @@
 ---
 name: hypothesis-driven-problem-solving
-description: "Design the smallest decisive test of a proposed explanation when more research keeps delaying a decision."
+description: "Design the smallest empirical test of a proposed explanation. Use when the user wants a prediction, disconfirming evidence or a stopping point for research before a decision."
 ---
 
 # Hypothesis-Driven Problem Solving

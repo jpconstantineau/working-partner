@@ -22,9 +22,9 @@
 
 “If I watched you take the first step, what would I see you do?”
 
-## The deadline is fixed
+## Scope and scheduling
 
-**Work Breakdown Structure** (`work-breakdown-structure`). Break the agreed scope into deliverables. Check coverage and overlaps before estimating work packages.
+**Work Breakdown Structure** (`work-breakdown-structure`). Break the agreed scope into a hierarchy of deliverables. Check coverage and overlaps before estimating work packages.
 
 **Critical path method** (`critical-path-method`). Identify dependencies, durations and work that can overlap. Trace the longest dependent sequence and check which delay would change the finish date. Mark estimates as such.
 
@@ -63,6 +63,8 @@
 ## A change is plausible but unproven
 
 **Plan–Do–Check–Act (PDCA)** (`pdca`). Agree on a prediction, a limited trial, a comparison with the baseline and a review point. Decide whether to keep, adapt or drop the change.
+
+## The team wants an ongoing improvement practice
 
 **Kaizen** (`kaizen`). Help the people doing the work establish a rhythm for surfacing, trying and sharing small improvements.
 

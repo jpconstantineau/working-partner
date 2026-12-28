@@ -22,7 +22,7 @@ When Socratic Rubber Duck brings you in, continue its working question and note.
 
 ## Draw the diagram
 
-Show the first useful sketch once there are leads to map. Update it when the picture changes and include the current version at a pause or conclusion. Use a fenced plain-text block with a horizontal arrow pointing to the effect, category branches above and below, and short cause labels feeding into them.
+Show the first useful sketch once there are leads to map. If the user asks for a chart with specific categories but no leads, sketch those branches with question marks for unknown causes. Update it when the picture changes and include the current version at a pause or conclusion. Use a fenced plain-text block with a horizontal arrow pointing to the effect, category branches above and below, and short cause labels feeding into them.
 
 ```text
           Scheduling                 Equipment

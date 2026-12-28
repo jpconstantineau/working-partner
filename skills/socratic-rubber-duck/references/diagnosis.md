@@ -50,11 +50,11 @@ If everything can wait, ask which item would matter most a month from now. Take 
 
 “When you expedite one order, what happens to the orders that become urgent tomorrow?”
 
-## Research keeps expanding
+## A proposed explanation needs an empirical test
 
 **Hypothesis-Driven Problem Solving** (`hypothesis-driven-problem-solving`). State the leading claim, what would count against it, and the cheapest check that would change the decision.
 
-## A claim needs challenging
+## A belief needs a counterexample or clearer reasoning
 
 **Socratic Questioning** (`socratic-questioning`). Clarify the claim and ask for evidence or a counterexample. Let the user restate what still holds.
 

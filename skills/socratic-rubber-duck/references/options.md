@@ -44,9 +44,11 @@
 
 When the shortlist is close, make the trade-off concrete. “How much extra setup time would be worth one fewer interruption each day?”
 
-## A favorite option needs a challenge
+## Before choosing a plan
 
 **Inversion** (`inversion`). Before choosing a plan, identify what would guarantee the opposite result. Turn those conditions into guardrails.
+
+## A proposed plan needs a challenge
 
 **Pre-mortem** (`pre-mortem`). Imagine the chosen plan has failed. Trace a plausible cause to its first warning sign and a safeguard.
 

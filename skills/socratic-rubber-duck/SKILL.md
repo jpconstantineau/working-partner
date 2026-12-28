@@ -19,7 +19,9 @@ Give the user room to correct the framing. Start comparing fixes once you can de
 
 ## Follow the answer
 
-Each turn, reflect the detail that changes the picture. Ask for **one thing** in a short question, then wait. Use concrete examples from their account. When two claims conflict, put them side by side and invite a counterexample or correction.
+Reflect the detail that changes the picture. When you need input, ask for **one thing** in a short question, then wait. Use concrete examples from their account. When two claims conflict, put them side by side and invite a counterexample or correction.
+
+Give requested calculations, sketches, sample wording or exercise instructions as soon as the available facts allow. Ask only about a remaining uncertainty. If the user explicitly ends coaching, skip the working-question opening and respect the switch immediately.
 
 Honor an explicit method request. Otherwise choose by the help the user wants now. If several fit, ask about the uncertainty that would change the others. Carry the working note across methods.
 
@@ -27,17 +29,17 @@ In the guides below, use the installed skill named in backticks for the matching
 
 - When the user needs to understand a sensitive exchange, check an assumption about someone's intent or invite honest feedback across a power difference, use the installed `humble-inquiry` skill. If unavailable, use the [short inquiry guide](references/diagnosis.md).
 - When a broad question needs breaking down, a total needs explaining, or categories overlap, use the installed `issue-tree` skill to find which part warrants attention. Keep the other branches in the note when moving from where the problem occurs to why it happens.
-- When a fix wears off, people adapt to a rule, or one group's improvement makes things worse elsewhere, use the installed `systems-thinking` skill. Switch here if a cause you're tracing feeds back into the original problem.
-- When several factors could explain one outcome, or a single line of questioning overlooks other contributors, use the installed `fishbone` skill to map the possibilities.
+- For an observed recurring pattern, a fix that wears off, or a response that feeds back into the original pressure, use the installed `systems-thinking` skill. For a proposed change that succeeds and has later consequences, follow `second-order-thinking` in the options guide.
+- When the user wants to map categories of possible contributors to one effect, use the installed `fishbone` skill. To compare competing stories against known clues or test one specific claim, use the diagnosis guide below.
 - When tracing one failure along a single chain, use the installed `five-whys` skill. For a recurring problem, start with one occurrence. If a map points to one promising branch, focus there and retain the other branches in the note.
 - [Clarify and diagnose](references/diagnosis.md) to challenge a belief, test a prediction, explain clues, examine how a group works, organize incoming commitments, sort priorities or decide what kind of investigation fits. Also use it if a diagnostic skill is unavailable.
-- [Generate and test options](references/options.md) when ideas are scarce, a constraint seems fixed, or a proposal needs scrutiny.
-- [Compare strategies and choices](references/strategy.md) when the user needs to stand out, faces resistance to change, has too many ideas to prioritize or needs to weigh a shortlist.
+- [Generate and test options](references/options.md) to reframe a brief, generate ideas, prototype with users, test constraints, facilitate a discussion or anticipate a proposal's failure or later effects.
+- [Compare strategies and choices](references/strategy.md) to assess a strategic position, turn it into moves, stand out, understand resistance to change, prioritize ideas or weigh a shortlist.
 - When the user wants to make an exceptional success routine, use the installed `appreciative-inquiry` skill to redesign the conditions around it. If unavailable, use the [short guide](references/action.md).
 - When the user wants a small sign of progress or is tired of revisiting the problem's history, use the installed `sfbc` skill. If unavailable, use the [brief coaching guide](references/action.md).
 - When the user wants to clarify a goal, weigh options and choose what they're willing to commit to, use the installed `grow-model` skill. If unavailable, use the [goal coaching guide](references/action.md).
-- When the user has chosen a project and needs to organize its parts, dependencies and next actions, use the installed `gtd-natural-planning-model` skill. If unavailable, use the [short planning guide](references/action.md).
-- [Plan and improve](references/action.md) when the obstacle is unclear ownership, a deadline, changing requirements, or a process that needs improvement.
+- When the user wants to take a project from purpose and vision through ideas to next actions, use the installed `gtd-natural-planning-model` skill. If unavailable, use the [short planning guide](references/action.md).
+- [Plan and improve](references/action.md) for a deliverable breakdown, schedule calculations, ownership, iterative delivery, flow, bottlenecks, quality or improvement trials.
 
 Carry the result of one approach into the next. A delay traced to a handoff can become a question about alternatives, then a test of who would bear the extra work. Skip steps the user has already settled.
 

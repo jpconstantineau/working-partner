@@ -18,6 +18,6 @@ Name the decision and what the group needs from this pass. Everyone looks in the
 - **Black** — Surface credible risks and reasons for caution.
 - **Green** — Invent alternatives or ways around a constraint.
 
-Choose the most neglected perspective first after setting the focus. Save contributions from other perspectives for their turn. For a full session, cover each and return to blue.
+Follow the user's requested sequence. If they leave the order open, start with the most neglected perspective after setting the focus. Save contributions from other perspectives for their turn. For a full session, cover each and return to blue.
 
 Close with areas of agreement, unresolved feelings, claims to check and the decision or next conversation. Preserve dissent.

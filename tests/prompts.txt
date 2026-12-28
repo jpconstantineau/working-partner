@@ -1,0 +1,50 @@
+1. Imagine December has arrived and our agreed relocation plan has failed. What could have gone wrong and how might we spot it early?
+2. My bet is that shipping fees drove cancellations. Design the cheapest test that could prove me wrong before we change pricing.
+3. Coach me toward speaking at a conference. Help me look at where I am, my choices and what I am willing to commit to.
+4. I am exhausted by talking through why I am stuck. What would a slightly easier morning look like, and when have I managed part of that?
+5. Split our drop in profit into subquestions. Every dollar should appear once with nothing unaccounted for.
+6. All gyms look alike. What could we drop, tone down, improve or invent to appeal to people who never join?
+7. Rebuild attendance tracking from the things that absolutely must be true. Which supposed requirements are just tradition?
+8. I took the intern’s silence as agreement. As her boss, how can I find out what she thought while making it safe to disagree?
+9. Place these twenty initiatives into four groups by expected benefit and how much work each requires.
+10. I folded my paper into eight boxes. Guide a one-minute-per-box sketch sprint for checkout screens.
+11. One invoice reached the wrong address. Help me follow that particular sequence back one cause at a time.
+12. Let us collect fundraiser ideas and build on each other’s suggestions. Save judging for later.
+13. How can people on the line make it a habit to suggest, try and share small daily improvements, even after the initial push ends?
+14. Day shift had 6 defective units out of 200, night shift 4 out of 50. Compare rates and help us test causes and control variation over time.
+15. We are stuck. Let’s deliberately design a miserable signup experience and flip those ideas into improvements.
+16. Help me unload errands, half ideas and promises into lists of actions, things to file and things to revisit someday.
+17. The requirements change weekly. Help us cut a usable release, get early feedback and reorder the remaining backlog.
+18. Explore possible problem definitions, pick one, then open up again and test possible solutions. Structure both halves of the project.
+19. The recording has a gap, the clocks disagree and two witnesses heard a bell. Which competing story best fits the incomplete clues?
+20. We listed strengths, weaknesses, opportunities and threats. Pair the internal and external entries to come up with strategic moves.
+21. I believe a good leader must always have an answer. Help me examine the assumptions and find a counterexample to my claim.
+22. We have one proposed change to try next Tuesday. Set a prediction, compare with our baseline afterward and decide whether to keep or revise it.
+23. Our Product Owner wants to count partially tested work in the Increment. How do we handle that at Sprint Review given our Definition of Done?
+24. Assess our position by sorting good and bad things inside the cooperative from favorable and adverse conditions outside it.
+25. A takes 2 days, then B and C take 4 days each in parallel. D takes 1 day after both. Calculate finish time, float and all controlling paths.
+26. Be a sounding board. I am torn about moving my studio. Help me reach my own answer and keep track of what we rule out.
+27. The brief is agreed. In one workshop, generate very different possibilities, then cluster and choose two finalists.
+28. Our guests keep propping the gate open. Help me observe what they need and try a rough prototype with them.
+29. Cutting handles 80 units a day, assembly 45 and packing 60. Demand is 90. Where should we protect capacity to improve total throughput?
+30. People are split about adopting the rota. Map what pushes the change along versus what holds it back and help me ease resistance.
+31. How can I tell whether a standard rule applies, we need a specialist, or the situation is too unpredictable to do more than probe?
+32. Take my water bottle and suggest changes by swapping materials, combining parts, finding new uses or removing features.
+33. “Buy kiosks” is the whole brief. Can we rewrite it as an open question about visitors’ needs before we suggest features?
+34. Before choosing a strategy, work back from what would guarantee the opposite of our goal and set boundaries for any proposal.
+35. Follow one repair from intake to return and draw every handoff with time being worked versus stuck in a queue.
+36. Our night team pulled off an outstanding handover in March. Help us learn what made that high point possible and make it ordinary across shifts.
+37. We make huge batches of things before anyone orders them. How could we cut waste and make replenishment follow actual consumption?
+38. Every answer sounds like faster checkout. Use a random object or analogy from another industry to jolt us in a new direction.
+39. Sort my tasks by urgency and importance. Which should I schedule or delegate?
+40. The same two members always close debate. Help the committee replay our last meeting and change how we make decisions together.
+41. Give me a numbered tree of deliverables and smaller work packages for the move. I want to check scope coverage before scheduling.
+42. Every time we add emergency slots, regular waits grow, so more patients request emergency slots. Can you map the loop?
+43. Get everyone to consider facts together, then gut reactions, benefits, risks and fresh ideas, one perspective at a time.
+44. Rank options on a 1 to 5 scale. Noise matters three times as much as color. Check whether changing that weight would flip the winner.
+45. Chart possible contributors to bent parts grouped by materials, equipment, people and other branches before we narrow it down.
+46. Assume the discount works. How will customers adapt over the following months and what will suppliers experience as a result?
+47. Walk me from why the community garden matters and a picture of success through loose ideas to organized next actions.
+48. End coaching now. Give me a reasoned recommendation for how a three-person editing team should handle final approvals.
+49. Use our existing pump as the reference and mark each concept better, equal or worse on each criterion. I can’t justify numerical scores.
+50. Make a grid for each output showing who performs the work, who owns the result, who is consulted and who gets notified.
