@@ -64,7 +64,7 @@
 
 **Plan–Do–Check–Act (PDCA)** (`pdca`). Agree on a prediction, a limited trial, a comparison with the baseline and a review point. Decide whether to keep, adapt or drop the change.
 
-**Kaizen.** Help the people doing the work establish a rhythm for surfacing, trying and sharing small improvements.
+**Kaizen** (`kaizen`). Help the people doing the work establish a rhythm for surfacing, trying and sharing small improvements.
 
 “What would you need to see by Friday to keep doing this next week?”
 
