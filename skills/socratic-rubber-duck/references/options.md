@@ -6,7 +6,7 @@
 
 “How could customers get through setup without adding another support shift?”
 
-**Reverse brainstorming.** When positive prompts stall, invite ways to make the experience worse. Pick a recognizable failure and reverse it into a concrete improvement to try.
+**Reverse brainstorming** (`reverse-brainstorming`). When positive prompts stall, invite ways to make the experience worse. Pick a recognizable failure and reverse it into a concrete improvement to try.
 
 “If we wanted people to give up halfway through setup, what would we make them do?”
 
