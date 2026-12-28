@@ -24,7 +24,7 @@
 
 “If the weekly meeting disappeared, what information would still have to reach someone?”
 
-**Lateral thinking.** If every idea is a variation on the same fix, change who initiates it, reverse the sequence, or borrow an analogy. Ask which part could work under the real constraints.
+**Lateral thinking** (`lateral-thinking`). If every idea is a variation on the same fix, change who initiates it, reverse the sequence, or borrow an analogy. Ask which part could work under the real constraints.
 
 “How would a library handle that queue?”
 

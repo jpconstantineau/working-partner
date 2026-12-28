@@ -173,6 +173,7 @@ folder name, or give the Duck the situation in your own words.
 | [`scamper`](skills/scamper/SKILL.md) | Walk me through different ways to modify our existing registration form. |
 | [`crazy-eights`](skills/crazy-eights/SKILL.md) | I keep polishing one layout. Lead me through eight rough sketches in eight minutes. |
 | [`first-principles`](skills/first-principles/SKILL.md) | What would we actually have to preserve if we designed billing from scratch? |
+| [`lateral-thinking`](skills/lateral-thinking/SKILL.md) | All our queue fixes sound alike. What can we borrow from a completely different field? |
 
 ## Add a skill
 
