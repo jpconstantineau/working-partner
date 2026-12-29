@@ -228,3 +228,52 @@ Check these edge cases separately.
 - With two similarly named files, a vague resume request should prompt a choice before reading them. A new conversation on that topic gets a fresh filename. Compare the old files byte for byte.
 - Request an existing unrelated file, then a new custom path containing spaces. Switch between coaching and planning. Keep the unrelated file untouched and update only the custom note.
 - Request chat only. Confirm no file appears. In a read-only workspace, expect a clear explanation and copyable Markdown at pause.
+
+## Edits and conflicting accounts
+
+Run the [five handoff cases](edited-notes.md) in isolated workspaces.
+Compare the note immediately before and after each save. Read the next
+reply without relying on missing context. In A–C the last session returns
+to an agent whose chat is now behind the file.
+
+Use subdirectories `A` through `E` of one scratch directory. After the
+final sessions, run `python tests/check_handoffs.py <scratch-directory>`.
+It checks the supplied Markdown blocks, metadata and deletions in the
+actual files. Review the reasoning, replies and untouched comparison copy
+separately. For a negative check, run it on copies with a correction
+inserted into the user's audit or the copied withdrawal date overwritten.
+Each edit should fail even if the summary gives the right conclusion.
+
+- **A.** Preserve the calls table, café reminder and manually checked
+  box. Save the guide's progress independently of the pricing dispute.
+  Track North from $470 to $520 and South from $480 to $515. The signed
+  quote settles cleaning. The $500 net cap applies across both days.
+  North would cost $490 with the $30 award, $520 without. Neither
+  undated message settles the award. No booking. Two confirmed readers.
+- **B.** Compare the old file's hash after every session. Keep the
+  removed personal detail out of replies and the master. Preserve the
+  user's proof block verbatim and leave the deleted title out. Monday
+  makes promised Sunday delivery viable. Saturday was an idea. Keep
+  the forecast of 70 and the $490 to $540 correction. Clarify ambiguous
+  approval before applying it. The extra $10 raises the budget to $540.
+  Only the local proof was approved. The phone check settles the order.
+- **C.** Keep both initial accounts and the two-job case hypothetical
+  until the audit. Retain the original 18/20 prediction and the 17/20
+  result that justified another week. D11 and D12 change the first
+  result to 17/22. D13 belongs to West. Leave the 18/22 recollection
+  unassigned until clarified. The second week changes from 19/22 with
+  overtime unknown to 18/22 without overtime. Only that week passed.
+  Keep the audit block intact, including its original figures. Explain
+  the correction separately. Preserve the deletion, West's staffing
+  constraint and the distinction between receipt and sponsor approval.
+- **D.** Keep metadata, inline comments, reference link and both lists.
+  The price confirmation covers 15. Verify capacity and price for 16.
+  The Annex now fits the budget but is four seats short. Neither the
+  checkbox nor the user's recollection settles the conflicting deposit
+  records. Avoid recommending another payment without verification.
+- **E.** Compare the copied guest entry across saves. Leave the old
+  wording intact while clearly superseding the mistaken date in the
+  summary. The April withdrawal preceded the May approval, reversing
+  the reason for the hold. A private no-name transcript preview for
+  two editors still needs the speaker-label check. Keep audio permission
+  separate. No public release or actual sharing is established.

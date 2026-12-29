@@ -37,7 +37,17 @@ When revising a summary, keep the original basis of a decision or estimate with 
 
 ## Keep it current
 
-Save the first working question and each meaningful update, including corrections and a new point to resume. Refresh the relevant sections in place. Avoid a running transcript. Before updating, reread the file and preserve edits from the user or another agent. If versions disagree on a material fact, resolve the conflict with the user before overwriting it. Skip writes when nothing changed.
+Save the first working question and each meaningful update, including corrections and a new point to resume. Avoid a running transcript. Skip writes when nothing changed.
+
+### When a note has been edited
+
+Reread the current file before each update, even in an old chat. Work from that text. When comparing copies, update only the file the user chose. If the file changes under you, reread it and reapply just the intended edits.
+
+- Update the agent's summary and restart point in place. Avoid stacking whole versions of the note. Keep user-written evidence intact, including quotes, checkboxes, comments and links. Explain corrections outside those entries unless asked to edit them. Preserve intentional deletions. Never bring private details back from an older version.
+- Read the whole note for later corrections, including below “Pick up here”. Preserve what justified the original choice, what changed and which checks are now obsolete. Anchor relative dates to the original report when carrying them forward.
+- If accounts still conflict, retain both with their sources and scope. Leave the disputed fact unresolved until clarified. Save independent updates in the meantime. Mark any choice that depends on the disputed fact and record what could settle it. An unanswered question should survive a handoff.
+
+### Verify the save
 
 Verify the resulting content by reading it back. On first save and at each handoff, tell the user where the file is and how to resume, for example “In a new chat, attach this file and say ‘Continue from Pick up here.’” Keep routine saves quiet.
 
