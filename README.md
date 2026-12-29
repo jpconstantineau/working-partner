@@ -1,55 +1,119 @@
 # Working Partner
 
-Skills and methods for humans and AI to think, plan, and work together.
+Working Partner is a collection of skills that help you think through
+problems, weigh options and make plans with an AI agent. Each skill
+gives the agent instructions for a particular kind of work.
+
+Start with the **Socratic Rubber Duck**. Describe the situation in your own
+words. The Duck asks one question at a time, challenges assumptions and
+keeps track of what you've learned. You decide what to do next.
+
+Suppose orders keep missing Saturday pickup. Before you spend money on
+another printer, the Duck might ask when the last order finished printing.
+The answer could change what you try next.
+
+[Install the Duck](#install) · [Try your first conversation](docs/tutorials/first-conversation.md) · [Choose by outcome](#choose-by-outcome)
 
 ## Install
 
-Run the [skills CLI](https://skills.sh/docs/cli) in the project where you
-want to use the skills. Install the Duck with its companion skills to
-give it access to the full coaching, diagnostic and planning guides.
+You'll need an agent that supports skills, such as Codex or Claude Code,
+and [Node.js](https://nodejs.org/en/download) with `npx`. The
+[skills CLI](https://github.com/vercel-labs/skills#quick-start) requires
+Node.js 22.20 or later. Open a terminal in the project where you'll use
+the Duck. An empty practice folder works too.
+
+**For your first conversation, install just the Duck.** It includes all
+the guides it needs to choose an approach as you talk.
+
+```sh
+npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck
+```
+
+Choose your agent and project installation if prompted. Run
+`npx skills list` in the same folder. Look for `socratic-rubber-duck` and
+your agent's name. If your agent is missing, repeat the install command
+with `--agent codex` or `--agent claude-code` as appropriate.
+
+<details>
+<summary>Install selected companions or the full collection</summary>
+
+Companions give the Duck more detailed instructions for specific tasks.
+You can also call them directly. Pick the [skills you want](#choose-by-outcome)
+and list their names after `--skill`. This example adds two companions
+for investigating a recurring problem.
+
+```sh
+npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck five-whys fishbone
+```
+
+Use this command to install the entire collection.
 
 ```sh
 npx skills add jpconstantineau/working-partner --skill '*'
 ```
 
-Replace `'*'` with one or more skill names to install a subset. For example,
-`--skill socratic-rubber-duck appreciative-inquiry` installs that pair. Follow the
-prompts to select agents, or append `--agent codex claude-code` to target
-Codex and Claude Code. To install from a local checkout, replace
-`jpconstantineau/working-partner` with the path to that checkout.
+To target both agents, append `--agent codex claude-code`. For a local
+checkout, replace `jpconstantineau/working-partner` with its path.
+
+</details>
+
+<details>
+<summary>Update or remove the Duck</summary>
+
+Run these commands from the project folder as needed.
+
+| Task | Command |
+| --- | --- |
+| Check for an update | `npx skills check socratic-rubber-duck --project` |
+| Update the Duck | `npx skills update socratic-rubber-duck --project` |
+| Remove the Duck from the project | `npx skills remove socratic-rubber-duck` |
+
+Use an installed companion's name in place of `socratic-rubber-duck` to
+manage it separately. Run `npx skills list` to see what remains installed.
+
+</details>
 
 ## [Socratic Rubber Duck](skills/socratic-rubber-duck/SKILL.md)
 
-Think through a problem with an agent that asks one question at a time.
-It writes down the question first, challenges assumptions, and changes
-approach when you're stuck. It keeps track of what you've ruled out and why.
+Open a new chat with your agent in the folder where you installed the Duck.
 
-> Be my Socratic Rubber Duck. We keep missing Saturday pickup at the
-> makerspace. I'm tempted to buy a second printer. Help me think it through.
+> **Before you start** — If your agent can write files, the Duck
+> automatically saves a working note in `duck-notes/`. To skip the file,
+> include “Keep this in chat only” in your first message. Anyone with
+> access to the folder, its synced copies or backups may see saved notes.
+
+Try this short example in chat only.
+
+> Be my Socratic Rubber Duck. Keep this in chat only. We keep missing
+> Saturday pickup at the makerspace. I'm tempted to buy a second printer.
+> Help me think it through.
+
+Look for a **Working question** about getting orders ready on time and
+one question about what happened. To practice the whole conversation,
+including a pause and a fresh start, follow
+[Your first conversation](docs/tutorials/first-conversation.md).
 
 ### Save and resume a conversation
 
-If the agent can write files, the Duck automatically saves a Markdown
-note in `duck-notes/<topic>.md` in your current workspace. It gives you
-the path on first save and updates the same file as you work. The note
-captures the question, evidence, choices, reasons and where to pick up.
+The Duck gives you the path to `duck-notes/<topic>.md` on first save
+and updates the same Markdown file as you work. The note captures the
+question, evidence, choices, reasons and where to pick up.
 
-- **Same workspace** — Ask “Resume our repair nights discussion” or give
+- **Same workspace** — Ask “Resume our Saturday pickup discussion” or give
   the exact file path. The Duck checks with you if several notes match.
 - **Different agent or device** — Attach the latest Markdown file or paste
   its contents into a fresh chat. The receiving agent can read it without
   installing a skill. To use the full Duck workflow, install the Duck there too.
 
 > Continue from “Pick up here” in the attached working note. Help me
-> think it through one question at a time. The library can now stay
-> open until 9 on the first two Thursdays.
+> think it through one question at a time. This Saturday, nine of ten
+> orders were ready by noon. The last one was still printing.
 
-To choose a location, say “Use `planning/repair.md` for our notes.”
-To avoid saving, say “Keep this in chat only” at the start. If the agent
-can't write files, ask for the Markdown in chat. When creating a new
-`duck-notes/` folder in a Git project, the Duck adds a local ignore rule
-to help keep notes out of commits. Anyone with access to the folder can
-still read them.
+To choose a location, say “Use `planning/pickup.md` for our notes.”
+If the agent can't write files, ask for the Markdown in chat. When creating
+a new `duck-notes/` folder in a Git project, the Duck adds a local ignore
+rule to help keep notes out of commits. Git ignore rules don't prevent
+file sharing, syncing or backups.
 
 ### Choose by outcome
 
