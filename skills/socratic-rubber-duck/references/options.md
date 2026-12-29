@@ -1,6 +1,6 @@
 # Creativity and innovation
 
-Break fixation, generate alternatives, include quieter voices or prototype.
+Break fixation, generate alternatives, include quieter voices or try an idea before investing.
 
 ## Creative Problem Solving (Osborn/Parnes)
 
@@ -41,6 +41,10 @@ For a group dominated by a few voices, give everyone the same prompt. Allow sile
 ## Design Sprint prototype
 
 `design-thinking` — Attractive idea untested. For a time-boxed sprint, choose a user moment and risky assumption. Sketch alternatives individually, select a direction, storyboard and prototype just enough to observe a realistic task. Test with actual users before inferring behavior. Do not imply the prototype is production-ready.
+
+## Pretotyping
+
+`pretotyping` — Before investing, borrow, rehearse or deliver manually to try the real experience. Keep relevant constraints. Specify observable behavior, a limit, a stopping point and what would change the decision. Respect consent and authorization. A proposed trial supplies no evidence. Count actual use for uptake. Payment and scalability are separate questions.
 
 ## Divergent/convergent thinking
 

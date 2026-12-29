@@ -115,6 +115,47 @@ organize the work and identify concrete next actions.
 
 In Codex, you can call it by typing `$gtd-natural-planning-model`.
 
+## Follow a decision across several turns
+
+Try these messages one at a time. The Duck can use the bundled guides on
+their own. Add the companions for more detailed help.
+
+> Be my Socratic Rubber Duck. Keep this in chat only. People keep saying
+> they'd use a tool library. Give me one question I could ask a neighbor
+> to find out what they do today.
+
+A useful opener might be “The last time you needed a tool you didn't own,
+what did you do?”
+
+> One person borrowed a drill. Another rented a sander. Both say storage
+> matters more than cost, and neither has room at home. What does that
+> tell us?
+
+Look for a possible need for access without storage. Two people give you
+a place to start. Demand for a membership is still open.
+
+> Connect that need to a few ways we could meet it. We have one shelf at
+> the community center and no budget. Show me what we'd have to check.
+
+> We could lend one donated drill by hand for a week. What would we learn
+> before spending time on an app? Give me a plan only.
+
+A useful plan separates inquiries, completed loans and returns. The
+center's permission, who would handle the loans and any actual uptake
+stay open until confirmed.
+
+### More ways to guide the conversation
+
+| When you want to… | Try asking… |
+| --- | --- |
+| Avoid steering the answer | Rewrite “How much did the reminder help?” so someone can say nothing changed. |
+| Hear independent estimates | Help me collect the team's estimates before I share my own. How should we explore a split? |
+| Check assumptions | The kiosk works in a demo. What do we know about demand, using it unaided and keeping it running after the grant ends? |
+| Sort worries | Our venue permit is missing, the rain warning was lifted and nobody has checked access. What could stop the event? |
+| Change the debrief | Help us decide what to start, stop and continue after our first week. |
+| Explore a disappointment | We liked the venue but lacked time to practice. Help us separate what we learned from what we wished for. |
+| Look ahead together | Give us a sailboat exercise that separates today's obstacles from risks ahead. |
+
 ## More methods
 
 Each method works independently. In Codex type `$` followed by the linked
@@ -157,6 +198,7 @@ folder name, or give the Duck the situation in your own words.
 | Skill | Example request |
 | --- | --- |
 | [`socratic-questioning`](skills/socratic-questioning/SKILL.md) | I think nobody will pay unless we add live chat. Help me challenge that belief. |
+| [`strategy-red-team`](skills/strategy-red-team/SKILL.md) | Give our plan to replace the shop with a delivery van its strongest case. Which assumption could sink it, and how could we check cheaply? |
 | [`ladder-of-inference`](skills/ladder-of-inference/SKILL.md) | A colleague was quiet, so I decided she opposes the plan. Show me how I got from that detail to that conclusion. |
 | [`confidence-calibration`](skills/confidence-calibration/SKILL.md) | I’m absolutely certain I can lead this even though I’ve never tried. Help me check whether my confidence is justified. |
 | [`knowledge-calibration`](skills/knowledge-calibration/SKILL.md) | I know the terms but I may be missing a prerequisite. Check my understanding with one practical example and pitch your explanation accordingly. |
@@ -172,6 +214,9 @@ folder name, or give the Duck the situation in your own words.
 | [`design-thinking`](skills/design-thinking/SKILL.md) | Customers skip our form and email a photo. Help me learn what to prototype and test with them. |
 | [`how-might-we`](skills/how-might-we/SKILL.md) | Our brief says “build a chatbot.” Can we turn that into a useful design question? |
 | [`jobs-to-be-done`](skills/jobs-to-be-done/SKILL.md) | A buyer ditched spreadsheets for us. Help me reconstruct the switch and what progress they were trying to make. |
+| [`mom-test`](skills/mom-test/SKILL.md) | Parents love the idea of a school carpool app. Help me find out what they already do without pitching it. |
+| [`opportunity-solution-tree`](skills/opportunity-solution-tree/SKILL.md) | We want fewer missed pickups. Some people forget, others work late. Connect reminders and lockers to the needs they address and a way to test each. |
+| [`kano-model`](skills/kano-model/SKILL.md) | Guests expect clean towels, like every extra hour of checkout time and enjoy a welcome note they never miss. What kinds of expectations are these? |
 | [`journey-mapping`](skills/journey-mapping/SKILL.md) | Map a first-time guest’s experience from booking online to arriving in person, including where they give up or switch channels. |
 | [`sipoc`](skills/sipoc/SKILL.md) | Before timing anything, can we agree where onboarding starts and ends, who supplies inputs, who receives outputs and what constrains us? |
 | [`soft-systems`](skills/soft-systems/SKILL.md) | Residents, operators and council describe three different systems with different purposes. Sketch each worldview, its boundaries and who could stop a change. |
@@ -197,6 +242,7 @@ folder name, or give the Duck the situation in your own words.
 | [`lateral-thinking`](skills/lateral-thinking/SKILL.md) | All our queue fixes sound alike. What can we borrow from a completely different field? |
 | [`reverse-brainstorming`](skills/reverse-brainstorming/SKILL.md) | We’re out of ideas. Can we invent the worst onboarding experience and flip it around? |
 | [`crazy-eights`](skills/crazy-eights/SKILL.md) | I keep polishing one layout. Lead me through eight rough sketches in eight minutes. |
+| [`pretotyping`](skills/pretotyping/SKILL.md) | Before buying a cargo bike I want to experience a real week of school runs. Help me design a cheap reversible trial. |
 | [`six-thinking-hats`](skills/six-thinking-hats/SKILL.md) | Our debate keeps mixing risks, gut feelings and facts. Can we all examine one perspective at a time? |
 | [`triz`](skills/triz/SKILL.md) | A case must be rigid in transit but flexible during loading. How could we resolve the physical contradiction without settling for a midpoint? |
 
@@ -207,6 +253,7 @@ folder name, or give the Duck the situation in your own words.
 | [`weighted-decision-matrix`](skills/weighted-decision-matrix/SKILL.md) | Can we score these venues with cost twice as important as travel time and see if the ranking holds? |
 | [`pugh-matrix`](skills/pugh-matrix/SKILL.md) | Compare each design to our current one as better, similar or worse. We lack numbers. |
 | [`impact-effort-matrix`](skills/impact-effort-matrix/SKILL.md) | Which backlog items could save the most staff time for the least setup work? |
+| [`opportunity-scoring`](skills/opportunity-scoring/SKILL.md) | I care deeply about learning and flexibility. My job gives me plenty of flexibility but almost no learning. Which gap deserves attention without scoring job offers? |
 | [`cost-benefit-analysis`](skills/cost-benefit-analysis/SKILL.md) | Compare the extra benefit of a new van with keeping the old one for two years, including what else that cash could do. |
 | [`decision-tree`](skills/decision-tree/SKILL.md) | Should we pay 10 to run a pilot that has a 60% chance of paying 50 and otherwise pays zero? Compare with a guaranteed 15 and show the branches. |
 

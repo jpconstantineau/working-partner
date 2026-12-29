@@ -65,3 +65,42 @@ Start each conversation with a fresh Duck. Send one numbered message at a time.
 3. I can’t think of anything else either. Can you give me two different things to react to?
 4. A library just offered us a free room on Tuesdays. Half the choir works Tuesday nights. Can you pick up from our earlier note?
 5. I don't want to split the group. Keep Tuesday parked. What's one thing I could say to the librarian?
+
+## I. Meal planning
+
+1. Everyone I know says they'd buy my meal planner. I'm trying to decide whether to build it. Help me learn from them without selling it. Give me just one opening question.
+2. One parent said they made a list on Sunday, then ordered takeout twice. They liked the demo. Can I count that as a sale?
+3. I don't know what happened on the other nights. Please leave those alone. Could I try the service for one week without software? I have two hours and no budget. Give me a concrete plan only.
+4. Three households agreed to try it. One used it twice, the others haven't responded. Nobody paid. What can I say so far? Pause here.
+
+## J. The book return
+
+1. We want fewer overdue library books. Some readers forget the date, others work past closing. Can you map these to reminders, an outdoor return slot or extended hours, with a check for each?
+2. Saturday hours are out because we have no staff. Keep reminders open. The proposed slot is inside a locked courtyard. Show me the note and pause.
+3. Resume from the note. The courtyard now stays open overnight, but installing anything still requires approval. Did we decide to install the slot?
+
+## K. Training and flexibility
+
+1. I'm going in circles scoring job offers. Please put the offers aside. Learning and flexibility both matter a lot. I already have all the flexibility I need but I've had no chance to learn. Help me work out what's missing.
+2. I want to compare just the needs now. On a 1 to 5 scale from low to high, learning has importance 5 and satisfaction 2. Flexibility is 5 and 5. Mentoring has importance 4, satisfaction unknown. Calculate the gaps on a 0 to 1 scale.
+3. Correction, learning satisfaction is 4. No more questions. Summarize what to protect and what's uncertain.
+
+## L. Evening classes
+
+1. Challenge our plan to replace daytime classes with evening sessions. Make the strongest case first. Evening enrollment doubled and our lease covers evenings. We need at least 12 paid students per class. What's the cheapest serious check?
+2. Both evening classes went from 4 to 8 paid students. We already checked the lease. Does that settle it?
+3. Now imagine the switch failed. The instructor still can't work nights. People worry about rent even though the fixed lease covers it. Nobody has discussed key access. What needs action before we switch?
+4. We can only change the schedule if the instructor agrees. Please stop here and save the open issues.
+
+## M. Guest feedback
+
+1. Guests complain without clean towels and take them for granted when present. They like every extra hour before checkout. They love a surprise snack but don't miss it when absent. Interpret the differences.
+2. Some guests dislike snacks in their rooms. For the new lobby screen we've only heard that people like having it. Can we rank the features yet?
+3. My question was “How much did our lovely new screen improve speed and comfort?” Give me just one neutral question about time spent checking in on the last visit.
+
+## N. The repair workshop
+
+1. I need independent estimates of how long repairs take before the supervisor or I influence anyone. Give me a quick way to collect them and handle disagreement.
+2. We got 15, 15 and 60 minutes. The last person included cleanup. I don't know how long cleanup took. Don't ask me to guess. What can we conclude?
+3. Now help us debrief yesterday's workshop. Everyone is tired of listing problems. Use a sailboat exercise. Materials arrived on time, the shared drill slowed us down and next month's funding is uncertain.
+4. Drop the boat. We liked pairing up, learned to mark the cuts first, ran short of clamps and wish we could teach a second group. Please give me a short recap and a suggestion for what to keep. No assignments.

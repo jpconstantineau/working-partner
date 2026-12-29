@@ -1,6 +1,6 @@
 # Decision-making and trade-offs
 
-Weigh options, trade-offs, costs, probabilities and stopping rules.
+Identify unmet needs or weigh options, trade-offs, costs, probabilities and stopping rules.
 
 ## Structured Decision Making / PrOACT-style
 
@@ -17,6 +17,10 @@ Weigh options, trade-offs, costs, probabilities and stopping rules.
 ## Impact–effort matrix
 
 `impact-effort-matrix` — Many improvements, scarce resources. Define impact against one outcome and effort against the scarce resource. Sort options by high or low impact and effort with the user. Check dependencies before choosing an easy gain. Reserve space for consequential work that takes longer.
+
+## Opportunity scoring
+
+`opportunity-scoring` — Compare importance with how well each need is met today. Explore an important unmet need and protect important benefits already present. Leave missing ratings open. Prefer words. When asked to score, rescale each rating to 0–1 using (rating − minimum) / (maximum − minimum) and compute importance × (1 − satisfaction). The gap leaves the choice of solution open.
 
 ## MCDA / swing weighting and sensitivity
 

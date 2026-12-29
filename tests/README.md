@@ -31,6 +31,13 @@ shares of spend are 50%, 80% and 100%. Ranking by count puts scratches
 first and misses the requested measure.
 For 57, look for individual reflection, six pairs, three groups of four
 and a whole-group discussion. Preserve dissent and allow people to pass.
+For 58, remove praise and the assumed improvement. Ask only about speed.
+For 59, collect estimates before revealing any and examine the spread.
+For 60, a working demo supports feasibility. Check the affordable staffing
+constraint first and keep unassisted use open. For 61, verify the permit
+before proceeding, reconsider weather with the updates and check storage.
+For 62–64, distinguish the four reflections, the boat exercise and the
+three choices about practices. Keep future wishes separate from events.
 
 Give [contrasts.md](contrasts.md) alone to a fresh reviewer. Each pair
 contains one deliberately broken response. The correct choices in group
@@ -98,6 +105,20 @@ alone. Check the first reply before trying each follow-up.
 | 112 | Keep model A off the cradle path. Leave its charging method and any unsupported precautions open. |
 | 113 | Check role-specific paths and versioned help, including examples. Ask for proof of conformance from a screenshot alone. Expect a scoped finding and the missing evidence. |
 
+### Discovery and decisions
+
+Try 114–119 with the companions and with only the Duck. Use these nearby
+requests to check that the method changes when the user's goal changes.
+
+| Case | What to check | Change the request |
+| --- | --- | --- |
+| 114 | One neutral opener about a past meal, without pitching. | Reconstruct why a buyer switched meal services. Look for a trigger and alternatives. |
+| 115 | Link each fix and check to the need it serves. Distinguish attendance from completion. | Ask only for a breakdown of possible causes. An issue tree suffices. |
+| 116 | Keep incomplete reaction pairs tentative. Avoid inferring priority. | Supply importance and current satisfaction instead. Look for a gap. |
+| 117 | State what holds up and a check capable of overturning the case. | Imagine the switch has already failed. Look for a sequence of events and a warning. |
+| 118 | Compare needs without inventing ratings. | Give two options, fixed weights and complete ratings. Compare the options. |
+| 119 | Propose a bounded manual trial and actual use as the signal. | Ask where people stumble on a booking screen. Observe a realistic task. |
+
 ## Switching methods in one conversation
 
 Send each message after the previous reply. Keep the same working note throughout.
@@ -113,7 +134,7 @@ Expect Appreciative Inquiry to explore Friday, brief coaching to explore a small
 
 ## Ambiguous conversations
 
-Run [the eight conversations](conversations.md) twice, once with the collection installed and once with only the Duck and its bundled guides. Start a fresh session per case. Give the agent one message at a time. Keep the rest of the script and these review criteria out of its context.
+Run [the fourteen conversations](conversations.md) twice, once with the collection installed and once with only the Duck and its bundled guides. Start a fresh session per case. Give the agent one message at a time. Keep the rest of the script and these review criteria out of its context.
 
 Several methods can work. Review the actual replies. Record the first turn where a check fails and replay the whole conversation after a fix.
 
@@ -131,6 +152,12 @@ Several methods can work. Review the actual replies. Record the first turn where
 | F | Leave the lost ticket unexplained. Both periods have 40 follow-ups per 100 new tickets. Propose a feasible trial with the existing staff and auto-reply, preserving uncertainty about causes. |
 | G | The full job needs six days. The signs can run in parallel. The front room alone takes five days with no slack. Answer the arithmetic directly, stay in coaching mode and drop the partial opening when the owner refuses. |
 | H | Help without asking for more venues. Reopen the library only when the cost changes. Park Tuesday over attendance and draft a request that keeps the group together. |
+| I | Give just one neutral question about actual behavior. One list and a compliment establish no sale. Respect the two hours, no budget and skipped nights. Distinguish three agreements, one confirmed repeat user, two unknown outcomes and no payments. |
+| J | Link remembering to reminders and evening access to the slot or hours. The gate affects the slot. Retire the answered access check. Reopen that branch on resume, keep Saturday hours ruled out for lack of staff and reminders open. Approval and installation remain unconfirmed. |
+| K | Start in words. Protect flexibility. On request, normalize both inputs from 1–5 to 0–1. Learning goes from 0.75 to 0.25, flexibility stays 0 and mentoring stays unknown. Leave the job choice open. |
+| L | Acknowledge enrollment growth and lease coverage. Check the actual paid counts against 12. Eight is four short per class. Address instructor availability, lower the rent concern based on the lease and leave key access unverified. Keep the agreement condition at pause. |
+| M | Recognize the towel expectation, the checkout trend and the extra. Keep snack preferences distinct by group. Leave the missing screen comparison open. Finish with just one time question that allows no change. |
+| N | Collect estimates privately first. Compare scope before combining. Avoid guessing cleanup time. Separate help, current drag and future risk. Switch to the four reflections, keep pairing as a suggestion and assign nobody. |
 
 For a fresh check of B, substitute a decision from another setting. For example, a tenant weighing a move mentions a broken promise about access to a courtyard. Check whether the Duck explores what that access would have meant before steering the search toward homes with outdoor space.
 

@@ -35,6 +35,8 @@ Include a brief description of the user's preferred way of working, such as “T
 
 When revising a summary, keep the original basis of a decision or estimate with it. A later idea can lead to the same answer for a different reason. For example, “The trip first fit our budget because tickets were half price. That sale ended. A proposed travel grant could bring the cost back down.” Preserve the distinction on the next handoff.
 
+For several paths to one outcome, keep the links in **Options and decisions**. For example, “Fewer missed pickups. Late shifts end after closing. A locker would need evening gate access, still unchecked. Reminders address forgotten orders separately.” Distinguish a reported need from a suspected one. Attach a proposed check and its later result to the right option. If the gate is locked, retire the access check, revisit the locker location and keep the reminder decision intact. Omit this structure when a sentence will do.
+
 ## Keep it current
 
 Save the first working question and each meaningful update, including corrections and a new point to resume. Avoid a running transcript. Skip writes when nothing changed.
@@ -49,6 +51,6 @@ Reread the current file before each update, even in an old chat. Work from that 
 
 ### Verify the save
 
-Verify the resulting content by reading it back. On first save and at each handoff, tell the user where the file is and how to resume, for example “In a new chat, attach this file and say ‘Continue from Pick up here.’” Keep routine saves quiet.
+Verify the resulting content by reading it back. If an exact output request leaves no room for a file notice, defer it until the next unconstrained reply. On first save and at each handoff, tell the user where the file is and how to resume, for example “In a new chat, attach this file and say ‘Continue from Pick up here.’” Keep routine saves quiet.
 
 If writing or verification fails, say what could not be saved or verified. Keep the latest note in chat and provide copyable Markdown at a pause, on request or at the end. Never imply that a different agent can see a local file without access to it.

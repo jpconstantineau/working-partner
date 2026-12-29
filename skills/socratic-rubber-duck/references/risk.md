@@ -8,7 +8,7 @@ For a risk review, clarify objectives, context and tolerances. Identify events, 
 
 ## Pre-mortem
 
-`pre-mortem` — For a specific plan before or during delivery, imagine it has failed. Trace a plausible cause to its first warning sign and a safeguard.
+`pre-mortem` — For a specific plan before or during delivery, imagine it has failed. Trace a plausible cause to its first warning sign and a safeguard. Separate credible threats, worries weakened by evidence and unexamined concerns. Invite overlooked risks without assuming any. Lack of discussion cannot dismiss a risk. Identify what blocks proceeding, what can wait and what to monitor.
 
 ## Failure Mode and Effects Analysis
 

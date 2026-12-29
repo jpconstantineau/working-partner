@@ -111,3 +111,9 @@
 111. Our technical English dictionary restricts approved meanings and parts of speech. Check this instruction for controlled language and flag anything you cannot verify. “Hold the key down while you turn the knob.”
 112. Use the international information-for-use standard for products to plan a setup sheet for two scanner models. The charging cradle only fits model B.
 113. Apply the international standard for designing software user information. Map what needs to change in help and examples when version 3 moves exports to the owner role.
+114. Everyone says they'd buy my meal planner. Draft a neutral interview opener about what they actually did last week so I can learn without pitching.
+115. We want more apprentices to finish training. They mention transport and confusing assignments. Map those needs to different possible fixes and a test for each, keeping the links visible.
+116. Riders take working lights for granted, like every increase in battery life and enjoy a bell they wouldn't miss. Interpret these different reactions to having or missing each feature.
+117. Give the strongest case for replacing our shops with home delivery, then challenge the assumptions the strategy depends on. Which could we check cheaply before committing?
+118. Help me identify our most underserved need from how important each is and how well we meet it today. We have no proposed fixes yet.
+119. Before building a laundry pickup app, how could we try delivering the service by hand for a week to see if people actually use it?

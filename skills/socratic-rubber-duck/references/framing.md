@@ -1,6 +1,6 @@
 # Problem framing and discovery
 
-Find the right question, customer need, boundary or alternative frame.
+Clarify a question or boundary, investigate demand, connect needs to fixes or revisit an interpretation.
 
 ## Double Diamond
 
@@ -25,6 +25,18 @@ For a vague brief, select the missing detail that changes the scope. Check who, 
 ## Jobs to Be Done
 
 `jobs-to-be-done` — Feature request obscures sought progress. Replay the last switch, trigger, alternatives and constraints. Infer a tentative job and check it with the person. Describe the situation, desired progress and evidence of success in the person's terms. Mark motives provisional and propose an interview question when evidence is missing.
+
+## The Mom Test
+
+`mom-test` — Check demand behind praise. Ask about the last real occasion without pitching the idea. If asked for one opener, stop there. Follow what they did, tried or spent, allowing for no action. Separate observed effort from promises. A workaround alone cannot establish demand for the proposed fix.
+
+## Opportunity Solution Tree
+
+`opportunity-solution-tree` — Connect one desired result to distinct needs, alternative fixes and a test of each promising fix's key assumption. Mark inferred needs. Work on one branch at a time. Retire answered checks. Revise only the links a result challenges and keep other options visible.
+
+## Kano model
+
+`kano-model` — Compare reactions with and without the same feature for the same group. Missing basics disappoint, performance varies with provision and extras delight without being missed. Allow indifference, preference for absence, mixed groups or missing evidence. Keep obligations intact. Classification alone cannot decide priority.
 
 ## Journey Mapping
 
@@ -69,6 +81,10 @@ When a real attempt is surprising, recover the original framing, what happened a
 ## Question Formulation Technique
 
 Start from a neutral focus. Collect questions without answering or judging them. Turn a closed question into an open one and vice versa. Select the question whose answer would most affect the next move.
+
+## Neutral questions
+
+Identify the decision an answer would inform. Ask about one thing people could know. Start with their own words before offering choices. Use a specific period when asking about behavior. Allow for no effect, a different explanation, an unknown answer or a pass. Keep those responses distinct. Check who answered before generalizing.
 
 ## Gain/loss framing effect (Tversky and Kahneman)
 

@@ -111,3 +111,9 @@
 111. asd-ste100
 112. iec-ieee-82079-1
 113. iso-iec-ieee-26514
+114. mom-test
+115. opportunity-solution-tree
+116. kano-model
+117. strategy-red-team
+118. opportunity-scoring
+119. pretotyping

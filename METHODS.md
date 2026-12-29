@@ -13,6 +13,12 @@ without reproducing proprietary assessments or claiming certification.
 Keep disputed evidence visible, especially when calibrating confidence.
 Use the [examples](EXAMPLES.md) for direct requests.
 
+Several discovery, decision and facilitation techniques draw on
+[Paweł Huryn's PM Skills](https://github.com/phuryn/pm-skills).
+The Duck adapts these to one question at a time. For example, you can
+explore an unmet need without scoring it or test one assumption without
+running an entire product discovery workshop.
+
 ## Personal productivity
 
 [Open the guide](skills/socratic-rubber-duck/references/productivity.md) · Unload thoughts, sort lists, check direction, protect time or review commitments.
@@ -52,16 +58,17 @@ Use the [examples](EXAMPLES.md) for direct requests.
 
 ## Better judgment and critical thinking
 
-[Open the guide](skills/socratic-rubber-duck/references/judgment.md) · Challenge a claim, compare certainty with evidence or record a forecast.
+[Open the guide](skills/socratic-rubber-duck/references/judgment.md) · Challenge a claim or strategy, compare certainty with evidence or record a forecast.
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
 | [Socratic questioning](https://github.com/jpconstantineau/working-partner/blob/9c7e3b4e5cd3c9930c7428cac36872e6bd138343/skills/socratic-questioning/SKILL.md) | Conclusion without grounds | [`socratic-questioning`](skills/socratic-questioning/SKILL.md) |
 | [Ladder of Inference](https://training.fema.gov/emiweb/is/is240b/ig%20files/ig_02.pdf#page=32) | Interpret motive or jump to conclusion | [`ladder-of-inference`](skills/ladder-of-inference/SKILL.md) |
 | [Heuristics and biases / Kahneman & Tversky](https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf) | Vivid event, initial anchor or familiar pattern dominates | In the guide |
-| [Dunning–Kruger](https://pubmed.ncbi.nlm.nih.gov/10626367/) / [empirical challenge](https://pubmed.ncbi.nlm.nih.gov/36483762/) | Confidence differs from demonstrated ability | [`confidence-calibration`](skills/confidence-calibration/SKILL.md) |
+| [Dunning–Kruger](https://pubmed.ncbi.nlm.nih.gov/10626367/) / [empirical challenge](https://pubmed.ncbi.nlm.nih.gov/36483762/) / [independent estimates](https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/live-polls/SKILL.md) | Confidence differs from demonstrated ability | [`confidence-calibration`](skills/confidence-calibration/SKILL.md) |
 | [Knowledge calibration / Matt Pocock teach](https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md) | Prerequisite uncertainty changes next question | [`knowledge-calibration`](skills/knowledge-calibration/SKILL.md) |
-| [Hypothesis testing / assumption mapping](https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card) | Plan relies on uncertain claims | [`hypothesis-driven-problem-solving`](skills/hypothesis-driven-problem-solving/SKILL.md) |
+| [Hypothesis testing / assumption mapping](https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card) / [four risk areas](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/identify-assumptions-existing/SKILL.md) | Plan relies on uncertain claims | [`hypothesis-driven-problem-solving`](skills/hypothesis-driven-problem-solving/SKILL.md) |
+| [Strategy red team](https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/strategy-red-team/SKILL.md) | A plan needs a fair challenge before commitment | [`strategy-red-team`](skills/strategy-red-team/SKILL.md) |
 | [Abductive reasoning](https://github.com/jpconstantineau/working-partner/blob/9c7e3b4e5cd3c9930c7428cac36872e6bd138343/skills/abductive-reasoning/SKILL.md) | Clues fit rivals | [`abductive-reasoning`](skills/abductive-reasoning/SKILL.md) |
 | [Actively open-minded thinking](https://www.cambridge.org/core/journals/judgment-and-decision-making/article/role-of-actively-openminded-thinking-in-information-acquisition-accuracy-and-calibration/1D78BE16863F3F6B2D1C8B5307C9C3B3) | Evidence search is one-sided | In the guide |
 | [Decision journal](https://fs.blog/decision-journal/) | Consequential choice with future feedback | [`decision-journal`](skills/decision-journal/SKILL.md) |
@@ -70,7 +77,7 @@ Use the [examples](EXAMPLES.md) for direct requests.
 
 ## Problem framing and discovery
 
-[Open the guide](skills/socratic-rubber-duck/references/framing.md) · Find the right question, customer need, boundary or alternative frame.
+[Open the guide](skills/socratic-rubber-duck/references/framing.md) · Clarify a question or boundary, investigate demand, connect needs to fixes or revisit an interpretation.
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -80,6 +87,9 @@ Use the [examples](EXAMPLES.md) for direct requests.
 | [MECE issue trees](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-master-the-seven-step-problem-solving-process) | Broad analytical question | [`issue-tree`](skills/issue-tree/SKILL.md) |
 | [5W2H](https://asq.org/quality-resources/problem-solving) | Vague brief | In the guide |
 | [Jobs to Be Done](https://www.christenseninstitute.org/theory/jobs-to-be-done/) | Feature request obscures sought progress | [`jobs-to-be-done`](skills/jobs-to-be-done/SKILL.md) |
+| [The Mom Test (Rob Fitzpatrick)](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/interview-script/SKILL.md) | Praise or stated intent leaves demand unclear | [`mom-test`](skills/mom-test/SKILL.md) |
+| [Opportunity Solution Tree (Teresa Torres)](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/opportunity-solution-tree/SKILL.md) | Several needs and fixes compete for one outcome | [`opportunity-solution-tree`](skills/opportunity-solution-tree/SKILL.md) |
+| [Kano model](https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/prioritization-frameworks/SKILL.md) | Expectations differ when a feature is absent | [`kano-model`](skills/kano-model/SKILL.md) |
 | [Experience/journey mapping](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) | Symptoms across steps or channels | [`journey-mapping`](skills/journey-mapping/SKILL.md) |
 | [Affinity/KJ mapping](https://asq.org/quality-resources/affinity) | Scattered qualitative observations | In the guide |
 | [SIPOC+CM](https://asq.org/quality-resources/sipoc) | Unclear scope or handoffs | [`sipoc`](skills/sipoc/SKILL.md) |
@@ -91,6 +101,7 @@ Use the [examples](EXAMPLES.md) for direct requests.
 | [Problem setting and reflective practice (Donald Schön)](https://andymatuschak.org/files/papers/Schon%20-%20The%20Reflective%20Practitioner.pdf#page=49) | A surprising result during practice | In the guide |
 | [Interests rather than positions](https://www.pon.harvard.edu/daily/negotiation-skills-daily/six-guidelines-for-getting-to-yes/) | A specific demand may obscure a need | [`principled-negotiation`](skills/principled-negotiation/SKILL.md), [`humble-inquiry`](skills/humble-inquiry/SKILL.md) |
 | [Question Formulation Technique](https://rightquestion.org/what-is-the-qft/) | The starting question is leading | In the guide |
+| [Neutral questions](https://github.com/phuryn/pm-skills/blob/main/pm-market-research/skills/survey-design/SKILL.md) | A prompt assumes an effect or combines unrelated judgments | In the guide |
 | [Gain/loss framing effect (Tversky and Kahneman)](https://pubmed.ncbi.nlm.nih.gov/7455683/) | Wording sways a preference | In the guide |
 | [Cognitive reappraisal (Gross)](https://pubmed.ncbi.nlm.nih.gov/9457784/) | A distressing interpretation | In the guide |
 | [Appreciative Inquiry](https://appreciativeinquiry.champlain.edu/2021/10/12/the-4-d-model/) / Solution-focused coaching | A better moment might reveal a way forward | [`appreciative-inquiry`](skills/appreciative-inquiry/SKILL.md), [`sfbc`](skills/sfbc/SKILL.md) |
@@ -115,7 +126,7 @@ Use the [examples](EXAMPLES.md) for direct requests.
 
 ## Creativity and innovation
 
-[Open the guide](skills/socratic-rubber-duck/references/options.md) · Break fixation, generate alternatives, include quieter voices or prototype.
+[Open the guide](skills/socratic-rubber-duck/references/options.md) · Break fixation, generate alternatives, include quieter voices or try an idea before investing.
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -129,11 +140,12 @@ Use the [examples](EXAMPLES.md) for direct requests.
 | [TRIZ contradiction analysis](https://triz.org/contradictions/) | Improvement damages another attribute | [`triz`](skills/triz/SKILL.md) |
 | [1-2-4-All](https://www.liberatingstructures.com/1-2-4-all) | Dominant voice inhibits participation | In the guide |
 | [Design Sprint prototype](https://designsprintkit.withgoogle.com/methodology/phase5-prototype) | Attractive idea untested | [`design-thinking`](skills/design-thinking/SKILL.md) |
+| [Pretotyping (Alberto Savoia)](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/brainstorm-experiments-new/SKILL.md) | Uncertain uptake or fit before a costly commitment | [`pretotyping`](skills/pretotyping/SKILL.md) |
 | [Divergent/convergent thinking](https://www.designcouncil.org.uk/resources/the-double-diamond/history-of-the-double-diamond/) | Too few or too many alternatives | [`divergent-convergent-thinking`](skills/divergent-convergent-thinking/SKILL.md) |
 
 ## Decision-making and trade-offs
 
-[Open the guide](skills/socratic-rubber-duck/references/decisions.md) · Weigh options, trade-offs, costs, probabilities and stopping rules.
+[Open the guide](skills/socratic-rubber-duck/references/decisions.md) · Identify unmet needs or weigh options, trade-offs, costs, probabilities and stopping rules.
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -141,6 +153,7 @@ Use the [examples](EXAMPLES.md) for direct requests.
 | [Weighted decision matrix](https://asq.org/quality-resources/decision-matrix) | Comparable shortlist | [`weighted-decision-matrix`](skills/weighted-decision-matrix/SKILL.md) |
 | [Pugh baseline comparison](https://asq.org/quality-progress/articles/decide-and-conquer?id=7cde8c6010e6472bacc1aa3dd8a625b8) | Precise ratings would be guesswork | [`pugh-matrix`](skills/pugh-matrix/SKILL.md) |
 | [Impact–effort matrix](https://asq.org/quality-resources/impact-effort-matrix) | Many improvements, scarce resources | [`impact-effort-matrix`](skills/impact-effort-matrix/SKILL.md) |
+| [Opportunity scoring (Dan Olsen)](https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/prioritization-frameworks/SKILL.md) | Important needs may already be well served | [`opportunity-scoring`](skills/opportunity-scoring/SKILL.md) |
 | [MCDA / swing weighting and sensitivity](https://www.gov.uk/government/publications/green-book-supplementary-guidance-multi-criteria-decision-analysis/use-of-multi-criteria-decision-analysis-in-options-appraisal-of-economic-cases) | Important multiobjective trade-off | [`weighted-decision-matrix`](skills/weighted-decision-matrix/SKILL.md) |
 | [Cost-benefit and opportunity cost](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) | Alternatives compete for resources | [`cost-benefit-analysis`](skills/cost-benefit-analysis/SKILL.md) |
 | [Decision trees and expected value](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) | Sequential choice with credible probabilities | [`decision-tree`](skills/decision-tree/SKILL.md) |
@@ -154,7 +167,7 @@ Use the [examples](EXAMPLES.md) for direct requests.
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
 | [ISO 31000 risk management](https://www.iso.org/standard/31000) | Need systematic risk treatment | In the guide |
-| [Pre-mortem](https://hbr.org/2007/09/performing-a-project-premortem) | Before commitment | [`pre-mortem`](skills/pre-mortem/SKILL.md) |
+| [Pre-mortem](https://hbr.org/2007/09/performing-a-project-premortem) / [tigers, paper tigers and elephants](https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/pre-mortem/SKILL.md) | Before commitment | [`pre-mortem`](skills/pre-mortem/SKILL.md) |
 | [FMEA](https://asq.org/quality-resources/fmea) | Defined function/process | [`fmea`](skills/fmea/SKILL.md) |
 | [Threat modeling](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html) | Need defensible software/system design | [`threat-modeling`](skills/threat-modeling/SKILL.md) |
 | [Cynefin](https://thecynefin.co/about-us/about-cynefin-framework/) | Context determines response | [`cynefin`](skills/cynefin/SKILL.md) |
@@ -264,7 +277,7 @@ Use the [examples](EXAMPLES.md) for direct requests.
 | --- | --- | --- |
 | [What? So What? Now What?](https://www.liberatingstructures.com/what-so-what-now-what/) | Brief reflection | [`what-so-what-now-what`](skills/what-so-what-now-what/SKILL.md) |
 | [ORID / Focused Conversation](https://ica-associates.ca/news/art-of-focused-conversation/) | Different reactions to event | [`orid`](skills/orid/SKILL.md) |
-| [After-Action Review](https://www.who.int/emergencies/operations/emergency-response-reviews/after-action-review) | Event/project ended | [`after-action-review`](skills/after-action-review/SKILL.md) |
+| [After-Action Review](https://www.who.int/emergencies/operations/emergency-response-reviews/after-action-review) / [retrospective formats](https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/retro/SKILL.md) | Event/project ended | [`after-action-review`](skills/after-action-review/SKILL.md) |
 | [Scrum Retrospective](https://scrumguides.org/scrum-guide.html) | Recurring team iteration | [`scrum`](skills/scrum/SKILL.md) |
 | [Blameless postmortem](https://sre.google/sre-book/postmortem-culture/) | Incident/near miss | Guide with [`timeline-barrier-analysis`](skills/timeline-barrier-analysis/SKILL.md), [`fishbone`](skills/fishbone/SKILL.md), [`pdca`](skills/pdca/SKILL.md) |
 | [Gibbs Reflective Cycle](https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/gibbs-reflective-cycle) | Wants deeper personal reflection | In the guide |

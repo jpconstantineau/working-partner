@@ -55,3 +55,10 @@
 55. reflection / Architecture Decision Record
 56. improvement / Pareto analysis
 57. relationships / 1-2-4-All
+58. framing / Neutral questions
+59. judgment / Confidence calibration
+60. judgment / Hypothesis testing / assumption mapping
+61. risk / Pre-mortem
+62. reflection / After-Action Review
+63. reflection / After-Action Review
+64. reflection / After-Action Review

@@ -26,3 +26,7 @@ Give a compact test plan with prediction, rival, evidence needed and what each r
 ## Map assumptions when several claims compete
 
 Before testing a favorite, ask what must be true. Map assumptions by consequences if false and uncertainty. Choose a consequential unknown that could change the decision. State a rival, prediction, disconfirming result and cheapest fair comparison before looking at results.
+
+When the list is narrow, look for a missing assumption. **Value** asks whether the change would meet a real need. **Usability** asks whether people can use it in context. **Feasibility** asks whether it can be delivered. **Viability** asks whether the people, funding and rules can sustain it. Follow only the uncertainty that matters now. A working demo can leave the other three questions open.
+
+Among consequential unknowns, prefer the least costly check that could change the decision. Account for time, effort and dependencies. A cheap check that cannot distinguish the possibilities can wait.

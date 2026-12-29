@@ -55,3 +55,10 @@
 55. Future developers need the context, status and consequences of an architecture choice and a link to what superseded it.
 56. To cut rework costs, rank last month's defects by total spend and show cumulative shares. We fixed 30 scratches at $2 each, 5 dents at $20 each and 2 tears at $20 each.
 57. Two managers dominate our team debrief. Give 12 people a way to reflect alone, compare in pairs and build toward a full discussion. Protect dissent and let people pass.
+58. Rewrite “How much did our excellent training improve your confidence and speed?” as one neutral question about speed in the last shift. Allow no change.
+59. I want the team to estimate the repair time without my forecast influencing theirs. How should we handle the first round and differing estimates?
+60. Our kiosk demo works. We know visitors want the service, but can they use it alone and can we afford to staff it? The rota is available today and a user trial takes a month. Either answer could stop us.
+61. Imagine the fair failed. The permit is missing, the forecast storm moved offshore according to two updates, and nobody has discussed overnight storage. Sort these concerns and what needs attention first.
+62. For a debrief, help us distinguish what we liked, learned, lacked and wished for.
+63. For a project debrief, draw a boat showing our goal, what pushed us along, what held us back and hazards still ahead.
+64. After the field trip we need to agree on a practice to introduce, one to drop and one to keep.

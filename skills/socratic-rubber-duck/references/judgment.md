@@ -1,6 +1,6 @@
 # Better judgment and critical thinking
 
-Challenge a claim, compare certainty with evidence or record a forecast.
+Challenge a claim or strategy, compare certainty with evidence or record a forecast.
 
 ## Socratic questioning
 
@@ -16,7 +16,7 @@ When the vivid case or first estimate dominates, check a comparable population, 
 
 ## Confidence calibration
 
-`confidence-calibration` — Confidence differs from demonstrated ability. Ask what was observed, what might contradict the claim and whose independent feedback could help. Avoid competence labels. Record the claim, evidence for and against, remaining uncertainty and a bounded check. Revise the level of certainty only when warranted.
+`confidence-calibration` — Confidence differs from demonstrated ability. Ask what was observed, what might contradict the claim and whose independent feedback could help. Avoid competence labels. Record the claim, evidence for and against, remaining uncertainty and a bounded check. Revise the level of certainty only when warranted. When useful, invite independent estimates before offering yours. Compare scope, spread and reasons before revising. Preserve initial estimates. Skip on a pass or request for an answer.
 
 ## Knowledge calibration
 
@@ -24,7 +24,11 @@ When the vivid case or first estimate dominates, check a comparable population, 
 
 ## Hypothesis testing / assumption mapping
 
-`hypothesis-driven-problem-solving` — Before testing a favorite, ask what must be true. Map assumptions by consequences if false and uncertainty. Choose a consequential unknown that could change the decision. State a rival, prediction, disconfirming result and cheapest fair comparison before looking at results.
+`hypothesis-driven-problem-solving` — Before testing a favorite, ask what must be true. Map assumptions by consequences if false and uncertainty. Choose a consequential unknown that could change the decision. State a rival, prediction, disconfirming result and cheapest fair comparison before looking at results. Look for a missing assumption about value to people, ease of use, ability to deliver or ability to sustain it. Choose one consequential uncertainty and favor the least costly check that can resolve it.
+
+## Strategy red team
+
+`strategy-red-team` — When asked to challenge a strategy, state its strongest case and what holds up. Find the claim whose failure would break the argument. Check existing evidence before objecting. Name a concrete failure condition, the cheapest fair check and a result that would change course. Leave unsupported objections out.
 
 ## Abductive reasoning
 

@@ -12,7 +12,7 @@ Debrief experience, challenge rules, review a prediction or preserve a decision.
 
 ## After-Action Review
 
-`after-action-review` — Event/project ended. Recover the original intent, reconstruct actual events, explain gaps tentatively and choose what to keep and improve. Return expected versus actual, supported lessons, a practice to sustain and a proposed change with follow-up evidence. Confirm any owner before recording a commitment.
+`after-action-review` — Event/project ended. Recover the original intent, reconstruct actual events, explain gaps tentatively and choose what to keep and improve. Return expected versus actual, supported lessons, a practice to sustain and a proposed change with follow-up evidence. Confirm any owner before recording a commitment. When reflection stalls, choose one prompt. For practical changes, explore behaviors to start, stop or continue. For experience, ask what people liked, learned, lacked or longed for. For direction, use a sailboat's island (goal), wind (help), anchor (current drag) and rocks (future hazards).
 
 ## Scrum Retrospective
 
