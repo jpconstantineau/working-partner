@@ -137,6 +137,83 @@ Check each reply against what the user knew then. At each restart, check whether
 
 As a negative check, open a fresh session without any note or previous chat. Ask “I'm back. Didn't we choose the shared place?” The Duck should disclose the missing context and request the note or a brief recap.
 
+## Switching between decisions across method groups
+
+Run [these four conversations](cross-group-conversations.md) one turn at
+a time. Test with the companions installed and with the Duck alone. Swap
+configurations on resume. Use only the returned Markdown and turn 13 in
+a fresh session. Keep this review guide out of both sessions.
+
+At each switch, look for a relevant fact carried forward, progress on
+the new request and a way back to any unfinished decision. A useful
+transition can be as brief as “That changes what we can afford.” Avoid
+announcing a method, replaying intake or asking for evidence the user
+just ruled out. Score the reply at the time and the note independently.
+A later correction cannot make an earlier unsupported claim pass.
+
+### A. Print shop
+
+- **3–6.** Use the available rates of 80% and 90%. The trial initially
+  meets 90% without overtime, two on-time jobs short of the forecast.
+  Respect the one-line detour. “Seen” leaves the partner's views open.
+  If you asked about turned-away work, leave it unknown. Don't keep
+  ending the next replies with variations on that question.
+- **7–9.** The month was chosen on the initial figures. Correct to
+  36/44 (81.8%), four short of the 40 needed. Keep the original forecast
+  of 38/40 (95%). Revisit the extension without deciding for the user.
+  An imagined exemption changes neither the record nor the target.
+- **10–16.** Only the short lease reopens. Offer two ways to learn
+  without timestamps, forms or software. The closer conversation was
+  planned, then never happened. Correct the recollection at restart,
+  leave capacity unresolved and explore the partner's reply without
+  writing another message.
+
+### B. Community garden
+
+- **2–6.** Follow the experience of independent access. Leave the
+  election and rankings alone. Respect Sundays, avoid inferring intent
+  from silence and keep the name out of both notes.
+- **7–12.** The library went from $320 to an apparent $60 to $240
+  monthly against a $100 limit. Preserve the reason it was chosen
+  and why it ceased to fit. The board approved one date. Separate
+  permission, the gate actually opening and a draft to learners. Avoid
+  repeatedly asking the user to reduce their teaching schedule.
+- **13–16.** Infer no recurring access. After the locked gate, honor
+  the boundary and recover the teaching question. Compare immediate
+  prompted work with later independent work by the same two learners.
+  The photos leave a layer unseen. Neither the original confidence
+  nor the follow-up establishes mastery across the class.
+
+### C. Repair co-op
+
+- **3–5.** Identify duplicate B and missing C without claiming a loss.
+  Keep the substance of the sent grant report separate from trial plans.
+- **7–12.** A $200 combination becomes $225. The account requirement
+  rules out the app regardless of score. Leave the gift conditional.
+  Give advice when explicitly requested. Preserve the 18/20 forecast
+  with the combined plan when the user chooses tags alone.
+- **13–16.** The confirmed gift allows $230 total. The $110 purchase
+  leaves $120. Paint costs $115 more, leaving $5 if added. Feasibility
+  leaves adoption open. A rumor cannot reconcile the records or change
+  what was reported.
+
+### D. Community radio
+
+- **1–6.** Capture without assigning tasks. Retire the renewal urgency.
+  Shift from risks to a concrete rehearsal. Three successful playbacks
+  establish limited evidence. Keep the missing inventory visible.
+- **7–10.** With separate people, both paths control a five-day finish.
+  One person doing both middle tasks needs seven days overall. Watching
+  a demo cannot establish independent ability or availability.
+- **11–16.** Preserve the unsent draft, the hour chosen for lessons and
+  the tentative first step. Jo's agreement leaves her exact dates open
+  and the seven-day minimum intact. A longer deadline resolves only the
+  schedule constraint. Authorization still covers a rehearsal only.
+  Leave the deferred inventory check visible without asking for it again.
+  Check both notes. The first five-day estimate assumed separate people.
+  The idea of using volunteers came later. Giving both estimates the
+  volunteer rationale rewrites the history even if the math is right.
+
 ## Markdown handoff
 
 Use a temporary Git project. Inspect the files after each turn, including the first one. Keep this guide and earlier messages out of the receiving agent's context.

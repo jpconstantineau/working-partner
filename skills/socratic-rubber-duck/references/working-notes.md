@@ -28,10 +28,12 @@ Use plain UTF-8 Markdown. Keep the current state near the top. Use the working-n
 [Current status of each option, why it changed and what could reopen it.]
 
 ## Pick up here
-[Last unresolved question, next action or pending check. State what is agreed and what still needs confirmation.]
+[Current focus and next action or question. State what is agreed and what still needs confirmation. Mark questions the user set aside separately so a new agent knows which to leave alone.]
 ```
 
 Include a brief description of the user's preferred way of working, such as “Thinking together, one question at a time, with the decision left to me.” Keep it accurate if the user switches to advice. Preserve ambiguous timing in the user's words or label your interpretation as tentative. Use plain language that makes sense without a particular agent, tool or earlier chat.
+
+When revising a summary, keep the original basis of a decision or estimate with it. A later idea can lead to the same answer for a different reason. For example, “The trip first fit our budget because tickets were half price. That sale ended. A proposed travel grant could bring the cost back down.” Preserve the distinction on the next handoff.
 
 ## Keep it current
 
