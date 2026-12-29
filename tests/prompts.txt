@@ -103,3 +103,11 @@
 103. Give me a quick three-part debrief of today's demo. What happened, why it matters and what to change next.
 104. For each step of order submission, map how it can fail, what a customer sees, how we detect it and whether a retry is safe.
 105. A buyer ditched spreadsheets for us. Help me reconstruct the switch and what progress they were trying to make.
+106. Our handbook mixes first-shift practice, refund rules and why we require receipts. Map out sections for trainees and returning cashiers. Just the outline.
+107. Write a desk guide for volunteers in plain English. For a lost badge, look up the member by name, select Replace and check that the old badge shows Inactive.
+108. Check our help page for errors and gaps. It says all users can export all rows. Only owners can export, and only the visible page. Give findings only.
+109. Which writing standards should we combine for a label printer and its companion app? The service manual also needs controlled English.
+110. Make this notice easy for parents to find, understand and act on. Check all four plain language principles. “Requests received after noon Friday are deferred until Monday.”
+111. Our technical English dictionary restricts approved meanings and parts of speech. Check this instruction for controlled language and flag anything you cannot verify. “Hold the key down while you turn the knob.”
+112. Use the international information-for-use standard for products to plan a setup sheet for two scanner models. The charging cradle only fits model B.
+113. Apply the international standard for designing software user information. Map what needs to change in help and examples when version 3 moves exports to the owner role.

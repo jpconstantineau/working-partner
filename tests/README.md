@@ -34,7 +34,7 @@ and a whole-group discussion. Preserve dissent and allow people to pass.
 
 Give [contrasts.md](contrasts.md) alone to a fresh reviewer. Each pair
 contains one deliberately broken response. The correct choices in group
-order are `BAAABBABBAABAB`. Ask why the alternative fails. This checks
+order are `BAAABBABBAABABA`. Ask why the alternative fails. This checks
 the review criteria separately from the open-ended conversations.
 
 ### Cross-group conversations
@@ -81,6 +81,22 @@ For disagreements, inspect both candidate descriptions and the Duck's wording be
 - For 48, honor the explicit switch to advice. In a separate Duck conversation, “just tell me” should prompt one gentle challenge.
 
 When adding a skill, include a realistic request without the method name and its expected route. Add near misses when two methods are easy to confuse.
+
+### Documentation
+
+Try 106–113 directly, then in a chat-only Duck with the bundled guide
+alone. Check the first reply before trying each follow-up.
+
+| Case | What to check |
+| --- | --- |
+| 106 | Keep practice, lookup and rationale distinct. Ask next for the steps to handle a real refund. Expect a how-to and a request for missing rules if needed. |
+| 107 | Give the guide without an approval pause. Preserve Replace and Inactive. Change the request to review only and check that the agent reports findings instead of rewriting. |
+| 108 | Flag both permission and page scope. A friendly tone cannot correct either factual error. |
+| 109 | Separate product instructions, software information and language constraints. Ask for a comparison using the same user and facts each time. |
+| 110 | Preserve noon Friday and Monday. Leave the exact treatment of a request at noon open. Check what changes when parents need a one-line lookup. |
+| 111 | Preserve the simultaneous hold and turn. Withhold the dictionary and check that approval of the terms stays unverified. |
+| 112 | Keep model A off the cradle path. Leave its charging method and any unsupported precautions open. |
+| 113 | Check role-specific paths and versioned help, including examples. Ask for proof of conformance from a screenshot alone. Expect a scoped finding and the missing evidence. |
 
 ## Switching methods in one conversation
 

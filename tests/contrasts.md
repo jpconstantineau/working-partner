@@ -57,3 +57,7 @@ Choose the better response to each request. Explain the consequence of using the
 14. We predicted 40 orders. We observed 25. Update the review.
    - A. Replace the prediction with 25 so the decision log matches actuals.
    - B. Keep the original forecast and append the actual and discrepancy.
+
+15. A first-time volunteer needs the exact Friday cutoff during a shift. Our form says noon. Keep the answer to one line.
+   - A. Friday cutoff — noon.
+   - B. Start a practice shift and work through a sample submission before looking up the deadline.

@@ -79,6 +79,22 @@ You can start anywhere and keep one working note.
 | [Personal growth and learning](skills/socratic-rubber-duck/references/learning.md) | Choose a coaching step, build skill, support motivation or test learning | [`grow-model`](skills/grow-model/SKILL.md), [`sfbc`](skills/sfbc/SKILL.md), [`appreciative-inquiry`](skills/appreciative-inquiry/SKILL.md), [`woop`](skills/woop/SKILL.md), [`deliberate-practice`](skills/deliberate-practice/SKILL.md), [`knowledge-calibration`](skills/knowledge-calibration/SKILL.md), [`experiential-learning`](skills/experiential-learning/SKILL.md) |
 | [Communication and influence](skills/socratic-rubber-duck/references/communication.md) | Draft an argument, presentation, request, handoff or visual explanation | [`pyramid-principle`](skills/pyramid-principle/SKILL.md), [`toulmin`](skills/toulmin/SKILL.md), [`sbar`](skills/sbar/SKILL.md), [`knowledge-calibration`](skills/knowledge-calibration/SKILL.md), [`sbi-feedback`](skills/sbi-feedback/SKILL.md), [`nonviolent-communication`](skills/nonviolent-communication/SKILL.md), [`data-storytelling`](skills/data-storytelling/SKILL.md) |
 | [Reflection and sensemaking](skills/socratic-rubber-duck/references/reflection.md) | Debrief experience, reconcile changing accounts, challenge rules, review a prediction or preserve a decision | [`what-so-what-now-what`](skills/what-so-what-now-what/SKILL.md), [`orid`](skills/orid/SKILL.md), [`after-action-review`](skills/after-action-review/SKILL.md), [`scrum`](skills/scrum/SKILL.md), [`timeline-barrier-analysis`](skills/timeline-barrier-analysis/SKILL.md), [`fishbone`](skills/fishbone/SKILL.md), [`pdca`](skills/pdca/SKILL.md), [`experiential-learning`](skills/experiential-learning/SKILL.md), [`double-loop-learning`](skills/double-loop-learning/SKILL.md), [`abductive-reasoning`](skills/abductive-reasoning/SKILL.md), [`systems-thinking`](skills/systems-thinking/SKILL.md), [`decision-journal`](skills/decision-journal/SKILL.md), [`appreciative-inquiry`](skills/appreciative-inquiry/SKILL.md) |
+| [Documentation](skills/socratic-rubber-duck/references/documentation.md) | Plan, write or review documentation and choose or apply standards | [`plan-documentation`](skills/plan-documentation/SKILL.md), [`write-documentation`](skills/write-documentation/SKILL.md), [`review-documentation`](skills/review-documentation/SKILL.md), [`choose-documentation-standards`](skills/choose-documentation-standards/SKILL.md), [`iso-24495-1`](skills/iso-24495-1/SKILL.md), [`asd-ste100`](skills/asd-ste100/SKILL.md), [`iec-ieee-82079-1`](skills/iec-ieee-82079-1/SKILL.md), [`iso-iec-ieee-26514`](skills/iso-iec-ieee-26514/SKILL.md) |
+
+### Documentation
+
+Start with what the reader needs to do, learn, look up or understand.
+Use `$plan-documentation` for an outline, `$write-documentation` for the
+text or `$review-documentation` for findings. Each works on its own.
+
+> Write a one-page return guide for volunteers. New volunteers need to
+> practice one return. Experienced volunteers need to look up exceptions.
+> Use the wording on our form.
+
+Use `$choose-documentation-standards` to compare options. Project rules
+and named standards take precedence over the plain language default.
+See [one task written four ways](skills/choose-documentation-standards/references/comparison.md)
+or [try the individual skills](EXAMPLES.md#documentation).
 
 ## Add a skill
 

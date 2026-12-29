@@ -284,3 +284,29 @@ folder name, or give the Duck the situation in your own words.
 | [`orid`](skills/orid/SKILL.md) | Our volunteers reacted very differently to the meeting. Facilitate rounds for facts, feelings, meaning and a group decision. |
 | [`after-action-review`](skills/after-action-review/SKILL.md) | Now that the exercise is over, compare the team’s original plan with what actually happened and choose what to sustain or improve. |
 | [`double-loop-learning`](skills/double-loop-learning/SKILL.md) | We follow our targets perfectly and every fix still makes things worse. Which governing assumption or goal should we question? |
+
+### Documentation
+
+The same feature can serve four purposes. Suppose a task list assigns
+each task a permanent number, even when two tasks have the same name.
+
+| Reader's situation | Request |
+| --- | --- |
+| An experienced developer is learning the tool | Write a tutorial where I add two sample tasks with the same name and notice their different numbers. |
+| A volunteer needs to finish a real task | Write a how-to for marking the right task complete when names repeat. |
+| A new volunteer needs one fact | Write a reference entry for the task number. Can it change? |
+| A maintainer is trying to understand the design | Explain why a task name alone cannot identify a task. |
+
+For a comparison that keeps the reader and purpose fixed, see
+[one task under four standards](skills/choose-documentation-standards/references/comparison.md).
+
+| Skill | Example request |
+| --- | --- |
+| [`plan-documentation`](skills/plan-documentation/SKILL.md) | Our handbook mixes first-shift practice, refund rules and why we require receipts. Map out sections for trainees and returning cashiers. Just the outline. |
+| [`write-documentation`](skills/write-documentation/SKILL.md) | Write a desk guide for volunteers in plain English. For a lost badge, look up the member by name, select Replace and check that the old badge shows Inactive. |
+| [`review-documentation`](skills/review-documentation/SKILL.md) | Check our help page for errors and gaps. It says all users can export all rows. Only owners can export, and only the visible page. Give findings only. |
+| [`choose-documentation-standards`](skills/choose-documentation-standards/SKILL.md) | Which writing standards should we combine for a label printer and its companion app? The service manual also needs controlled English. |
+| [`iso-24495-1`](skills/iso-24495-1/SKILL.md) | Make this notice easy for parents to find, understand and act on. Check all four plain language principles. “Requests received after noon Friday are deferred until Monday.” |
+| [`asd-ste100`](skills/asd-ste100/SKILL.md) | Our technical English dictionary restricts approved meanings and parts of speech. Check this instruction for controlled language and flag anything you cannot verify. “Hold the key down while you turn the knob.” |
+| [`iec-ieee-82079-1`](skills/iec-ieee-82079-1/SKILL.md) | Use the international information-for-use standard for products to plan a setup sheet for two scanner models. The charging cradle only fits model B. |
+| [`iso-iec-ieee-26514`](skills/iso-iec-ieee-26514/SKILL.md) | Apply the international standard for designing software user information. Map what needs to change in help and examples when version 3 moves exports to the owner role. |

@@ -57,6 +57,7 @@ Read the guide for the user's current need, then choose the smallest move that r
 - [Personal growth and learning](references/learning.md) — Choose a coaching step, build skill, support motivation or test learning.
 - [Communication and influence](references/communication.md) — Draft an argument, presentation, request, handoff or visual explanation.
 - [Reflection and sensemaking](references/reflection.md) — Debrief experience, reconcile changing accounts, challenge rules, review a prediction or preserve a decision.
+- [Documentation](references/documentation.md) — Plan, write or review documentation for a particular reader and choose or apply writing standards.
 
 For a vague complaint, clarify the desired result before tracing causes. For one incident, follow a chain. For several contributors, map categories. For a repeating feedback loop, follow how actions change later conditions. When a proposed fix may be the wrong problem, keep the original question and offer a tentative alternative. Record the user's acceptance or rejection and why. Only they can change the goal.
 

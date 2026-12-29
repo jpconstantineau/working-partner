@@ -28,7 +28,7 @@ def numbered(path):
 def check_catalog(index, catalog, guides):
     """Compare each catalog row with the companion routes in its guide."""
     sections = catalog.split("\n## ")[1:]
-    assert len(sections) == len(guides) == 14, "Missing or extra outcome group"
+    assert len(sections) == len(guides) == 15, "Missing or extra outcome group"
     seen = set()
     count = 0
     for section in sections:

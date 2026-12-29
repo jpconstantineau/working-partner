@@ -274,3 +274,18 @@ Use the [examples](EXAMPLES.md) for direct requests.
 | [Decision journal](https://fs.blog/decision-journal/) | Wants better judgment over time | [`decision-journal`](skills/decision-journal/SKILL.md) |
 | [Architecture Decision Record](https://martinfowler.com/bliki/ArchitectureDecisionRecord.html) | Future readers need why choice made | In the guide |
 | [Appreciative Inquiry 4-D](https://appreciativeinquiry.champlain.edu/2021/10/12/the-4-d-model/) | Wants to repeat exceptional success | [`appreciative-inquiry`](skills/appreciative-inquiry/SKILL.md) |
+
+## Documentation
+
+[Open the guide](skills/socratic-rubber-duck/references/documentation.md) · Choose the reader's purpose, adapt to their situation and apply the relevant writing rules.
+
+| Method and source | Starting point | Where to use it |
+| --- | --- | --- |
+| [Diátaxis compass](https://diataxis.fr/compass/) | Organize a page or documentation set around reader needs | [`plan-documentation`](skills/plan-documentation/SKILL.md) |
+| [Diátaxis documentation writing](https://github.com/github/awesome-copilot/blob/main/skills/documentation-writer/SKILL.md) | Draft or revise a tutorial, how-to, reference or explanation | [`write-documentation`](skills/write-documentation/SKILL.md) |
+| [Documentation quality](https://diataxis.fr/quality/) | Find where a reader gets stuck or a claim lacks support | [`review-documentation`](skills/review-documentation/SKILL.md) |
+| [Choosing standards](skills/choose-documentation-standards/references/comparison.md) | Compare the same task under four standards or combine rules | [`choose-documentation-standards`](skills/choose-documentation-standards/SKILL.md) |
+| [ISO 24495-1:2023](https://www.iso.org/standard/78907.html) | Make written information easy to find, understand and use | [`iso-24495-1`](skills/iso-24495-1/SKILL.md) |
+| [ASD-STE100](https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf) | Use controlled technical English | [`asd-ste100`](skills/asd-ste100/SKILL.md) |
+| [IEC/IEEE 82079-1:2019](https://webstore.iec.ch/en/publication/29075) | Design instructions for using a product | [`iec-ieee-82079-1`](skills/iec-ieee-82079-1/SKILL.md) |
+| [ISO/IEC/IEEE 26514:2022](https://www.iso.org/standard/77451.html) | Design and maintain information for software users | [`iso-iec-ieee-26514`](skills/iso-iec-ieee-26514/SKILL.md) |
