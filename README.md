@@ -38,44 +38,7 @@ Choose your agent and project installation if prompted. Run
 your agent's name. If your agent is missing, repeat the install command
 with `--agent codex` or `--agent claude-code` as appropriate.
 
-<details>
-<summary>Install selected companions or the full collection</summary>
-
-Companions give the Duck more detailed instructions for specific tasks.
-You can also call them directly. Pick the [skills you want](#choose-by-outcome)
-and list their names after `--skill`. This example adds two companions
-for investigating a recurring problem.
-
-```sh
-npx skills add jpconstantineau/working-partner --skill socratic-rubber-duck five-whys fishbone
-```
-
-Use this command to install the entire collection.
-
-```sh
-npx skills add jpconstantineau/working-partner --skill '*'
-```
-
-To target both agents, append `--agent codex claude-code`. For a local
-checkout, replace `jpconstantineau/working-partner` with its path.
-
-</details>
-
-<details>
-<summary>Update or remove the Duck</summary>
-
-Run these commands from the project folder as needed.
-
-| Task | Command |
-| --- | --- |
-| Check for an update | `npx skills check socratic-rubber-duck --project` |
-| Update the Duck | `npx skills update socratic-rubber-duck --project` |
-| Remove the Duck from the project | `npx skills remove socratic-rubber-duck` |
-
-Use an installed companion's name in place of `socratic-rubber-duck` to
-manage it separately. Run `npx skills list` to see what remains installed.
-
-</details>
+[Install companions, update or remove skills](docs/how-to/install-and-update.md) · [Troubleshoot setup](docs/how-to/troubleshoot.md)
 
 ## [Socratic Rubber Duck](skills/socratic-rubber-duck/SKILL.md)
 
@@ -101,37 +64,35 @@ including a pause and a fresh start, follow
 
 ### Save and resume a conversation
 
-The Duck gives you the path to `duck-notes/<topic>.md` on first save
-and updates the same Markdown file as you work. The note captures the
-question, evidence, choices, reasons and where to pick up.
+The Duck keeps your question, evidence, choices and next step together in
+a [working note](docs/reference/working-notes.md). Ask “Resume our Saturday
+pickup discussion” in the same workspace, or attach the latest note
+in a new chat and ask to continue from “Pick up here”.
 
-- **Same workspace** — Ask “Resume our Saturday pickup discussion” or give
-  the exact file path. The Duck checks with you if several notes match.
-- **Different agent or device** — Attach the latest Markdown file or paste
-  its contents into a fresh chat. The receiving agent can read it without
-  installing a skill. To use the full Duck workflow, install the Duck there too.
-
-> Continue from “Pick up here” in the attached working note. Help me
-> think it through one question at a time. This Saturday, nine of ten
-> orders were ready by noon. The last one was still printing.
-
-To choose a location, say “Use `planning/pickup.md` for our notes.”
-If the agent can't write files, ask for the Markdown in chat. When creating
-a new `duck-notes/` folder in a Git project, the Duck adds a local ignore
-rule to help keep notes out of commits. Git ignore rules don't prevent
-file sharing, syncing or backups.
+[Save, edit or transfer a note](docs/how-to/save-and-resume.md) · [Work in chat only](docs/how-to/work-without-saving.md) · [Find a missing note](docs/how-to/troubleshoot.md#i-cant-find-my-note)
 
 ### Choose by outcome
 
-The Duck reads the guide for what you need now. Each guide works on
-its own and points to optional skills for deeper work. Follow a group
-link to see the short techniques, or call a skill directly in Codex
-with `$` followed by its name.
+Describe what you want to accomplish. The Duck can switch approaches as
+you go. If you know the skill you want, you can call it directly in
+Codex with `$` followed by its installed name.
 
-Browse the [method catalog and sources](METHODS.md) or [example requests](EXAMPLES.md).
-For example, use `$gtd-mind-sweep` to uncover loose ends, `$gtd-capture`
-to sort them, or `$gtd-weekly-review` to reconcile existing commitments.
-You can start anywhere and keep one working note.
+| What you need | Start here |
+| --- | --- |
+| “Everything is on my mind.” | [Clear your head](EXAMPLES.md#personal-productivity) |
+| “We keep having the same problem.” | [Compare ways to investigate](docs/how-to/choose-a-skill.md#compare-similar-methods) |
+| “I can't decide between two options.” | [Weigh trade-offs](EXAMPLES.md#decision-making-and-trade-offs) |
+| “We've decided. How do we get started?” | [Plan the work](EXAMPLES.md#planning-and-execution) |
+| “I need to have a difficult conversation.” | [Prepare a question or request](EXAMPLES.md#human-relationships-and-collaboration) |
+| “People get stuck following our instructions.” | [Improve documentation](EXAMPLES.md#documentation) |
+
+[Find a skill by situation](docs/how-to/choose-a-skill.md) · [Example requests](EXAMPLES.md) · [Method catalog and sources](METHODS.md)
+
+<details>
+<summary>Browse all outcome guides and installable companions</summary>
+
+The links below open the instructions the agent uses. Each guide comes
+with the Duck. Companions add detail and can also work independently.
 
 | Outcome guide | What you can do | Installable skills |
 | --- | --- | --- |
@@ -151,6 +112,8 @@ You can start anywhere and keep one working note.
 | [Reflection and sensemaking](skills/socratic-rubber-duck/references/reflection.md) | Debrief experience, reconcile changing accounts, challenge rules, review a prediction or preserve a decision | [`what-so-what-now-what`](skills/what-so-what-now-what/SKILL.md), [`orid`](skills/orid/SKILL.md), [`after-action-review`](skills/after-action-review/SKILL.md), [`scrum`](skills/scrum/SKILL.md), [`timeline-barrier-analysis`](skills/timeline-barrier-analysis/SKILL.md), [`fishbone`](skills/fishbone/SKILL.md), [`pdca`](skills/pdca/SKILL.md), [`experiential-learning`](skills/experiential-learning/SKILL.md), [`double-loop-learning`](skills/double-loop-learning/SKILL.md), [`abductive-reasoning`](skills/abductive-reasoning/SKILL.md), [`systems-thinking`](skills/systems-thinking/SKILL.md), [`decision-journal`](skills/decision-journal/SKILL.md), [`appreciative-inquiry`](skills/appreciative-inquiry/SKILL.md) |
 | [Documentation](skills/socratic-rubber-duck/references/documentation.md) | Plan, write or review documentation and choose or apply standards | [`plan-documentation`](skills/plan-documentation/SKILL.md), [`write-documentation`](skills/write-documentation/SKILL.md), [`review-documentation`](skills/review-documentation/SKILL.md), [`choose-documentation-standards`](skills/choose-documentation-standards/SKILL.md), [`iso-24495-1`](skills/iso-24495-1/SKILL.md), [`asd-ste100`](skills/asd-ste100/SKILL.md), [`iec-ieee-82079-1`](skills/iec-ieee-82079-1/SKILL.md), [`iso-iec-ieee-26514`](skills/iso-iec-ieee-26514/SKILL.md) |
 
+</details>
+
 ### Documentation
 
 Start with what the reader needs to do, learn, look up or understand.
@@ -166,28 +129,14 @@ and named standards take precedence over the plain language default.
 See [one task written four ways](skills/choose-documentation-standards/references/comparison.md)
 or [try the individual skills](EXAMPLES.md#documentation).
 
+## Understand the Duck
+
+- [How Working Partner works](docs/explanation/how-working-partner-works.md) explains why the Duck asks one question at a time and how it changes methods.
+- [Coaching and advice](docs/explanation/coaching-and-advice.md) shows how to ask for a direct answer or recommendation.
+- [Terminology](docs/reference/terminology.md) explains the difference between a skill, a guide and a method.
+
 ## Add a skill
 
-1. Create a folder under `skills/`, such as `skills/meeting-recap/`.
-2. Copy [the template](skills/SKILL.md.template) into the folder as `SKILL.md`.
-3. Set `name` to match the folder name. Use lowercase letters and digits, with
-   single hyphens between words. Describe when to use the skill and replace
-   the example steps with instructions for the agent.
-4. From the repository root, check that the CLI lists the skill without
-   installing it.
-
-   ```sh
-   npx skills add . --list
-   ```
-
-5. Link the new method in this README and include it in the Duck's
-   relevant guide with a short fallback. Update [the catalog](METHODS.md) and [examples](EXAMPLES.md). Add a prompt and answer to the
-   [collection tests](tests/README.md), then check routing across all skills.
-
-Keep any optional `scripts/`, `references/`, and `assets/` inside the skill's
-folder. See the [Agent Skills specification](https://agentskills.io/specification)
-for the full format.
-
-Once pushed to the default branch, the skill is available through
-`npx skills add jpconstantineau/working-partner`. Append `--list` to preview
-the collection.
+Follow the [contributor guide](CONTRIBUTING.md) to add a companion,
+write a short version for the Duck and check the new route. See
+[Testing the collection](tests/README.md) for conversation and handoff checks.

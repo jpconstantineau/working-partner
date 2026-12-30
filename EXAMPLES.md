@@ -1,6 +1,14 @@
 # Example requests
 
-[Browse by outcome](README.md#choose-by-outcome) · [Method catalog](METHODS.md)
+[Find a prompt by situation](docs/how-to/choose-a-skill.md#find-a-starting-point) · [Method catalog](METHODS.md) · [Working Partner](README.md)
+
+Give the Duck a request in your own words or call an installed skill in
+Codex with `$` and its name. To avoid a working note, include
+“Keep this in chat only” in your first Duck message.
+
+Try [one decision over several turns](#follow-a-decision-across-several-turns)
+or [browse the short prompts](#more-methods). The longer examples below
+show what to expect from each approach.
 
 ## [Appreciative Inquiry](skills/appreciative-inquiry/SKILL.md)
 
@@ -89,6 +97,10 @@ what the evidence supports or rules out. Once a branch looks promising,
 the Duck can use Five Whys to trace it further while keeping the other
 possibilities in your notes.
 
+Bring the observed problem and any differences between successful and
+failed cases. If you already know which handoff failed, start with
+[Five Whys](#five-whys) to trace that one chain.
+
 ## [Five Whys](skills/five-whys/SKILL.md)
 
 Use [Five Whys](https://asq.org/quality-resources/five-whys) to trace a
@@ -163,6 +175,8 @@ folder name, or give the Duck the situation in your own words.
 
 ### Personal productivity
 
+For a project with a goal but no clear next step, see [GTD Natural Planning](#gtd-natural-planning-model).
+
 | Skill | Example request |
 | --- | --- |
 | [`gtd-capture`](skills/gtd-capture/SKILL.md) | I have a brain dump of errands, promises and ideas. Help me turn it into usable lists. |
@@ -208,6 +222,8 @@ folder name, or give the Duck the situation in your own words.
 
 ### Problem framing and discovery
 
+To break a broad question into smaller ones, see [Issue Trees](#issue-trees-mece).
+
 | Skill | Example request |
 | --- | --- |
 | [`double-diamond`](skills/double-diamond/SKILL.md) | We need to choose the right problem first, then explore and test competing solutions. |
@@ -224,6 +240,10 @@ folder name, or give the Duck the situation in your own words.
 | [`organizational-four-frames`](skills/organizational-four-frames/SKILL.md) | Why is the reorg failing? Explore roles, staff needs, power struggles and the symbolic meaning of the old office as different explanations. |
 
 ### Diagnosis and systems thinking
+
+Compare [Five Whys](#five-whys) for one failure, [Fishbone](#fishbone-ishikawa-diagram)
+for several possible causes and [Systems Thinking](#systems-thinking) for
+a recurring pattern.
 
 | Skill | Example request |
 | --- | --- |
@@ -286,6 +306,9 @@ Either answer helps narrow what to test before committing.
 
 ### Planning and execution
 
+Start with [GTD Natural Planning](#gtd-natural-planning-model) if you're
+still working out what a finished project looks like.
+
 | Skill | Example request |
 | --- | --- |
 | [`work-breakdown-structure`](skills/work-breakdown-structure/SKILL.md) | We need a complete hierarchy of deliverables for the move before we estimate anything. |
@@ -310,6 +333,9 @@ Either answer helps narrow what to test before committing.
 
 ### Human relationships and collaboration
 
+For a conversation where your role might make it hard for someone to
+speak freely, try [Humble Inquiry](#humble-inquiry).
+
 | Skill | Example request |
 | --- | --- |
 | [`process-consultation`](skills/process-consultation/SKILL.md) | Our committee debates every proposal twice. Help us see how our meetings produce that pattern. |
@@ -319,6 +345,11 @@ Either answer helps narrow what to test before committing.
 | [`stakeholder-mapping`](skills/stakeholder-mapping/SKILL.md) | Who is affected by the move, who has influence and whose voice should we include before the decision? |
 
 ### Personal growth and learning
+
+Try [GROW](#grow-model) to choose a next step,
+[solution-focused coaching](#solution-focused-brief-coaching-sfbc) to
+find a small improvement or [Appreciative Inquiry](#appreciative-inquiry)
+to repeat a success.
 
 | Skill | Example request |
 | --- | --- |

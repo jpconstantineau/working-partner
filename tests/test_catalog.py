@@ -1,9 +1,11 @@
-"""Exercise catalog validation against broken in-memory copies."""
+"""Exercise catalog and documentation validation on isolated examples."""
 
 import re
+import tempfile
 import unittest
+from pathlib import Path
 
-from check import DUCK, ROOT, check_catalog, read
+from check import DUCK, ROOT, check_catalog, check_documentation, read
 
 
 class CatalogTests(unittest.TestCase):
@@ -37,6 +39,40 @@ class CatalogTests(unittest.TestCase):
         broken = self.index.replace("references/learning.md", "references/reflection.md")
         with self.assertRaises(AssertionError):
             check_catalog(broken, self.catalog, self.guides)
+
+
+class DocumentationTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        self.finder = self.root / "docs/how-to/choose-a-skill.md"
+        self.finder.parent.mkdir(parents=True)
+        (self.root / "tests").mkdir()
+        (self.root / "README.md").write_text(
+            "[Find](docs/how-to/choose-a-skill.md) [Help](CONTRIBUTING.md) [Tests](tests/README.md)"
+        )
+        (self.root / "CONTRIBUTING.md").write_text("```markdown\n[Example](proposed.md)\n```")
+        (self.root / "tests/README.md").touch()
+        (self.root / "EXAMPLES.md").write_text("### [Help](README.md)")
+        (self.root / "METHODS.md").write_text("## Help")
+        self.finder.write_text("[Help](../../METHODS.md#help) [Try](../../EXAMPLES.md#help)")
+        check_documentation(self.root)
+
+    def test_missing_anchor(self):
+        (self.root / "EXAMPLES.md").write_text("### Renamed")
+        with self.assertRaisesRegex(AssertionError, "EXAMPLES.md#help"):
+            check_documentation(self.root)
+
+    def test_unreachable_page(self):
+        (self.root / "docs/orphan.md").touch()
+        with self.assertRaisesRegex(AssertionError, "orphan.md"):
+            check_documentation(self.root)
+
+    def test_missing_outcome_in_finder(self):
+        (self.root / "METHODS.md").write_text("## Help\n\n## Learning")
+        with self.assertRaisesRegex(AssertionError, "Learning"):
+            check_documentation(self.root)
 
 
 if __name__ == "__main__":

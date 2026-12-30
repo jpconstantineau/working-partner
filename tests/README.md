@@ -1,7 +1,10 @@
 # Testing the collection
 
 From the repository root, run `uv run --with pyyaml python tests/check.py`.
-This checks skill metadata, README links, the Duck's routes and prompt coverage.
+This checks skill metadata, the Duck's routes and prompt coverage. It
+also follows local Markdown links from the README, checks heading links,
+flags unreachable documentation and checks the [skill finder](../docs/how-to/choose-a-skill.md)
+for example and catalog links to every outcome. Verify external links separately.
 Use `npx skills add . --list` to check CLI discovery.
 
 Run Duck conversations in isolated scratch workspaces. Use a fresh folder
@@ -11,8 +14,9 @@ run, explicitly ask the Duck to keep the conversation in chat.
 ### Testing the outcome guides
 
 Run `uv run --with pyyaml python tests/test_catalog.py` for the routing
-mutation checks. They swap two valid routes, drop a short technique and
-disconnect a guide in memory. Each broken variant should fail validation.
+and documentation checks. They swap two valid routes, drop a short technique,
+disconnect a guide, break a heading link, orphan a page and omit a group
+from the finder. Each broken variant should fail validation.
 
 For each installed skill, use its ID from [expected.txt](expected.txt)
 with the corresponding request from [prompts.txt](prompts.txt) in an

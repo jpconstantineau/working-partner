@@ -52,6 +52,53 @@ def check_catalog(index, catalog, guides):
     return count
 
 
+def prose(text):
+    """Skip fenced examples such as the proposed links in CONTRIBUTING.md."""
+    return re.sub(r"^`{3}[^\n]*\n.*?^`{3}\s*$", "", text, flags=re.M | re.S)
+
+
+def heading_id(title):
+    """GitHub-style fragments for the plain and linked headings used here."""
+    label = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", title)
+    return re.sub(r"[^\w -]", "", label.lower()).replace(" ", "-")
+
+
+def check_documentation(root):
+    """Check local links, navigation from the README and outcome coverage."""
+    root = root.resolve()
+    pages = {
+        root / name for name in
+        ("README.md", "METHODS.md", "EXAMPLES.md", "CONTRIBUTING.md", "tests/README.md")
+    }
+    pages.update((root / "docs").rglob("*.md"))
+    texts = {path: prose(read(path)) for path in pages}
+    visited = set()
+    pending = [root / "README.md"]
+    while pending:
+        path = pending.pop()
+        if path in visited:
+            continue
+        visited.add(path)
+        for link in re.findall(r"\]\(([^)]+)\)", texts[path]):
+            if "://" in link:
+                continue
+            file, _, fragment = link.partition("#")
+            target = (path.parent / file).resolve() if file else path
+            assert target.is_relative_to(root) and target.exists(), (path, link)
+            if target in pages:
+                pending.append(target)
+            if fragment:
+                content = texts[target] if target in texts else prose(read(target))
+                titles = re.findall(r"^#{1,6} (.+)$", content, re.M)
+                assert fragment in {heading_id(t) for t in titles}, (path, link)
+    assert pages == visited, f"Unreachable from README: {pages - visited}"
+
+    finder = texts[root / "docs/how-to/choose-a-skill.md"]
+    for title in re.findall(r"^## (.+)$", texts[root / "METHODS.md"], re.M):
+        for page in ("EXAMPLES.md", "METHODS.md"):
+            assert f"](../../{page}#{heading_id(title)})" in finder, (title, page)
+
+
 def check_collection():
     names = set()
     descriptions = set()
@@ -77,10 +124,7 @@ def check_collection():
     assert routes == names - {DUCK.name}, routes ^ (names - {DUCK.name})
     examples = read(ROOT / "EXAMPLES.md")
     assert set(re.findall(r"\]\(skills/([a-z0-9-]+)/SKILL.md\)", examples)) == routes
-    for path in [ROOT / "README.md", ROOT / "EXAMPLES.md", ROOT / "METHODS.md", TESTS / "README.md"]:
-        for target in re.findall(r"\]\(([^)]+)\)", read(path)):
-            if "://" not in target:
-                assert (path.parent / target.split("#")[0]).exists(), (path, target)
+    check_documentation(ROOT)
 
     techniques = numbered(TESTS / "techniques.txt")
     key = numbered(TESTS / "technique-key.txt")

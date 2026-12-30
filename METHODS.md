@@ -1,11 +1,12 @@
 # Method catalog
 
-Start with the outcome. Each section links to a bundled guide the Duck
-can use without any other installation. The first column links to source
-material or an earlier implementation. The last column links to the
-canonical companion when one exists. Shared entries let you approach
-the same method from different questions. Short techniques, safeguards
-and combinations stay in the guides.
+[Find a method by situation](docs/how-to/choose-a-skill.md#find-a-starting-point) · [Example requests](EXAMPLES.md) · [Working Partner](README.md)
+
+Each group starts with a choice between related methods. Follow a method
+name for its source or an earlier implementation. The last column links
+to installable skills. **In the guide** means the Duck already has the
+technique. **Guide with** means the Duck can combine a short technique
+with the linked companions.
 
 These are conversational adaptations. Named frameworks are credited
 for their underlying ideas. The guides provide prompts and checks,
@@ -27,7 +28,9 @@ Several short techniques below link to the same collection.
 
 ## Personal productivity
 
-[Open the guide](skills/socratic-rubber-duck/references/productivity.md) · Unload thoughts, sort lists, check direction, protect time or review commitments.
+Start with a **mind sweep** if you suspect you've forgotten something. Use **capture and clarification** to sort an existing list. Choose a **weekly review** when the list is already organized but you no longer trust it.
+
+[Example requests](EXAMPLES.md#personal-productivity) · [Duck instructions](skills/socratic-rubber-duck/references/productivity.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -45,7 +48,9 @@ Several short techniques below link to the same collection.
 
 ## Strategic thinking
 
-[Open the guide](skills/socratic-rubber-duck/references/strategy.md) · Choose a market, an advantage, capabilities or organizational alignment.
+Use the **strategy choice cascade** to decide where to compete. If you've chosen a direction, **capability assessment** checks whether you can deliver it repeatedly.
+
+[Example requests](EXAMPLES.md#strategic-thinking) · [Duck instructions](skills/socratic-rubber-duck/references/strategy.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -65,7 +70,9 @@ Several short techniques below link to the same collection.
 
 ## Better judgment and critical thinking
 
-[Open the guide](skills/socratic-rubber-duck/references/judgment.md) · Challenge a claim or strategy, compare certainty with evidence or record a forecast.
+Use **Socratic questioning** to examine the grounds for a claim. For a prediction, **confidence calibration** helps you decide how sure to be and what would change your estimate.
+
+[Example requests](EXAMPLES.md#better-judgment-and-critical-thinking) · [Duck instructions](skills/socratic-rubber-duck/references/judgment.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -86,7 +93,9 @@ Several short techniques below link to the same collection.
 
 ## Problem framing and discovery
 
-[Open the guide](skills/socratic-rubber-duck/references/framing.md) · Clarify a question or boundary, investigate demand, connect needs to fixes or revisit an interpretation.
+Bring the last occasion someone struggled. **Journey mapping** finds where the experience breaks down. An **issue tree** separates possible explanations you can investigate.
+
+[Example requests](EXAMPLES.md#problem-framing-and-discovery) · [Duck instructions](skills/socratic-rubber-duck/references/framing.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -118,7 +127,9 @@ Several short techniques below link to the same collection.
 
 ## Diagnosis and systems thinking
 
-[Open the guide](skills/socratic-rubber-duck/references/diagnosis.md) · Explain a failure, assess competing causes or follow a reinforcing pattern.
+Start with **Five Whys** for one incident or **Fishbone** for competing causes. When only some orders fail, **Is / Is Not** compares them with orders that went through.
+
+[Example requests](EXAMPLES.md#diagnosis-and-systems-thinking) · [Duck instructions](skills/socratic-rubber-duck/references/diagnosis.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -136,7 +147,9 @@ Several short techniques below link to the same collection.
 
 ## Creativity and innovation
 
-[Open the guide](skills/socratic-rubber-duck/references/options.md) · Break fixation, generate alternatives, include quieter voices or try an idea before investing.
+Use **brainstorming** to generate possibilities. If every idea resembles the last one, **reverse brainstorming** starts with ways to make the problem worse and works back to fixes.
+
+[Example requests](EXAMPLES.md#creativity-and-innovation) · [Duck instructions](skills/socratic-rubber-duck/references/options.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -156,7 +169,9 @@ Several short techniques below link to the same collection.
 
 ## Decision-making and trade-offs
 
-[Open the guide](skills/socratic-rubber-duck/references/decisions.md) · Identify unmet needs or weigh options, trade-offs, costs, probabilities and stopping rules.
+Use a **Pugh comparison** to compare proposals with today's arrangement. A **weighted matrix** helps when you can explain both the weights and the ratings. Keep unknowns visible.
+
+[Example requests](EXAMPLES.md#decision-making-and-trade-offs) · [Duck instructions](skills/socratic-rubber-duck/references/decisions.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -175,7 +190,9 @@ Several short techniques below link to the same collection.
 
 ## Risk, uncertainty and resilience
 
-[Open the guide](skills/socratic-rubber-duck/references/risk.md) · Separate uncertainty from disagreement, anticipate failure or plan recovery.
+Before a launch, a **pre-mortem** gives you warning signs to watch for. If the service is interrupted, **business continuity** helps you plan what must keep running.
+
+[Example requests](EXAMPLES.md#risk-uncertainty-and-resilience) · [Duck instructions](skills/socratic-rubber-duck/references/risk.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -196,7 +213,9 @@ Several short techniques below link to the same collection.
 
 ## Planning and execution
 
-[Open the guide](skills/socratic-rubber-duck/references/action.md) · Turn a choice into a project, schedule, ownership, flow or measurable outcomes.
+Use **natural planning** when you have a goal but no path. A **work breakdown structure** identifies deliverables. Once you know the durations and dependencies, the **critical path** tells you which delays affect the finish date.
+
+[Example requests](EXAMPLES.md#planning-and-execution) · [Duck instructions](skills/socratic-rubber-duck/references/action.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -213,7 +232,9 @@ Several short techniques below link to the same collection.
 
 ## Process improvement
 
-[Open the guide](skills/socratic-rubber-duck/references/improvement.md) · Improve repeatable work, quality and throughput or design a trial.
+**Value stream mapping** shows where work waits between steps. Once you have a change in mind, **PDCA** helps you try it on a small scale and decide whether to keep it.
+
+[Example requests](EXAMPLES.md#process-improvement) · [Duck instructions](skills/socratic-rubber-duck/references/improvement.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -231,7 +252,9 @@ Several short techniques below link to the same collection.
 
 ## Human relationships and collaboration
 
-[Open the guide](skills/socratic-rubber-duck/references/relationships.md) · Invite candor, understand stakeholders, negotiate or give feedback.
+Try **Humble Inquiry** to hear another person's perspective. Use **SBI feedback** when you need to describe a particular behavior and its impact.
+
+[Example requests](EXAMPLES.md#human-relationships-and-collaboration) · [Duck instructions](skills/socratic-rubber-duck/references/relationships.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -248,7 +271,9 @@ Several short techniques below link to the same collection.
 
 ## Personal growth and learning
 
-[Open the guide](skills/socratic-rubber-duck/references/learning.md) · Choose a coaching step, build skill, support motivation or test learning.
+Use **GROW** to choose a next step toward a goal. Choose **deliberate practice** when you already know the skill and need feedback on a particular weak point.
+
+[Example requests](EXAMPLES.md#personal-growth-and-learning) · [Duck instructions](skills/socratic-rubber-duck/references/learning.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -266,7 +291,9 @@ Several short techniques below link to the same collection.
 
 ## Communication and influence
 
-[Open the guide](skills/socratic-rubber-duck/references/communication.md) · Draft an argument, presentation, request, handoff or visual explanation.
+The **Pyramid Principle** helps a decision-maker find your recommendation and reasons. For an urgent handoff, **SBAR** makes the situation and requested response explicit.
+
+[Example requests](EXAMPLES.md#communication-and-influence) · [Duck instructions](skills/socratic-rubber-duck/references/communication.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -285,7 +312,9 @@ Several short techniques below link to the same collection.
 
 ## Reflection and sensemaking
 
-[Open the guide](skills/socratic-rubber-duck/references/reflection.md) · Debrief experience, challenge rules, review a prediction or preserve a decision.
+Use **What? So What? Now What?** for a quick reflection. An **after-action review** compares the plan with what happened so the team can choose what to keep or change.
+
+[Example requests](EXAMPLES.md#reflection-and-sensemaking) · [Duck instructions](skills/socratic-rubber-duck/references/reflection.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
@@ -304,7 +333,9 @@ Several short techniques below link to the same collection.
 
 ## Documentation
 
-[Open the guide](skills/socratic-rubber-duck/references/documentation.md) · Choose the reader's purpose, adapt to their situation and apply the relevant writing rules.
+Start with the reader's next task. Ask for a **plan** to organize material, a **draft** to give readers usable text or a **review** to identify where they get stuck.
+
+[Example requests](EXAMPLES.md#documentation) · [Duck instructions](skills/socratic-rubber-duck/references/documentation.md)
 
 | Method and source | Starting point | Where to use it |
 | --- | --- | --- |
