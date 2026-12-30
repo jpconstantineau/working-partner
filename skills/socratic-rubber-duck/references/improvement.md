@@ -2,6 +2,8 @@
 
 Improve repeatable work, quality and throughput or design a trial.
 
+If the proposed fix adds work, check whether [removing a redundant step](options.md#via-negativa) could meet the goal. Verify what the step protects before testing its absence.
+
 ## Lean Thinking
 
 `lean-thinking` — Effort doesn't produce customer value. Identify what a customer values, distinguish necessary support from avoidable work and test a smaller batch pulled by real demand.

@@ -22,7 +22,7 @@ Use plain UTF-8 Markdown. Keep the current state near the top. Use the working-n
 [Current question, success criteria, constraints and scope.]
 
 ## Evidence
-[What happened, what is assumed, corrections and open gaps.]
+[Distinguish user reports, independent checks, inferences and unknowns where the difference matters. Keep corrections and label hypothetical outcomes.]
 
 ## Options and decisions
 [Current status of each option, why it changed and what could reopen it.]

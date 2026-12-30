@@ -41,3 +41,11 @@ For a low-stakes reversible search, agree on minimum acceptable criteria and a s
 ## Integrative Thinking
 
 `integrative-thinking` — Two unattractive trade-offs. Find the distinctive benefit and mechanism of each model. Test whether a third design can retain both.
+
+## Reversibility
+
+Separate the parts of a choice. What would it take to switch back, who would bear the cost and what would waiting rule out? Resolve only the uncertainty that matters for the hard-to-undo part. If a limited trial would help, identify the exit and what the user could learn before it closes. Stop when the user can choose. Revisit only if the stakes or exit terms change.
+
+## Thought experiment
+
+When a real check is impractical, vary one condition and hold the others fixed. Follow the change to the first point where the choice might differ. “Suppose both jobs paid the same. Which would you lean toward?” Treat the answer as a clue about priorities. Preserve the actual offers and any existing choice. If the result depends on an uncertain fact, prefer a feasible check to more speculation.

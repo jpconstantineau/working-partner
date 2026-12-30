@@ -19,6 +19,12 @@ The Duck adapts these to one question at a time. For example, you can
 explore an unmet need without scoring it or test one assumption without
 running an entire product discovery workshop.
 
+The [model router](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-model-router/SKILL.md)
+and [model combination](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-model-combination/SKILL.md)
+in tjboudreaux/cc-thinking-skills informed how the Duck
+[decides when to change approach](docs/explanation/how-much-to-explore.md).
+Several short techniques below link to the same collection.
+
 ## Personal productivity
 
 [Open the guide](skills/socratic-rubber-duck/references/productivity.md) · Unload thoughts, sort lists, check direction, protect time or review commitments.
@@ -55,6 +61,7 @@ running an entire product discovery workshop.
 | [Integrative thinking](https://rogermartin.medium.com/strategy-integrative-thinking-96ac0769709b) | Competing strategies protect different outcomes | [`integrative-thinking`](skills/integrative-thinking/SKILL.md) |
 | [Stacey agreement–certainty matrix](https://www.nccmt.ca/organizational-change/results/30) / [Cynefin](https://cynefin.io/wiki/Cynefin_Domains) | Need to choose planning, investigation, experiment or alignment | [`stacey-matrix`](skills/stacey-matrix/SKILL.md), [`cynefin`](skills/cynefin/SKILL.md) |
 | [Force field analysis](https://asq.org/quality-resources/force-field-analysis) | Strategic change meets resistance | [`force-field-analysis`](skills/force-field-analysis/SKILL.md) |
+| [Effectuation](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-effectuation/SKILL.md) | Explore an uncertain direction using resources already available | In the guide |
 
 ## Better judgment and critical thinking
 
@@ -74,6 +81,8 @@ running an entire product discovery workshop.
 | [Decision journal](https://fs.blog/decision-journal/) | Consequential choice with future feedback | [`decision-journal`](skills/decision-journal/SKILL.md) |
 | [First-principles / strategic choice reasoning](https://rogerlmartin.com/docs/default-source/articles/strategy/scs.pdf) | Conventions treated as axioms | [`first-principles`](skills/first-principles/SKILL.md) |
 | [Expert consulting](https://github.com/jpconstantineau/working-partner/blob/9c7e3b4e5cd3c9930c7428cac36872e6bd138343/skills/expert-consulting/SKILL.md) | User explicitly wants direct advice rather than coaching | [`expert-consulting`](skills/expert-consulting/SKILL.md) |
+| [Steel-manning](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-steel-manning/SKILL.md) | Check the Duck's own favored interpretation | In the guide |
+| [Circle of competence](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-circle-of-competence/SKILL.md) | Check what the Duck can responsibly claim | In the guide |
 
 ## Problem framing and discovery
 
@@ -123,6 +132,7 @@ running an entire product discovery workshop.
 | [Causal loop and stock/flow modeling](https://proceedings.systemdynamics.org/2007/proceed/papers/DU282.pdf#page=5) | Recurring effects or delayed response | [`systems-thinking`](skills/systems-thinking/SKILL.md) |
 | [Leverage points](https://donellameadows.org/wp-content/userfiles/Leverage_Points.pdf) | Repetitive fixes fail | [`systems-thinking`](skills/systems-thinking/SKILL.md) |
 | [Run charts, scatter plots, stratification](https://asq.org/quality-resources/seven-basic-quality-tools) | Variation or apparent association | In the guide |
+| [Map and territory](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-map-territory/SKILL.md) | A record or rule conflicts with observed practice | In the guide |
 
 ## Creativity and innovation
 
@@ -142,6 +152,7 @@ running an entire product discovery workshop.
 | [Design Sprint prototype](https://designsprintkit.withgoogle.com/methodology/phase5-prototype) | Attractive idea untested | [`design-thinking`](skills/design-thinking/SKILL.md) |
 | [Pretotyping (Alberto Savoia)](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/brainstorm-experiments-new/SKILL.md) | Uncertain uptake or fit before a costly commitment | [`pretotyping`](skills/pretotyping/SKILL.md) |
 | [Divergent/convergent thinking](https://www.designcouncil.org.uk/resources/the-double-diamond/history-of-the-double-diamond/) | Too few or too many alternatives | [`divergent-convergent-thinking`](skills/divergent-convergent-thinking/SKILL.md) |
+| [Via Negativa](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-via-negativa/SKILL.md) | An added tool or task might be avoidable | In the guide |
 
 ## Decision-making and trade-offs
 
@@ -159,6 +170,8 @@ running an entire product discovery workshop.
 | [Decision trees and expected value](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) | Sequential choice with credible probabilities | [`decision-tree`](skills/decision-tree/SKILL.md) |
 | [Bounded rationality / satisficing](https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf) | Endless low-stakes reversible search | In the guide |
 | [Integrative Thinking](https://rogerlmartin.com/thought-pillars/integrative-thinking) | Two unattractive trade-offs | [`integrative-thinking`](skills/integrative-thinking/SKILL.md) |
+| [Reversibility](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-reversibility/SKILL.md) | Decide how much deliberation a commitment deserves | In the guide |
+| [Thought experiment](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-thought-experiment/SKILL.md) | Isolate one trade-off when a real trial is out of reach | In the guide |
 
 ## Risk, uncertainty and resilience
 
@@ -179,6 +192,7 @@ running an entire product discovery workshop.
 | [Inversion](https://github.com/jpconstantineau/working-partner/blob/9c7e3b4e5cd3c9930c7428cac36872e6bd138343/skills/inversion/SKILL.md) | Need to prevent unwanted result | [`inversion`](skills/inversion/SKILL.md) |
 | [Second-order thinking](https://github.com/jpconstantineau/working-partner/blob/9c7e3b4e5cd3c9930c7428cac36872e6bd138343/skills/second-order-thinking/SKILL.md) | Proposed change appears successful | [`second-order-thinking`](skills/second-order-thinking/SKILL.md) |
 | [OODA loop](https://www.airuniversity.af.edu/Portals/10/AUPress/Books/Boyd_Errata_page384.pdf) | Reorient a live decision when conditions change faster than a fixed plan or review cycle. | [`ooda-loop`](skills/ooda-loop/SKILL.md) |
+| [Margin of safety](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-margin-of-safety/SKILL.md) | Check how far an estimate can slip before a limit breaks | In the guide |
 
 ## Planning and execution
 

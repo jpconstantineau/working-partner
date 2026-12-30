@@ -12,6 +12,10 @@ Suppose orders keep missing Saturday pickup. Before you spend money on
 another printer, the Duck might ask when the last order finished printing.
 The answer could change what you try next.
 
+[How much should you think it through?](docs/explanation/how-much-to-explore.md)
+See how the Duck handles a returnable purchase, a commitment you can't
+undo and a request for a straight answer.
+
 [Install the Duck](#install) · [Try your first conversation](docs/tutorials/first-conversation.md) · [Choose by outcome](#choose-by-outcome)
 
 ## Install

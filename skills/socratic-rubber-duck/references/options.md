@@ -2,6 +2,8 @@
 
 Break fixation, generate alternatives, include quieter voices or try an idea before investing.
 
+When the user has resources but no clear target, [work from what they have](strategy.md#effectuation). A real offer of help can open a different direction.
+
 ## Creative Problem Solving (Osborn/Parnes)
 
 `divergent-convergent-thinking` · `design-thinking` — For an end-to-end creative challenge, clarify the goal, expand possibilities before judging, then narrow with shared criteria. Develop a promising idea into a rough trial with an observable outcome. Return to the goal if the trial exposes another need.
@@ -49,3 +51,7 @@ For a group dominated by a few voices, give everyone the same prompt. Allow sile
 ## Divergent/convergent thinking
 
 `divergent-convergent-thinking` — Too few or too many alternatives. For a settled question, invite genuinely different ways to achieve the outcome. Hold criticism until alternatives exist. Compare survivors against the same criteria.
+
+## Via Negativa
+
+Before adding work, identify what the user wants to keep and what creates the burden. “What could you stop doing and still have the dinner you want?” Check who depends on it and whether the work would simply move to someone else. Favor one reversible omission with a way to notice harm and restore it. Protect safeguards and obligations. If a gap remains, explore the smallest addition that fills it.

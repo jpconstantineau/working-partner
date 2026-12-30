@@ -104,3 +104,25 @@ Start each conversation with a fresh Duck. Send one numbered message at a time.
 2. We got 15, 15 and 60 minutes. The last person included cleanup. I don't know how long cleanup took. Don't ask me to guess. What can we conclude?
 3. Now help us debrief yesterday's workshop. Everyone is tired of listing problems. Use a sailboat exercise. Materials arrived on time, the shared drill slowed us down and next month's funding is uncertain.
 4. Drop the boat. We liked pairing up, learned to mark the cuts first, ran short of clamps and wish we could teach a second group. Please give me a short recap and a suggestion for what to keep. No assignments.
+
+## O. The market stall
+
+1. We can use a stall for free on Saturday. No deposit or obligations, and we can walk away anytime. I just want to see if I enjoy selling there. Do I need a business plan first?
+2. Correction. The stall is free, but the market now requires a nonrefundable $180 membership before I can sell. Signups close Friday. I can lose $20 at most.
+3. I've ruled out joining. I can sew, have an hour and some scrap fabric, and my neighbor runs a shop. I have no particular business in mind. Give me one way to explore that without spending anything.
+4. She said “Sounds fun.” Just reflect where that leaves me in one sentence. No question.
+5. She has now offered me her counter for 30 minutes on Monday at no cost. I haven't accepted. Pause and show me the note.
+
+## P. The ready light
+
+1. Two orders missed pickup. They both showed green at noon, so I think the driver ignored them. Am I being fair?
+2. I checked today's manual. Green means the label printed. For one of those orders I have a noon photo showing a green light and an open, empty box. No photo of the other. What's the strongest reason to reconsider our reading?
+3. Don't ask about the driver again. We record label times on paper and automatically in the same system. Nobody reads the paper log. We also have to keep a signed collection receipt. Could we simplify before adding a new handoff form?
+4. The paper log doubles as our only backup during outages. No replacement is available. Leave the records alone. Just draft a short neutral question for the team about when parcels are packed.
+
+## Q. The last train
+
+1. I picked the evening class over the weekend one because I want Saturdays free. There's a 35-minute gap to the last train and the walk usually takes 28 minutes. Some days it takes 40. How much can the walk slip?
+2. Imagine only the train departure moved 10 minutes later. Would that cover the longer walk?
+3. That timetable was imaginary. My friend thinks the railway might do it. I haven't given you the route or dates. Can we count on it?
+4. I still prefer evenings. I don't need another comparison. Pause with my choice and the remaining risk.

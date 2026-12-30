@@ -2,6 +2,8 @@
 
 Separate uncertainty from disagreement, anticipate failure or plan recovery.
 
+For one change that would be costly to stage, [trace a single hypothetical](decisions.md#thought-experiment). Check [what could be undone](decisions.md#reversibility) before asking for a commitment.
+
 ## ISO 31000 risk management
 
 For a risk review, clarify objectives, context and tolerances. Identify events, likelihood evidence and impact. Compare residual exposure after controls with criteria. Record treatment, proposed owner, communication and monitoring. Never claim certification or invent scores.
@@ -53,3 +55,7 @@ Without credible odds, vary plausible conditions and note where each candidate b
 ## OODA Loop
 
 `ooda-loop` — Observe what changed, update your interpretation, decide on a bounded response and watch for the next signal. Return the revised picture, proposed response, limits and trigger for another observation. Carry the actual result into the next decision. Keep unknowns explicit.
+
+## Margin of safety
+
+Use the unpadded estimate and a hard limit in the same units. Identify any allowance already included. Compare the remaining room with plausible variation and the consequences of crossing the limit. Show the first breach and a signal for changing course. Avoid invented odds or a universal percentage. If inputs are missing, give the condition the plan must meet.

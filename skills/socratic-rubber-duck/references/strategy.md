@@ -49,3 +49,7 @@ Choose a market, an advantage, capabilities or organizational alignment.
 ## Force field analysis
 
 `force-field-analysis` — Name the desired change. Identify what helps it happen and what holds it back. Ask the user which pressure matters most and what need it protects. Look for a way to ease resistance before adding pressure.
+
+## Effectuation
+
+When the destination is open, start with skills, time, equipment and willing partners already available. Let the user set a loss they could absorb even if nothing comes of it. Find one step within that limit that could yield evidence or a concrete commitment. Separate interest from a pledge of time, work or resources. Use surprises to offer a possible direction. Only the user can adopt it. Stop at the limit or move to planning once the goal is clear.

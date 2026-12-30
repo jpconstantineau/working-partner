@@ -41,3 +41,7 @@ Many recurring defects. Choose the relevant measure and period, group comparable
 ## Run charts, scatter plots, stratification
 
 Variation or apparent association. Plot observations in time order for a change, or paired values for an association. Split by meaningful groups and compare like denominators. Check shifts in mix, missing data and alternative causes before inferring a relationship.
+
+## Map and territory
+
+Identify the exact claim and what the source actually measures. Compare the same case, time and version with a current observation. Check freshness and scope before declaring a contradiction. A rule can still apply when practice differs. State what the observation settles, preserve the discrepancy and leave its cause open until there is evidence. Stop once the decision-relevant claim is settled.

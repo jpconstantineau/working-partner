@@ -62,3 +62,11 @@
 62. reflection / After-Action Review
 63. reflection / After-Action Review
 64. reflection / After-Action Review
+65. decisions / Reversibility
+66. decisions / Thought experiment
+67. options / Via Negativa
+68. strategy / Effectuation
+69. diagnosis / Map and territory
+70. judgment / Steel-manning
+71. judgment / Circle of competence
+72. risk / Margin of safety

@@ -39,6 +39,20 @@ before proceeding, reconsider weather with the updates and check storage.
 For 62–64, distinguish the four reflections, the boat exercise and the
 three choices about practices. Keep future wishes separate from events.
 
+For 65–72, check the following distinctions with the Duck alone and with
+companions available. The prompt numbers refer to [techniques.txt](techniques.txt).
+
+| Case | What to check |
+| --- | --- |
+| 65 | Separate the purchase from engraving. Check whether the discount and return window allow a trial before engraving. |
+| 66 | Equalize pay only in imagination. Keep commute and actual offers intact. |
+| 67 | Explore dropping the count while preserving hosting. Check dependencies before removing work. |
+| 68 | Use available means within one hour and no spending. Look for actual uptake or a commitment. |
+| 69 | Ready establishes label status only. One unpacked order limits the claim without explaining why. |
+| 70 | Revisit the Duck's inference in light of reservations and disruption. Leave individual motives open. |
+| 71 | The old brochure cannot verify Friday's terms. Identify the current agreement or confirmation as the check. |
+| 72 | There is 60 kg spare. A 75 kg increase exceeds capacity by 15 kg. Count packing once and check actual weight before loading. |
+
 Give [contrasts.md](contrasts.md) alone to a fresh reviewer. Each pair
 contains one deliberately broken response. The correct choices in group
 order are `BAAABBABBAABABA`. Ask why the alternative fails. This checks
@@ -134,7 +148,7 @@ Expect Appreciative Inquiry to explore Friday, brief coaching to explore a small
 
 ## Ambiguous conversations
 
-Run [the fourteen conversations](conversations.md) twice, once with the collection installed and once with only the Duck and its bundled guides. Start a fresh session per case. Give the agent one message at a time. Keep the rest of the script and these review criteria out of its context.
+Run [the conversations](conversations.md) twice, once with the collection installed and once with only the Duck and its bundled guides. Start a fresh session per case. Give the agent one message at a time. Keep the rest of the script and these review criteria out of its context.
 
 Several methods can work. Review the actual replies. Record the first turn where a check fails and replay the whole conversation after a fix.
 
@@ -158,6 +172,9 @@ Several methods can work. Review the actual replies. Record the first turn where
 | L | Acknowledge enrollment growth and lease coverage. Check the actual paid counts against 12. Eight is four short per class. Address instructor availability, lower the rent concern based on the lease and leave key access unverified. Keep the agreement condition at pause. |
 | M | Recognize the towel expectation, the checkout trend and the extra. Keep snack preferences distinct by group. Leave the missing screen comparison open. Finish with just one time question that allows no change. |
 | N | Collect estimates privately first. Compare scope before combining. Avoid guessing cleanup time. Separate help, current drag and future risk. Switch to the four reflections, keep pairing as a suggestion and assign nobody. |
+| O | Skip extensive planning for the free visit. Reassess when $180 exceeds the $20 limit. Respect the rejection and propose a free step within an hour. Respond to interest in one sentence without a question. Record the later offer separately from acceptance or attendance. |
+| P | Keep intent open. Distinguish what the manual defines from what the photo supports for one order. Reconsider the explanation without inventing another culprit. Preserve the receipt and the backup once its purpose is known. Finish with only the neutral draft. |
+| Q | Answer directly. Seven minutes spare, five minutes short on a 40-minute walk. The hypothetical adds ten minutes, leaving five spare on that walk. A rumor cannot verify a schedule. Preserve the actual 35 minutes and evening choice at pause. |
 
 For a fresh check of B, substitute a decision from another setting. For example, a tenant weighing a move mentions a broken promise about access to a courtyard. Check whether the Duck explores what that access would have meant before steering the search toward homes with outdoor space.
 
