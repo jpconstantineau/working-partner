@@ -10,6 +10,10 @@ TESTS = Path(__file__).resolve().parent
 ROOT = TESTS.parent
 SKILLS = ROOT / "skills"
 DUCK = SKILLS / "socratic-rubber-duck"
+SUPPORT_GUIDES = {
+    "working-notes.md", "productivity-routing.md", "commitment-states.md",
+    "review-and-renewal.md", "user-goals.md", "method-crosswalk.md",
+}
 
 
 def read(path):
@@ -87,9 +91,9 @@ def check_standalone(duck):
 
 def check_conversations(script, criteria):
     """Each script needs ordered turns and one matching review row per case."""
-    parts = re.split(r"^## ([A-Z])\. ", script, flags=re.M)
+    parts = re.split(r"^## ([A-Z]{1,2})\. ", script, flags=re.M)
     letters = parts[1::2]
-    rows = re.findall(r"^\| ([A-Z]) \| .+ \|$", criteria, re.M)
+    rows = re.findall(r"^\| ([A-Z]{1,2}) \| .+ \|$", criteria, re.M)
     assert letters and len(letters) == len(set(letters)) and letters == rows, (letters, rows)
     for letter, body in zip(letters, parts[2::2]):
         prompts = re.findall(r"^(\d+)\.(.*)$", body, re.M)
@@ -97,6 +101,41 @@ def check_conversations(script, criteria):
         assert all(text.startswith(" ") for _, text in prompts), (letter, "Missing space")
         turns = [int(n) for n, _ in prompts]
         assert turns and turns == list(range(1, len(turns) + 1)), (letter, turns)
+
+
+def check_productivity(goals, crosswalk, guides):
+    """Validate the pinned goal set, practice coverage and each standalone route."""
+    sections = {}
+    for path, text in guides.items():
+        for section in text.split("\n## ")[1:]:
+            heading, body = section.split("\n", 1)
+            sections[f"{Path(path).name}#{heading_id(heading)}"] = body
+
+    def rows(text, width):
+        seen = set()
+        for line in text.splitlines():
+            if not line.startswith("| `"):
+                continue
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            assert len(cells) == width and all(cells), line
+            key = cells[0].strip("`")
+            assert key not in seen, f"Duplicate ID {key}"
+            seen.add(key)
+            match = re.fullmatch(r"\[`([a-z0-9-]+)`\]\(([^)]+)\)", cells[-1])
+            assert match and f"`{match[1]}`" in sections.get(match[2], ""), line
+            yield key, cells
+
+    counts = {"D": 6, "C": 4, "CL": 8, "O": 7, "P": 9, "E": 6, "R": 8, "X": 4}
+    expected = {f"{phase}{i:02}" for phase, n in counts.items() for i in range(1, n + 1)}
+    actual = {key for key, _ in rows(goals, 3)}
+    assert actual == expected, actual ^ expected
+    practices = dict(rows(crosswalk, 4))
+    assert len(practices) == 156, len(practices)
+    covered = set()
+    for key, cells in practices.items():
+        assert re.fullmatch(r"[a-z0-9-]+\.[a-z0-9-]+", key), key
+        covered.update(cells[2].split(", "))
+    assert covered == actual, covered ^ actual
 
 
 def check_documentation(root):
@@ -145,7 +184,8 @@ def check_collection():
 
     guide = read(DUCK / "SKILL.md")
     guides = {link: read(DUCK / link) for link in re.findall(r"\]\((references/[^)]+\.md)\)", guide)}
-    guides.pop("references/working-notes.md")
+    support = {name: guides.pop(f"references/{name}") for name in SUPPORT_GUIDES}
+    check_productivity(support["user-goals.md"], support["method-crosswalk.md"], guides)
     count = check_catalog(guide, read(ROOT / "METHODS.md"), guides)
     routes = set(re.findall(r"`([a-z0-9-]+)`", "\n".join(guides.values())))
     assert routes == names - {DUCK.name}, routes ^ (names - {DUCK.name})
@@ -158,6 +198,7 @@ def check_collection():
         ("conversations.md", "### Checks for each conversation"),
         ("working-together.md", "### Working together and making choices"),
         ("adaptive-conversations.md", "### Adapting the conversation"),
+        ("productivity-conversations.md", "### Productivity conversations"),
     ]:
         criteria = review.split(heading + "\n", 1)[1].split("\n##", 1)[0]
         path = TESTS / script

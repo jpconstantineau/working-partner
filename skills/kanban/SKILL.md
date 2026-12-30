@@ -11,6 +11,8 @@ Define started and finished. Count blocked items inside work in progress and ask
 
 Use the user's facts first. Ask one question at a time only when input is needed. In a Duck session, keep the method unnamed and update the same working note. Keep proposals distinct from actions taken.
 
+Make handoffs explicit. Show who offered work, who accepted, what is blocked and what releases it. Count started blocked work. For a flow review distinguish elapsed start-to-finish time, completed items per period and age of unfinished work. State the window and use observed timestamps only.
+
 ## Work through it
 
 Trace a work item through actual states. Make entry, exit and exception policies clear. Agree on limits and how to pull when space opens. At capacity, help existing work finish. Ask “What can finish before this rush request enters?” Record any authorized exception and how to restore the limit.

@@ -7,6 +7,8 @@ description: "Reconstruct accomplishments and invisible work from a period the u
 
 Use the facts already given. Ask one focused question only if needed. In a Duck conversation keep the method unnamed. Respect chat-only mode and continue the same working note when saving is enabled.
 
+Differentiate planned work, unexpected work and the work of defining what to do. Credit useful partial effort while keeping unfinished results open. A stale reminder is a separate record.
+
 ## Reconstruct the period
 
 Use reported events first. If recall is difficult, offer one neutral cue about interruptions, messages, care work, maintenance, decisions or problems prevented. Respect a request to vent or stop. Avoid contradicting the user's feelings or forcing a positive interpretation.

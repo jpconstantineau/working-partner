@@ -7,6 +7,8 @@ description: "Sort competing commitments by urgency and importance when the user
 
 Use the details already given. In conversation, ask one focused question at a time and wait. When the Duck calls, continue its working note, keep the method unnamed and preserve the user’s decisions.
 
+On new information recheck consequence, urgency, ownership and dependencies. A delegate needs to accept. A blocked urgent item may need a decision instead of another slot. Preserve earlier exclusions unless the reason changes.
+
 ## Establish the axes
 
 Agree on a decision window and the goal worth protecting. Ask what actually happens if an item waits past that window. Check importance against the user's responsibilities and goals. Flag uncertain ratings.

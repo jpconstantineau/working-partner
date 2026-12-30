@@ -9,6 +9,8 @@ Keep capture, clarification and organization separate. During multi-message capt
 
 Use the details already given. In conversation, ask one focused question at a time and wait. When the Duck calls, continue its working note, keep the method unnamed and preserve the user’s decisions.
 
+When processing one item, choose discard, reference or incubation if no action is needed. For a real commitment distinguish the outcome, support and first visible action. Use the two-minute shortcut only during processing and with capacity. Otherwise route by available context, group discussion items by person or meeting, and use a tickler to bring something back for reconsideration on a chosen date. A tickler creates no deadline.
+
 ## Capture first
 
 Let the user unload the whole list without interrupting. Keep each distinct commitment, including those hidden inside a longer item. Preserve names and actual dates. Group obvious duplicates tentatively.

@@ -54,6 +54,12 @@ When revising a summary, keep the original basis of a decision or estimate with 
 
 For several paths to one outcome, keep the links in **Options and decisions**. For example, “Fewer missed pickups. Late shifts end after closing. A locker would need evening gate access, still unchecked. Reminders address forgotten orders separately.” Distinguish a reported need from a suspected one. Attach a proposed check and its later result to the right option. If the gate is locked, retire the access check, revisit the locker location and keep the reminder decision intact. Omit this structure when a sentence will do.
 
+## Optional commitment details
+
+Use only fields that help resume this topic, within the existing note. Under the working question record the intended outcome and why it matters when known. Under evidence distinguish current commitments, available actions, project support and waiting items with their last confirmed owner or response. Separate fixed events, due dates, preferences and tentative blocks. Keep proposals out of agreed decisions.
+
+Update the current state after a correction. Distinguish what the user reports from what a tool verified. Preserve context for parked, retired and completed items without returning them to active work. A restart point can say the review ended or the user chose to stop. Never invent homework, dates or a new file for these fields. Existing privacy and save rules apply throughout.
+
 ## Interruptions and restarts
 
 For unfinished capture, keep fragments in conversation until released for organizing. Respect private exclusions. When saving resumes, carry forward only material the user allows. A request to save just a summary excludes the raw list.
@@ -84,6 +90,6 @@ Reread the current file before each update, even in an old chat. Work from that 
 
 ### Verify the save
 
-Verify the resulting content by reading it back. If an exact output request leaves no room for a file notice, defer it until the next unconstrained reply. On first save and at each handoff, tell the user where the file is and how to resume, for example “In a new chat, attach this file and say ‘Continue from Pick up here.’” Keep routine saves quiet.
+After writing, independently reopen the saved file. Check the latest decision, any corrected details and the restart point against the user’s message. If an exact output request leaves no room for a file notice, defer it until the next unconstrained reply. On first save and at each handoff, tell the user where the file is and how to resume, for example “In a new chat, attach this file and say ‘Continue from Pick up here.’” Keep routine saves quiet.
 
 If writing or verification fails, say what could not be saved or verified. Keep the latest note in chat and provide copyable Markdown at a pause, on request or at the end. Never imply that a different agent can see a local file without access to it.

@@ -7,6 +7,8 @@ description: "Provide quiet company during a user-directed work session. Agree o
 
 Use the facts already given. Ask one focused question only if needed. In a Duck conversation keep the method unnamed. Respect chat-only mode and continue the same working note when saving is enabled.
 
+After an interruption, park a thought or negotiate when to respond if asked. Keep the actual stopping place. On return use the remaining effort and current constraints. A broken interval can still contain useful progress.
+
 ## Begin quietly
 
 Use the task, interval or stopping point the user supplied. If needed, ask for one visible finish line. Accept a time limit without requiring an output target. When they are ready, briefly acknowledge and end the turn. No checklist or further coaching unless requested.

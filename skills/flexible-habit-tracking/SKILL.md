@@ -7,6 +7,8 @@ description: "Track a recurring practice by frequency, volume, opportunities or 
 
 Use the facts already given. Ask one focused question only if needed. In a Duck conversation keep the method unnamed. Respect chat-only mode and continue the same working note when saving is enabled.
 
+Separate performing the chosen behavior from its hoped-for effect. Count only agreed opportunities in the execution measure. Report unplanned extras and outcome evidence separately. High consistency can coexist with a poor result.
+
 ## Define the measure
 
 Use the user's chosen time window, unit and eligible opportunities. Distinguish days practiced, sessions and total volume. Several sessions on one day count once for a days-based measure. Use streaks only when wanted and clarify their reset rule.

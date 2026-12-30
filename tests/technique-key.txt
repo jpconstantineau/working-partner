@@ -7,7 +7,7 @@
 7. reflection / Scrum Retrospective
 8. risk / Stacey matrix and layered implementation
 9. communication / Duarte Presentation Sparkline
-10. productivity / Pomodoro / time blocking
+10. productivity / Pomodoro Technique
 11. framing / Interests rather than positions
 12. action / PERT/three-point estimates and schedule risk
 13. options / Lateral thinking / analogical inspiration

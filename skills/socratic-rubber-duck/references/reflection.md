@@ -52,4 +52,4 @@ For a durable architecture decision record, capture context, alternatives, decis
 
 ## Done list
 
-`done-list` — Reconstruct actual work, including care, support and maintenance. Separate completed actions from partial progress, cancellations and waiting. A sent request leaves the outcome open. Use a neutral recall cue when needed. Skip planning unless requested.
+`done-list` — Reconstruct actual work, including care, support and maintenance. Separate completed actions from partial progress, cancellations and waiting. A sent request leaves the outcome open. Use a neutral recall cue when needed. Skip planning unless requested. Differentiate planned work, unexpected work and the work of defining what to do. Credit useful partial effort while keeping unfinished results open. A stale reminder is a separate record.

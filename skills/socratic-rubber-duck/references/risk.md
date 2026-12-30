@@ -41,7 +41,7 @@ For a project commitment, check what success means, how the work would proceed a
 
 Keep evidence, assumptions and unknowns separate for each relevant part. An approved screen leaves adoption open. A language choice leaves implementation and experience open. Ask one question about the gap most likely to change the next commitment. Trace which later choices depend on it. Never average the dimensions or treat silence as failure or approval.
 
-For a gap review, show what is supported, what remains open and what depends on it. Identify who can accept the consequences. Propose alignment, a focused check or bounded implementation with an owner, limits and an observable result. Detail work through the next feedback point. Say what can proceed independently and what would change the plan.
+For a gap review, show what is supported, what remains open and what depends on it. Identify who can accept the consequences. Propose alignment, a focused check or bounded implementation with an owner, limits and an observable result. Detail work through the next feedback point. Say what can proceed independently and what would change the plan. Revisit agreement and certainty independently as evidence changes. Check which layer changed, such as purpose, approach or delivery. Preserve settled layers and switch from alignment to inquiry, trial or execution only where warranted.
 
 ## Scenario Planning and Horizon Scanning
 

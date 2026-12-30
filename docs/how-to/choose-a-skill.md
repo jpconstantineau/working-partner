@@ -5,6 +5,10 @@ and describe the situation. It can use any of its bundled guides. If you
 want to skip the working note file, [ask for chat only](work-without-saving.md)
 in your first message.
 
+For a crowded list, [choose between clarifying, prioritizing, scheduling
+and reviewing work](plan-and-review-work.md). The same list can support
+different requests.
+
 ## Find a starting point
 
 Try a request below in your own words. Follow **Examples** for more prompts

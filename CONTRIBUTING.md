@@ -100,7 +100,7 @@ For a guide-only technique, add a level-two heading and instructions
 without a companion identifier. Add the matching **In the guide** row.
 Pair a new [technique request](tests/techniques.txt) with its
 [key](tests/technique-key.txt) using the same number. Use the guide
-filename stem and exact heading, for example `productivity / Pomodoro / time blocking`.
+filename stem and exact heading, for example `learning / Retrieval practice`.
 
 For a new outcome group, give the guide title, [Duck index](skills/socratic-rubber-duck/SKILL.md#choose-by-the-outcome)
 link and catalog section the same name. Add the group to the README,
@@ -108,6 +108,20 @@ examples and [skill finder](docs/how-to/choose-a-skill.md#find-a-starting-point)
 Update the expected group count in [tests/check.py](tests/check.py),
 add a [contrast](tests/contrasts.md) and update the answer key in
 [tests/README.md](tests/README.md#testing-the-outcome-guides).
+
+## Maintain the productivity indexes
+
+Keep the pinned source revision, identifiers and goal associations in
+the [goal map](skills/socratic-rubber-duck/references/user-goals.md) and
+[practice crosswalk](skills/socratic-rubber-duck/references/method-crosswalk.md)
+in sync. Link each route to a bundled heading containing the named
+companion. Update the phase and practice counts when changing the source
+inventory. Supporting pages are listed in `SUPPORT_GUIDES` in
+[check.py](tests/check.py). They sit outside the 15 outcome groups.
+
+Pair each new [conversation](tests/productivity-conversations.md) with
+a [review row](tests/README.md#productivity-conversations). Include a
+case where the right response ends without assigning more work.
 
 ## Write for the reader
 

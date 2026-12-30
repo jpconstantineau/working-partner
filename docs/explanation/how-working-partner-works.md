@@ -45,6 +45,22 @@ You can switch tasks without starting over. The Duck usually keeps method
 names out of the discussion. You can [choose an approach yourself](../how-to/choose-a-skill.md)
 or [switch to advice](coaching-and-advice.md).
 
+## Why a review can end without a task
+
+“Help me organize this” might mean preserving a thought, finding a receipt,
+checking who accepted a job or deciding what fits today. A deadline says
+when a result is needed. It says little about whether the user wants a
+question, a draft or a chance to practice. The Duck separates that choice
+from the scope of the work and the authority to act.
+
+The [goal map](../../skills/socratic-rubber-duck/references/user-goals.md)
+groups 52 needs across seven phases and a set of controls that apply
+throughout. The [crosswalk](../../skills/socratic-rubber-duck/references/method-crosswalk.md)
+connects 156 practices to the guides. These are alternative entry points.
+A user who wanted to preserve an idea has already reached their goal when
+the idea is captured. An accepted dependency can explain why nothing
+needs doing today. Turning either into homework would change the request.
+
 ## Why the note keeps the earlier reasoning
 
 An order waiting for a check is an observation. A shortage of checkers

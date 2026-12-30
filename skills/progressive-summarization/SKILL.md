@@ -7,6 +7,8 @@ description: "Condense or expand the same material in layers, from one sentence 
 
 Use the facts already given. Ask one focused question only if needed. In a Duck conversation keep the method unnamed. Respect chat-only mode and continue the same working note when saving is enabled.
 
+Work from a specific future use. Keep the original source reachable, emphasize key passages, then select the few decisive details on reuse. Add a short summary only when useful and keep qualifications beside the claim.
+
 ## Start at the requested depth
 
 Identify what the reader must be able to decide or do. Respect a request for examples or details first. If the reader wants a short answer, start there and stop. Avoid presenting every layer by default.

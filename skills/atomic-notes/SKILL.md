@@ -7,6 +7,8 @@ description: "Draft standalone, reusable notes from supplied material, one conce
 
 Use the facts already given. Ask one focused question only if needed. In a Duck conversation keep the method unnamed. Respect chat-only mode and continue the same working note when saving is enabled.
 
+For reuse, extract a small intermediate output such as an example, comparison or tested procedure. Link to its evidence and the draft or question it can support. Keep tentative interpretations visible.
+
 ## Draft in place
 
 Use only material supplied or authorized for this task. Identify ideas that can be understood and reused independently. Give each a descriptive title, one claim or question, its scope, evidence and source. Keep qualifications with the claim. Avoid splitting a condition from its consequence.

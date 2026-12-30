@@ -9,6 +9,8 @@ Focus on one commitment, such as freezing a design, estimating a release or auth
 
 Use the user's facts first. Ask one question at a time only when input is needed. In a Duck session, keep the method unnamed and update the same working note. Keep proposals distinct from actions taken.
 
+Revisit agreement and certainty independently as evidence changes. Check which layer changed, such as purpose, approach or delivery. Preserve settled layers and switch from alignment to inquiry, trial or execution only where warranted.
+
 ## Find where the evidence stops
 
 Distinguish knowing the sequence from having the experience to perform it. For a project with several dependencies, use this extension of the matrix to examine the relevant parts of delivery. Adapt or skip rows outside the work. Keep the table as a question bank unless the user wants an assessment.

@@ -28,6 +28,11 @@ in tjboudreaux/cc-thinking-skills informed how the Duck
 [decides when to change approach](docs/explanation/how-much-to-explore.md).
 Several short techniques below link to the same collection.
 
+The [goal map](skills/socratic-rubber-duck/references/user-goals.md)
+and [practice crosswalk](skills/socratic-rubber-duck/references/method-crosswalk.md)
+adapt the List-Prototype research linked in each index. For a worked
+example see [Plan and review work](docs/how-to/plan-and-review-work.md).
+
 ## Personal productivity
 
 Start with a **mind sweep** if you suspect you've forgotten something. Use **capture and clarification** to sort an existing list. Choose a **weekly review** when the list is already organized but you no longer trust it.
@@ -44,13 +49,20 @@ Start with a **mind sweep** if you suspect you've forgotten something. Use **cap
 | [FranklinCovey Habit 3](https://www.franklincovey.com/courses/the-7-habits/habit-3/) / Eisenhower | Urgency crowds out important work | [`roles-weekly-planning`](skills/roles-weekly-planning/SKILL.md), [`eisenhower-matrix`](skills/eisenhower-matrix/SKILL.md) |
 | [Zen To Done](https://zenhabits.net/zen-to-done-ztd-the-ultimate-simple-productivity-system/) | Comprehensive system feels overwhelming | [`zen-to-done`](skills/zen-to-done/SKILL.md) |
 | [Bullet Journal](https://bulletjournal.com/blogs/faq/what-is-the-bullet-journal-method) | Need lightweight daily capture and reconsideration | [`bullet-journal`](skills/bullet-journal/SKILL.md) |
-| [Pomodoro](https://www.francescocirillo.com/methods/) / [time blocking](https://calnewport.com/deep-habits-the-importance-of-planning-every-minute-of-your-work-day/) | Know what to do but struggle with focus or capacity | In the guide |
 | [PARA](https://fortelabs.com/blog/para/) | Reference mixed with commitments | [`para`](skills/para/SKILL.md) |
 | [Implementation intentions](https://pubmed.ncbi.nlm.nih.gov/17295981/) / [WOOP](https://woopmylife.org/en/practice) | Intent repeatedly fails to become action | [`woop`](skills/woop/SKILL.md) |
 | [Micro-stepping](skills/socratic-rubber-duck/references/productivity.md#micro-stepping) | Start a chosen task with one doable action | [`micro-stepping`](skills/micro-stepping/SKILL.md) |
 | [Energy-aware planning](skills/socratic-rubber-duck/references/productivity.md#energy-aware-planning) | Fit work around available capacity and fixed commitments | [`energy-aware-planning`](skills/energy-aware-planning/SKILL.md) |
 | [Focus companion](skills/socratic-rubber-duck/references/productivity.md#focus-companion) | Work quietly toward a user-chosen stopping point | [`focus-companion`](skills/focus-companion/SKILL.md) |
 | [Flexible habit tracking](skills/socratic-rubber-duck/references/productivity.md#flexible-habit-tracking) | Measure practice across gaps, rest days and corrections | [`flexible-habit-tracking`](skills/flexible-habit-tracking/SKILL.md) |
+| [ALPEN daily planning](skills/socratic-rubber-duck/references/productivity.md#alpen-daily-planning) | Fit a daily task inventory to available minutes with duration estimates, contingency time, explicit cuts and an end-of-day review. | [`alpen-daily-planning`](skills/alpen-daily-planning/SKILL.md) |
+| [Time blocking](skills/socratic-rubber-duck/references/productivity.md#time-blocking) | Draft or redraw a daily or weekly calendar grid around fixed events, movable work, batches, interruptions and shutdown. | [`time-blocking`](skills/time-blocking/SKILL.md) |
+| [Ivy Lee method](skills/socratic-rubber-duck/references/productivity.md#ivy-lee-method) | Choose and rank up to six feasible priorities the evening before, work them sequentially and reset the list each evening. | [`ivy-lee-method`](skills/ivy-lee-method/SKILL.md) |
+| [Autofocus](skills/socratic-rubber-duck/references/productivity.md#autofocus) | Select work by felt readiness from chronological list pages without ranking. Support original Autofocus page scans or revised reverse, forward and review modes. | [`autofocus`](skills/autofocus/SKILL.md) |
+| [Values to action](skills/socratic-rubber-duck/references/productivity.md#values-to-action) | Connect governing values, mission and changing responsibilities to long-range goals, milestones, weekly role priorities and today’s feasible choices, in either direction. | [`values-to-action`](skills/values-to-action/SKILL.md) |
+| [Pomodoro Technique](skills/socratic-rubber-duck/references/productivity.md#pomodoro-technique) | Plan and record timed work and rest cycles, forecast intervals, manage interruptions and calibrate focus estimates from actual effort. | [`pomodoro-technique`](skills/pomodoro-technique/SKILL.md) |
+| [Waiting-for review](skills/socratic-rubber-duck/references/productivity.md#waiting-for-review) | Reconcile requests, delegation and dependencies. Distinguish drafts, sending, acceptance, replies, verified outcomes and justified follow-up. | [`waiting-for-review`](skills/waiting-for-review/SKILL.md) |
+| [Project coverage review](skills/socratic-rubber-duck/references/productivity.md#project-coverage-review) | Audit a project inventory for outcomes missing a next action, confirmed dependency, decision, investigation, planning step or deliberate pause. | [`project-coverage-review`](skills/project-coverage-review/SKILL.md) |
 
 ## Strategic thinking
 
@@ -197,6 +209,7 @@ Use a **Pugh comparison** to compare proposals with today's arrangement. A **wei
 | [Thought experiment](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-thought-experiment/SKILL.md) | Isolate one trade-off when a real trial is out of reach | In the guide |
 | [Custom two-axis matrix](skills/socratic-rubber-duck/references/decisions.md#custom-two-axis-matrix) | Compare options on two dimensions chosen for this decision | [`custom-2x2-matrix`](skills/custom-2x2-matrix/SKILL.md) |
 | [Descartes square](skills/socratic-rubber-duck/references/decisions.md#descartes-square) | Uncover what might be lost on either side of a choice | [`descartes-square`](skills/descartes-square/SKILL.md) |
+| [MoSCoW prioritization](skills/socratic-rubber-duck/references/decisions.md#moscow-prioritization) | Negotiate minimum viable scope for a release or timebox using Must, Should, Could and Won’t this time, checking dependencies and contingency. | [`moscow-prioritization`](skills/moscow-prioritization/SKILL.md) |
 
 ## Risk, uncertainty and resilience
 
@@ -241,6 +254,8 @@ Use **natural planning** when you have a goal but no path. A **work breakdown st
 | [OKRs](https://www.whatmatters.com/okrs-explained/what-is-a-key-result) | Goal stated as activities | [`okrs`](skills/okrs/SKILL.md) |
 | [Implementation intentions](https://wp.nyu.edu/motivationlab/wp-content/uploads/sites/6235/2019/02/gollwitzer-2015-setting-ones-mind-on-action.pdf) | Personally selected goal lacks trigger | Guide with [`woop`](skills/woop/SKILL.md) |
 | [Backward planning](skills/socratic-rubber-duck/references/action.md#backward-planning) | Find a feasible start from a fixed finish | [`backward-planning`](skills/backward-planning/SKILL.md) |
+| [Rapid Planning Method](skills/socratic-rubber-duck/references/action.md#rapid-planning-method) | Turn a pile of activities into desired results, personal purpose and a menu of possible actions using RPM and a Massive Action Plan. | [`rapid-planning-method`](skills/rapid-planning-method/SKILL.md) |
+| [The 12 Week Year](skills/socratic-rubber-duck/references/action.md#the-12-week-year) | Translate a vision into twelve-week goals, tactics, model weeks and accountability. Score weekly execution separately from lead and lag results. | [`twelve-week-year`](skills/twelve-week-year/SKILL.md) |
 
 ## Process improvement
 
@@ -369,3 +384,4 @@ Start with the reader's next task. Ask for a **plan** to organize material, a **
 | [ISO/IEC/IEEE 26514:2022](https://www.iso.org/standard/77451.html) | Design and maintain information for software users | [`iso-iec-ieee-26514`](skills/iso-iec-ieee-26514/SKILL.md) |
 | [Progressive summarization](skills/socratic-rubber-duck/references/documentation.md#progressive-summarization) | Offer layers of detail without losing conditions | [`progressive-summarization`](skills/progressive-summarization/SKILL.md) |
 | [Atomic notes](skills/socratic-rubber-duck/references/documentation.md#atomic-notes) | Draft reusable, linked ideas with sources | [`atomic-notes`](skills/atomic-notes/SKILL.md) |
+| [Building a Second Brain](skills/socratic-rubber-duck/references/documentation.md#building-a-second-brain) | Use CODE to capture, organize and distill source material into something useful to share. Create reusable intermediate packets and a clear restart point. | [`building-a-second-brain`](skills/building-a-second-brain/SKILL.md) |

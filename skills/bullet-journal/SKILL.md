@@ -11,6 +11,8 @@ Record tasks, events and notes distinctly. Review unfinished items individually 
 
 Use the user's facts first. Ask one question at a time only when input is needed. In a Duck session, keep the method unnamed and update the same working note. Keep proposals distinct from actions taken.
 
+At morning reflection check fixed events and choose what belongs today. In the evening review meaning and migrate selectively. Index a collection by topic, thread continuation pages both ways and connect a short goal sprint to its longer aim. Optional between-task notes can capture time, attention or mood without inference.
+
 ## Work through it
 
 Use the user's key or agree on simple marks such as a dot for a task, circle for an event and dash for a note. Keep entries short. Distinguish completion from cancellation. During review ask “Would you start this again today?” Move, schedule, defer or discard only on the user's say. Cross-reference moved items to avoid duplicates.

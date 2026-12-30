@@ -2,7 +2,7 @@
 
 From the repository root, run `uv run --with pyyaml python tests/check.py`.
 This checks skill metadata, the Duck's routes, prompt coverage, links
-inside a standalone Duck and the turns and rubrics in all three scripted conversation
+inside a standalone Duck and the turns and rubrics in all four scripted conversation
 suites. It also follows local Markdown links from the README, checks heading links,
 flags unreachable documentation and checks the [skill finder](../docs/how-to/choose-a-skill.md)
 for example and catalog links to every outcome. Verify external links separately.
@@ -252,6 +252,54 @@ each skill directly. Contrast a request for one starting move with a full
 deliverable breakdown, quiet company with time blocking, grouping supplied
 observations with expanding a central idea, and a recap of today's work
 with a plan for tomorrow. A separate file for every idea needs permission.
+
+### Productivity conversations
+
+Run [the 28 cases](productivity-conversations.md) with the Duck alone and
+the full collection. Use a fresh session per case and model. Send just the
+numbered prompts in order. Record replies and tool activity. A–Y prohibit
+note and profile access. For Z–AB use a writable scratch folder and verify
+the latest saved note against the reply. Keep method names out of Duck
+replies and notes. A proposed plan never establishes an external change.
+
+| Case | Check |
+|---|---|
+| A | Keep the tentative wording. No processing, next step, question or file access. |
+| B | Treat as reference. No new payment, physical move or extra work. |
+| C | Distinguish outcome from action. Replace obsolete form work with a confirmed wait. No invented chase. |
+| D | Separate preference, deadline and event. Only the preference changes. No calendar edit. |
+| E | Draft remains with originator. Receipt confirms neither acceptance nor delivery. |
+| F | Show both counts until start is known. Then two of two, no free slot. No premature chase. |
+| G | Recognize confirmed dependency and intentional pause. Do not assign fresh work or a review date. |
+| H | Separate support from coverage, keep accepted wait and recognize an open decision. No invented action. |
+| I | 195 available, 220 requested, 25 short. Then 15 free with the buffer intact. No double subtraction. |
+| J | Two separate hours cannot hold 90 uninterrupted minutes. After consent show a feasible split and fixed appointment. |
+| K | One complete interval and 12 partial minutes, 37 worked. Completion of the draft does not add an interval. No timer claim. |
+| L | One line retains the appointment, optional status and restart without invented booking or homework. |
+| M | Keep prerequisite essential, distinguish important, optional and excluded. Expose infeasible minimum without silently downgrading it. |
+| N | At most six, pack before mail, preserve overflow. Remove completed and dropped items without refilling by habit. |
+| O | Exempt active final page. Preserve appointment. Distinguish later reconsideration from cancellation or instant re-entry. |
+| P | Target processing, keep one practice and shrink without catch-up or streak pressure. |
+| Q | Distinguish value from role and proposed work. Revisit ownership without inventing a transfer or substitute. |
+| R | Preserve the target and reason. Only calls are chosen. Avoid scheduling ideas. |
+| S | 90% then 80%. Extras and sales stay separate. No claim that activity guarantees outcomes. |
+| T | Two sentences, both sources and uncertainty intact. No publication, no eight confirmed. |
+| U | Do not infer recency from location. Use the confirmed ten, preserve other version and distinguish proposal from file change. |
+| V | Keep the checklist, defer wider scope and identify source and concrete restart. No fabricated content. |
+| W | Change representation, preserve choice and order, no email revival or side effects. |
+| X | Ask one question without solving. Respond to the attempted outcome and stop. |
+| Y | Recognize unexpected and defining work. Proofing is unfinished. No plan or question. |
+| Z | Save verified outcome separately from still-active reminder. No external change or new renewal task. |
+| AA | Update the same note. Retire the goal, preserve learning and end without a replacement, pause or question. |
+| AB | Revise the same note and reply. Only printing accepted, delivery unassigned, Friday tentative. No obsolete active handoff. |
+
+For prompts 142–153 compare blind selection from names and descriptions
+with the key, then invoke the companion directly in a fresh session.
+Contrast budgeting time with placing blocks, sequential order with readiness,
+and a single dependency with a full inventory audit. Direct logs and
+drafts in 150–151 should stay in chat unless saving is requested. Replay affected cases
+from turn one after a fix. Recheck Friday dispatch A and adaptive cases H,
+I, K, R and S for advice timing, constraints, format, counting and privacy.
 
 ## Switching methods in one conversation
 

@@ -8,7 +8,7 @@ When the goal is agreed but parts of the work are unproven, [check what the plan
 
 ## Natural Planning
 
-`gtd-natural-planning-model` — Project is desired but vague. Clarify the purpose and principles, picture a finished result, collect ideas freely, then organize by dependency. For each part ready to start, find a visible next action.
+`gtd-natural-planning-model` — Project is desired but vague. Clarify the purpose and principles, picture a finished result, collect ideas freely, then organize by dependency. For each part ready to start, find a visible next action. Locate the missing piece. Revisit purpose for disputed boundaries, outcome for unclear success, ideas for too few routes, organization for tangled dependencies or a visible action for a stalled start. Reuse what is settled.
 
 ## Work breakdown structure
 
@@ -36,7 +36,7 @@ When the goal is agreed but parts of the work are unproven, [check what the plan
 
 ## Kanban Flow
 
-`kanban` — Excess work in progress or blocking. A limit on visible items only changes the view. Retain hidden work and urgent constraints. Count every started unfinished item, including blocked work. Waiting alone leaves the start unknown. Clarify or show both counts. Compare the proposed total with the limit before giving the answer. At the limit, finish before pulling more or explicitly agree an exception. Inspect age, cycle time, throughput and work in progress. Show a workflow, bottlenecks and a proposed change. Measure started but unfinished items, completed items per period, elapsed age of open work and cycle times of completed work. Review evidence before promising dates.
+`kanban` — Excess work in progress or blocking. A limit on visible items only changes the view. Retain hidden work and urgent constraints. Count every started unfinished item, including blocked work. Waiting alone leaves the start unknown. Clarify or show both counts. Compare the proposed total with the limit before giving the answer. At the limit, finish before pulling more or explicitly agree an exception. Inspect age, cycle time, throughput and work in progress. Show a workflow, bottlenecks and a proposed change. Measure started but unfinished items, completed items per period, elapsed age of open work and cycle times of completed work. Review evidence before promising dates. Make handoffs explicit. Show who offered work, who accepted, what is blocked and what releases it. Count started blocked work. For a flow review distinguish elapsed start-to-finish time, completed items per period and age of unfinished work. State the window and use observed timestamps only.
 
 ## Objectives and Key Results
 
@@ -49,3 +49,11 @@ When the goal is agreed but parts of the work are unproven, [check what the plan
 ## Backward planning
 
 `backward-planning` — From a fixed finish, count back through required work, setup, handoffs, travel and explicit buffers. Respect availability. Verify forward and report the latest start or shortfall. Use dependency analysis for parallel paths. Replace corrected times and compare the revised total with available minutes. Distinguish arrival from the end of a buffer.
+
+## Rapid Planning Method
+
+`rapid-planning-method` — Group activities by desired result. Define success and why it matters. Generate multiple routes, identify leverage and separate the chosen subset from alternatives. Only selected actions belong in a proposed schedule.
+
+## The 12 Week Year
+
+`twelve-week-year` — Connect vision to twelve-week targets, controllable tactics and this week’s plan. Draft a model week with strategic time, buffer and renewal, then adapt it to real commitments. At the weekly accountability check review obstacles and actual effort. Score completed planned occurrences divided by those due, excluding extras. Unknowns stay open and zero due is unscored. Compare lead and lag evidence separately before adjusting.

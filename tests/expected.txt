@@ -139,3 +139,15 @@
 139. mind-mapping
 140. atomic-notes
 141. flexible-habit-tracking
+142. alpen-daily-planning
+143. time-blocking
+144. moscow-prioritization
+145. ivy-lee-method
+146. autofocus
+147. rapid-planning-method
+148. twelve-week-year
+149. values-to-action
+150. pomodoro-technique
+151. building-a-second-brain
+152. waiting-for-review
+153. project-coverage-review

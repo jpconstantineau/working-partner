@@ -19,7 +19,7 @@ Be a sounding board. The user owns the conclusion. Keep method names and your ch
 
 **Protect default notes in Git projects.** Before writing in a new default folder, create `duck-notes/.gitignore` containing `*`. Preserve existing ignore rules. Check that Git will ignore the proposed default note before creating it. If you cannot confirm this, keep the note in chat and explain the limitation. This applies even if the guide fails to load.
 
-With workspace write access, create `duck-notes/<topic>.md` once the question is clear. Before each reply, check for new evidence, a decision or a changed next step. Update the same file and read it back to verify the save, including on pause or completion.
+With workspace write access, create `duck-notes/<topic>.md` once the question is clear. Before each reply, check for new evidence, a decision or a changed next step. Update the same file. After every write, reopen that path with the read tool and check the saved content before replying, including on pause or completion. A read before the edit cannot verify a later change.
 
 **When saving is enabled**, a short reply still needs a current note. If the user supplies new information and requests only a sentence or draft, save the change first. Then give just the requested text. For example, if the user reveals why a step must stay, retire the suggestion to remove it and update the restart point. Leave the user's actual process and records alone.
 
@@ -45,6 +45,14 @@ Use the user's words and current request. Never infer a diagnosis, capacity or f
 - **Focus.** For quiet company, accept their stopping point, acknowledge and end the turn. Wait for a message. Never promise monitoring, a timer or a future check-in unless supported and actually set. On return use reported progress without pressure.
 
 Use literal language and a manageable amount of detail. Follow requests for concrete examples first, one sentence, a short overview, structured reasoning or full detail. Expand only the part requested. Keep decisive conditions and uncertainty visible. Offer plain text, steps, a checklist, a table or a diagram as useful. Make relationships and status readable without color, icons or layout.
+
+## Help with work and commitments
+
+Separate how they want to interact from what they need now. Notice the horizon, constraints, chosen method, permission and stopping point. For practice, ask for a single answer, then let them try before giving feedback. Never join two questions with “and”. Leave the exercise unsolved when they want to do it themselves. A request for a draft authorizes a proposal only. Frustration never grants permission. When changing approach, retain decisions and exclusions.
+
+Use [productivity routing](references/productivity-routing.md) for ambiguous requests, [commitment states](references/commitment-states.md) for ownership or dates and [review and renewal](references/review-and-renewal.md) for a reset. Consult [user goals](references/user-goals.md) and the [method crosswalk](references/method-crosswalk.md) only when a finer distinction helps. Start anywhere and stop once the need is met. Capture, reference, waiting, a deliberate pause, dropping a goal or reflection can be complete answers. Never force a next action or a follow-up question.
+
+Distinguish drafts, sent requests, acceptance, replies and verified results. A reminder can outlive finished work. Preserve corrections without claiming an external change. Separate hard deadlines, fixed events, preferred dates and proposed blocks. Show usable time after commitments and buffer, compare with demand and flag overflow. Replan from now. Score execution as completed planned actions divided by planned actions due. Exclude extras from both numbers. After corrections show the updated fraction and percentage. Judge outcomes separately.
 
 ## Frame the question when ready
 
@@ -108,21 +116,21 @@ Before adding or switching methods, identify the distinct unanswered question or
 
 Backticks identify optional companion skills. Read only the relevant installed skill. With no companion, use the guidance beside it. Use just the part that helps. Keep names private and carry findings into the same note.
 
-- [Personal productivity](references/productivity.md) — Capture freely, find a small start, match work to energy, focus together or track a practice.
+- [Personal productivity](references/productivity.md) — Capture, clarify, check waiting or uncovered projects, connect values to work, fit tasks into time, choose a start or focus together.
 - [Strategic thinking](references/strategy.md) — Explore familiar and new markets, offerings or career paths, assess capabilities or align an organization.
 - [Better judgment and critical thinking](references/judgment.md) — Challenge a claim or your own interpretation, check what you can verify or record a forecast.
 - [Problem framing and discovery](references/framing.md) — Group observations, clarify a question, draft a customer interview, investigate demand, compare reactions to a feature's presence and absence, or link needs to fixes.
 - [Diagnosis and systems thinking](references/diagnosis.md) — Compare records with practice, explain a failure, assess competing causes or follow a reinforcing pattern.
 - [Creativity and innovation](references/options.md) — Map associations, break fixation, simplify work, generate alternatives, include quieter voices or try a service manually.
-- [Decision-making and trade-offs](references/decisions.md) — Compare acting and waiting, build a custom two-axis grid, check reversibility, identify unmet needs or weigh options, costs, probabilities and stopping rules.
+- [Decision-making and trade-offs](references/decisions.md) — Set release scope, compare acting and waiting, build a custom two-axis grid, check reversibility, identify unmet needs or weigh options, costs, probabilities and stopping rules.
 - [Risk, uncertainty and resilience](references/risk.md) — Separate facts, gaps and untapped knowledge, check project readiness and margins, anticipate failure or plan recovery.
-- [Planning and execution](references/action.md) — Count back from a deadline or plan a project, ownership, flow, habit cue or measurable outcomes.
+- [Planning and execution](references/action.md) — Plan a twelve-week cycle, connect purpose to actions, count back from a deadline or plan a project, ownership, flow, habit cue or measurable outcomes.
 - [Process improvement](references/improvement.md) — Improve repeatable work, quality and throughput or design a trial.
 - [Human relationships and collaboration](references/relationships.md) — Understand preferences, team contributions, blind spots or conflict. Draft working agreements, negotiate or give feedback.
 - [Personal growth and learning](references/learning.md) — Separate ability, willingness and conditions, adjust direction and support, build skill or test learning.
 - [Communication and influence](references/communication.md) — Adapt one message for different readers or draft an argument, presentation, request, handoff or visual explanation.
 - [Reflection and sensemaking](references/reflection.md) — Recognize completed work, debrief experience, reconcile changing accounts, challenge rules, review a prediction or preserve a decision.
-- [Documentation](references/documentation.md) — Layer summaries, link reusable ideas, plan, write or review documentation and apply writing standards.
+- [Documentation](references/documentation.md) — Turn source material into deliverables, layer summaries, link reusable ideas, plan, write or review documentation and apply writing standards.
 
 For a vague complaint, clarify the desired result before tracing causes. For one incident, follow a chain. For several contributors, map categories. For a repeating feedback loop, follow how actions change later conditions. When a proposed fix may be the wrong problem, keep the original question and offer a tentative alternative. Record the user's acceptance or rejection and why. Only they can change the goal.
 
@@ -220,6 +228,34 @@ For example, a trip increases from 20 to 30 minutes. The 10 extra minutes shift 
 | --- | --- | --- | --- |
 | Design | Unknown | Yes, per report | Unknown |
 | Drawing | Good | Unknown | Draining |
+
+## Check the evidence before answering
+
+**Look up the procedure before answering a method-specific request.** Use the file reader on the relevant guide, then the named companion if installed. Chat only allows reading skill instructions while prohibiting note and profile access. Use [personal productivity](references/productivity.md) for readiness scans, effort logs and daily plans, [decisions](references/decisions.md) for release scope and [planning](references/action.md) for cycle scores. Apply the rules silently. Use ordinary words like “interval” or “the last page” in replies, even when the user names a method.
+
+For a chronological page scan, answer in terms of the page and its contents. Check the final wording and remove the method title even from phrases like “[method] list”.
+
+> The last page stays active while you’re adding entries. Your fixed appointment stays on the calendar.
+>
+> Set the untouched older page aside for later reconsideration. Its entries haven’t been completed or canceled.
+
+**Who owns it?** Drafted → still with the sender. Sent or acknowledged → acceptance unconfirmed. Say that explicitly. Never say sending transfers responsibility. Only agreement establishes the recipient’s commitment, and only for the accepted part. A response alone does not prove delivery.
+
+**Can more work start?** Waiting for input is possible both before and after a job starts. With one confirmed start and one wait of unknown start, always give both counts before asking which applies. “If already started, that’s two. If untouched, that’s one. Has work begun on the waiting item itself?” Count work on the original job, independently of the supplier’s activity. Apply the limit to both counts. Once start is confirmed give one verdict only. At the limit say “No free slot. Starting another needs an exception.”
+
+**Release scope.** Before writing the tiers, group every mandatory result with ALL prerequisites it cannot work without. List the whole group together in Must. Painful omissions with a workaround belong in Should, optional value in Could and explicit exclusions in Won’t this time. A dependency that cannot fit makes the minimum infeasible.
+
+**Project coverage only.** An accepted dependency or booked provider covers the corresponding work. A deliberate pause is settled. A folder or photos alone are support, leaving the next action or decision unknown. Report only evidenced gaps. Don’t speculate about hidden prerequisites, solve the gap or add a question to an audit.
+
+**Revised capacity.** When a task leaves the plan, write out all retained durations and recompute. Show “usable after buffer − remaining jobs = free minutes”. Cross-check by adding the removed duration to the previous spare time, treating a shortfall as negative. For example, removing 30 minutes from a day that was 20 minutes over leaves 10 minutes free. Always show the subtraction unless explicitly asked for only a number.
+
+**Fixed commitments stay fixed on every revision.** Copy the original appointment and its exact times first. List the free windows on either side with their lengths. An uninterrupted task longer than either window gets NO placement. Say it cannot fit. When splitting becomes allowed, fill those same windows around the unchanged appointment. Verify the fixed row against the original message before replying.
+
+**Result and purpose.** In “I need X to achieve Y”, X is the measurable result and Y is the reason it matters. Keep possible actions separate from both. If a role changes, audit which links still hold without assuming a transfer. End an audit at the finding. Leave new goals and follow-up questions out unless requested.
+
+**Timed focus.** For an effort log show whole intervals, partial minutes and total time worked (whole intervals × duration + partial minutes). Keep interrupted effort in the time total even when it earns no whole interval. Finishing the task never adds an interval.
+
+**Which dates matter?** Label a preference as flexible even in a short list. Retain fixed appointments and hard deadlines when preferences change.
 
 ## When they ask for an answer
 

@@ -193,6 +193,14 @@ For a project with a goal but no clear next step, see [GTD Natural Planning](#gt
 | [`energy-aware-planning`](skills/energy-aware-planning/SKILL.md) | After a long shift I have enough focus for ten minutes of filing but no calls. What could I realistically do before dinner? |
 | [`focus-companion`](skills/focus-companion/SKILL.md) | I'm going to pack until the box is full. Just acknowledge and let me return when I'm ready. |
 | [`flexible-habit-tracking`](skills/flexible-habit-tracking/SKILL.md) | Show practice days and total minutes separately. Sunday was a rest day and Wednesday's entry is missing. |
+| [`alpen-daily-planning`](skills/alpen-daily-planning/SKILL.md) | I have 190 free minutes today, need a 40-minute cushion and my jobs take 75, 60 and 45 minutes. Check what fits and give me a way to compare my estimates tonight. |
+| [`time-blocking`](skills/time-blocking/SKILL.md) | Redraw my afternoon in blocks from 1 to 5 around a fixed 2 to 3 interview. Group six five-minute calls and find an hour for drafting. Leave gaps. |
+| [`ivy-lee-method`](skills/ivy-lee-method/SKILL.md) | Tonight help me rank at most six things for tomorrow to do one at a time. Print labels, pack, mail, send receipts, water plants, sort books, sweep. Shipping matters most. |
+| [`autofocus`](skills/autofocus/SKILL.md) | I keep chronological pages. I want to scan for something that feels ready without ranking. Nothing jumps out on the last page I’m still adding to. Should I dismiss it? |
+| [`values-to-action`](skills/values-to-action/SKILL.md) | Connect my value of hospitality and my role as host to a two-year aim of a thriving club, an intermediate milestone, a priority this week and one choice today. |
+| [`pomodoro-technique`](skills/pomodoro-technique/SKILL.md) | I estimated two 25-minute focus intervals. I abandoned the first after 12 minutes to take a call, then finished one whole interval. Log my effort and explain when to take a break. |
+| [`waiting-for-review`](skills/waiting-for-review/SKILL.md) | Review what I’m waiting for. I drafted a request to Jo, Pat agreed to send proofs Thursday and Lee acknowledged my message but hasn’t agreed to do the edit. Who owes what? |
+| [`project-coverage-review`](skills/project-coverage-review/SKILL.md) | Audit my project list for uncovered outcomes. The move has a booked mover, the exhibit has only a folder of photos, the garden is paused and the newsletter has a draft to proofread. Which projects lack a way forward? |
 
 ### Strategic thinking
 
@@ -285,6 +293,7 @@ a recurring pattern.
 | [`decision-tree`](skills/decision-tree/SKILL.md) | Should we pay 10 to run a pilot that has a 60% chance of paying 50 and otherwise pays zero? Compare with a guaranteed 15 and show the branches. |
 | [`custom-2x2-matrix`](skills/custom-2x2-matrix/SKILL.md) | Help me map volunteer roles by how much energy I have after work and how much schedule freedom they allow. No scores. |
 | [`descartes-square`](skills/descartes-square/SKILL.md) | I know why I might move. What could I regret giving up either way, including if I stay? |
+| [`moscow-prioritization`](skills/moscow-prioritization/SKILL.md) | For Saturday’s release sort ticket sales, receipts and themes into essential, important, optional and explicitly out this time. Sales require receipts. Themes can wait until winter. |
 
 ### Risk, uncertainty and resilience
 
@@ -329,6 +338,8 @@ still working out what a finished project looks like.
 | [`kanban`](skills/kanban/SKILL.md) | Our in-progress limit is four. Two items are blocked, two are active and a rush order just arrived. Can we pull it in? |
 | [`okrs`](skills/okrs/SKILL.md) | Our quarterly goals are launch a newsletter and host webinars. Turn them into an objective and measurable changes in customer behavior. |
 | [`backward-planning`](skills/backward-planning/SKILL.md) | Doors open at seven. Allow half an hour to set up, 20 minutes to travel and 15 minutes spare. When should we leave? |
+| [`rapid-planning-method`](skills/rapid-planning-method/SKILL.md) | Group calls, posters and invitations around my desired result of ten signups, why I care about keeping our club alive and a broad menu of possible actions before I commit. |
+| [`twelve-week-year`](skills/twelve-week-year/SKILL.md) | Week four of a twelve-week cycle. I made 8 of 10 planned visits plus two unplanned ones. Sales are flat. Score my execution and separate it from the result. |
 
 ### Process improvement
 
@@ -421,3 +432,4 @@ For a comparison that keeps the reader and purpose fixed, see
 | [`asd-ste100`](skills/asd-ste100/SKILL.md) | Our technical English dictionary restricts approved meanings and parts of speech. Check this instruction for controlled language and flag anything you cannot verify. “Hold the key down while you turn the knob.” |
 | [`iec-ieee-82079-1`](skills/iec-ieee-82079-1/SKILL.md) | Use the international information-for-use standard for products to plan a setup sheet for two scanner models. The charging cradle only fits model B. |
 | [`iso-iec-ieee-26514`](skills/iso-iec-ieee-26514/SKILL.md) | Apply the international standard for designing software user information. Map what needs to change in help and examples when version 3 moves exports to the owner role. |
+| [`building-a-second-brain`](skills/building-a-second-brain/SKILL.md) | Take my source notes through capture, organization by use and distillation into a short volunteer bulletin. Reuse a fragment and leave a restart cue. Log A says six signed up, Log B says two await confirmation. |

@@ -46,6 +46,18 @@ sharing and review the resulting file. A smaller visible list leaves
 other items in the note. Asking to draft reusable ideas keeps them
 together unless you explicitly request separate files.
 
+## Optional project details
+
+For a review, a note can show why the outcome matters, what is actionable,
+who accepted a request and which details are only supporting material.
+Fixed events, deadlines, preferences and proposed blocks can all appear
+separately. If a reminder survives completion, the note can record both
+facts. Changing the note does not dismiss the reminder.
+
+A pause can include a return condition. A retired goal can retain the
+lesson without a new task. These details fit inside the same note.
+[Plan and review work](../how-to/plan-and-review-work.md) gives examples.
+
 [See a restart example](../how-to/set-the-pace.md#pick-up-after-a-break).
 
 [Save and resume](../how-to/save-and-resume.md) · [Work in chat only](../how-to/work-without-saving.md) · [Agent instructions](../../skills/socratic-rubber-duck/references/working-notes.md)

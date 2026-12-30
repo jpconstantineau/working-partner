@@ -6,8 +6,8 @@ import unittest
 from pathlib import Path
 
 from check import (
-    DUCK, ROOT, check_catalog, check_conversations, check_documentation,
-    check_standalone, read,
+    DUCK, ROOT, SUPPORT_GUIDES, check_catalog, check_conversations,
+    check_documentation, check_productivity, check_standalone, read,
 )
 
 
@@ -18,7 +18,7 @@ class CatalogTests(unittest.TestCase):
         self.guides = {
             f"references/{path.name}": read(path)
             for path in (DUCK / "references").glob("*.md")
-            if path.name != "working-notes.md"
+            if path.name not in SUPPORT_GUIDES
         }
         check_catalog(self.index, self.catalog, self.guides)
 
@@ -42,6 +42,20 @@ class CatalogTests(unittest.TestCase):
         broken = self.index.replace("references/learning.md", "references/reflection.md")
         with self.assertRaises(AssertionError):
             check_catalog(broken, self.catalog, self.guides)
+
+    def test_productivity_indexes(self):
+        goals = read(DUCK / "references/user-goals.md")
+        practices = read(DUCK / "references/method-crosswalk.md")
+        check_productivity(goals, practices, self.guides)
+        for defect, changed_goals, changed_practices in [
+            ("unknown goal", goals, practices.replace("C01", "C90", 1)),
+            ("missing goal", goals.replace("X04", "X05"), practices),
+            ("duplicate practice", goals, practices.replace("gtd.mind-sweep", "gtd.capture-inbox")),
+            ("missing practice", goals, practices.replace("| `gtd.capture-inbox`", "")),
+            ("wrong route", goals, practices.replace("gtd-workflow", "gtd-mind-sweep", 1)),
+        ]:
+            with self.subTest(defect), self.assertRaises(AssertionError):
+                check_productivity(changed_goals, changed_practices, self.guides)
 
 
 class ConversationTests(unittest.TestCase):

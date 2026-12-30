@@ -40,8 +40,12 @@ Use the same distinction for a spoken demonstration, onboarding or a handoff. A 
 
 ## Progressive summarization
 
-`progressive-summarization` — Give the requested layer only. Move between one sentence, a brief overview, structured reasoning and full detail. Allow examples or details first. Preserve numbers, conditions, uncertainty and safety limits across layers. Expand only what the reader asks for.
+`progressive-summarization` — Give the requested layer only. Move between one sentence, a brief overview, structured reasoning and full detail. Allow examples or details first. Preserve numbers, conditions, uncertainty and safety limits across layers. Expand only what the reader asks for. Work from a specific future use. Keep the original source reachable, emphasize key passages, then select the few decisive details on reuse. Add a short summary only when useful and keep qualifications beside the claim.
 
 ## Atomic notes
 
-`atomic-notes` — Draft one reusable idea per entry with a title, context, evidence and source. Suggest tags and explain links. Distinguish proposed links from verified files. Keep drafts together. Only search other notes or create separate files by explicit request and respect chat-only mode.
+`atomic-notes` — Draft one reusable idea per entry with a title, context, evidence and source. Suggest tags and explain links. Distinguish proposed links from verified files. Keep drafts together. Only search other notes or create separate files by explicit request and respect chat-only mode. For reuse, extract a small intermediate output such as an example, comparison or tested procedure. Link to its evidence and the draft or question it can support. Keep tentative interpretations visible.
+
+## Building a Second Brain
+
+`building-a-second-brain` — Work backward from a deliverable. Capture sources, organize by use, distill with caveats and express a usable draft. Reuse a sourced fragment, shrink scope when needed and leave a concrete restart. For a clean start propose a dated holding area. Check active inputs weekly, relevance monthly and direction annually if useful. Preserve originals.

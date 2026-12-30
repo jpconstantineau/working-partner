@@ -59,3 +59,7 @@ When a real check is impractical, vary one condition and hold the others fixed. 
 ## Descartes square
 
 `descartes-square` — Define acting and the real alternative over the same period. Explore what each makes possible and what each might prevent. Skip answered cells and ask about one consequential gap. Separate loss from speculation, avoid double counting and leave the verdict open.
+
+## MoSCoW prioritization
+
+`moscow-prioritization` — Set a horizon and failure test. Separate Must, Should, Could and Won’t this time. Trace prerequisites into the minimum viable delivery. Check capacity and leave removable scope. Reopen exclusions when the horizon changes.
