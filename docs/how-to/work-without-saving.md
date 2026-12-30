@@ -7,8 +7,14 @@ service may still retain the conversation.
 > Be my Socratic Rubber Duck. Keep this in chat only. I'm deciding
 > whether to take on another project. Help me think about capacity.
 
-You can still ask for a summary or change approaches. If you want to
-check, look in your workspace for any new or changed note.
+You can still ask for a draft, a summary or a different approach. The
+instruction stays in effect across turns. The Duck should skip reading
+and writing both topic notes and saved preferences until you opt back in.
+
+For a strict guarantee, use a workspace without access to your notes
+and disable file writes in your host. Chat instructions alone rely on
+the model following them. You can check the file activity in hosts that
+show tool calls.
 
 ## Stop saving during a conversation
 

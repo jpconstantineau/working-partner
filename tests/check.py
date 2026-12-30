@@ -63,6 +63,39 @@ def heading_id(title):
     return re.sub(r"[^\w -]", "", label.lower()).replace(" ", "-")
 
 
+def local_links(root, path, text):
+    """Yield validated local targets within the installed tree."""
+    for link in re.findall(r"\]\(([^)]+)\)", prose(text)):
+        if "://" in link:
+            continue
+        file, _, fragment = link.partition("#")
+        target = (path.parent / file).resolve() if file else path
+        assert target.is_relative_to(root) and target.exists(), (path, link)
+        if fragment:
+            titles = re.findall(r"^#{1,6} (.+)$", prose(read(target)), re.M)
+            assert fragment in {heading_id(t) for t in titles}, (path, link)
+        yield target
+
+
+def check_standalone(duck):
+    """Bundled instructions must also work when no companions are present."""
+    duck = duck.resolve()
+    for page in duck.rglob("*.md"):
+        for target in local_links(duck, page, read(page)):
+            assert target.is_file(), (page, target)
+
+
+def check_conversations(script, criteria):
+    """Each script needs ordered turns and one matching review row per case."""
+    parts = re.split(r"^## ([A-Z])\. ", script, flags=re.M)
+    letters = parts[1::2]
+    rows = re.findall(r"^\| ([A-Z]) \| .+ \|$", criteria, re.M)
+    assert letters and len(letters) == len(set(letters)) and letters == rows, (letters, rows)
+    for letter, body in zip(letters, parts[2::2]):
+        turns = [int(n) for n in re.findall(r"^(\d+)\. .+", body, re.M)]
+        assert turns and turns == list(range(1, len(turns) + 1)), (letter, turns)
+
+
 def check_documentation(root):
     """Check local links, navigation from the README and outcome coverage."""
     root = root.resolve()
@@ -79,18 +112,9 @@ def check_documentation(root):
         if path in visited:
             continue
         visited.add(path)
-        for link in re.findall(r"\]\(([^)]+)\)", texts[path]):
-            if "://" in link:
-                continue
-            file, _, fragment = link.partition("#")
-            target = (path.parent / file).resolve() if file else path
-            assert target.is_relative_to(root) and target.exists(), (path, link)
+        for target in local_links(root, path, texts[path]):
             if target in pages:
                 pending.append(target)
-            if fragment:
-                content = texts[target] if target in texts else prose(read(target))
-                titles = re.findall(r"^#{1,6} (.+)$", content, re.M)
-                assert fragment in {heading_id(t) for t in titles}, (path, link)
     assert pages == visited, f"Unreachable from README: {pages - visited}"
 
     finder = texts[root / "docs/how-to/choose-a-skill.md"]
@@ -125,6 +149,14 @@ def check_collection():
     examples = read(ROOT / "EXAMPLES.md")
     assert set(re.findall(r"\]\(skills/([a-z0-9-]+)/SKILL.md\)", examples)) == routes
     check_documentation(ROOT)
+    check_standalone(DUCK)
+    review = prose(read(TESTS / "README.md"))
+    for script, heading in [
+        ("conversations.md", "### Checks for each conversation"),
+        ("working-together.md", "### Working together and making choices"),
+    ]:
+        criteria = review.split(heading + "\n", 1)[1].split("\n##", 1)[0]
+        check_conversations(read(TESTS / script), criteria)
 
     techniques = numbered(TESTS / "techniques.txt")
     key = numbered(TESTS / "technique-key.txt")

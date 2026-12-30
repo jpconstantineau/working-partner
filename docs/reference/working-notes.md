@@ -11,6 +11,18 @@ A Duck working note is a Markdown summary you can read and edit.
 | What if saving fails? | The Duck keeps the latest summary in chat and can provide copyable Markdown. |
 | Who can read it? | Anyone with access to the file or a copy. A new default folder in a Git project gets a local ignore rule. Existing folders and custom paths may have different rules. Ignoring a file in Git doesn't prevent sharing or backups. |
 
+## Optional working preferences
+
+`duck-notes/preferences.md` is reserved for preferences you explicitly
+ask to save. It stays separate from the topic note and is excluded from
+topic searches. Ask to use it in a later conversation. The current request
+takes precedence over a project preference, which takes precedence over a
+general preference. Other projects' preferences don't apply.
+
+The same workspace access and Git precautions apply. A Git ignore rule
+doesn't restrict local readers. Check for other users before saving in a
+shared folder. [Manage your preferences](../how-to/work-together.md#use-a-preference-again).
+
 ## Typical sections
 
 | Heading | What belongs there |

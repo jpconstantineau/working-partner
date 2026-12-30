@@ -3,8 +3,8 @@
 [Find a method by situation](docs/how-to/choose-a-skill.md#find-a-starting-point) · [Example requests](EXAMPLES.md) · [Working Partner](README.md)
 
 Each group starts with a choice between related methods. Follow a method
-name for its source or an earlier implementation. The last column links
-to installable skills. **In the guide** means the Duck already has the
+name for its source, an earlier implementation or the Duck's guide.
+The last column links to installable skills. **In the guide** means the Duck already has the
 technique. **Guide with** means the Duck can combine a short technique
 with the linked companions.
 
@@ -13,6 +13,8 @@ for their underlying ideas. The guides provide prompts and checks,
 without reproducing proprietary assessments or claiming certification.
 Keep disputed evidence visible, especially when calibrating confidence.
 Use the [examples](EXAMPLES.md) for direct requests.
+See [working styles](docs/explanation/working-styles.md) for how a
+user-supplied assessment can inform a conversation.
 
 Several discovery, decision and facilitation techniques draw on
 [Paweł Huryn's PM Skills](https://github.com/phuryn/pm-skills).
@@ -67,6 +69,7 @@ Use the **strategy choice cascade** to decide where to compete. If you've chosen
 | [Stacey agreement–certainty matrix](https://www.nccmt.ca/organizational-change/results/30) / [Cynefin](https://cynefin.io/wiki/Cynefin_Domains) | Need to choose planning, investigation, experiment or alignment | [`stacey-matrix`](skills/stacey-matrix/SKILL.md), [`cynefin`](skills/cynefin/SKILL.md) |
 | [Force field analysis](https://asq.org/quality-resources/force-field-analysis) | Strategic change meets resistance | [`force-field-analysis`](skills/force-field-analysis/SKILL.md) |
 | [Effectuation](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-effectuation/SKILL.md) | Explore an uncertain direction using resources already available | In the guide |
+| [Ansoff matrix](skills/socratic-rubber-duck/references/strategy.md#ansoff-matrix) | Explore growth by changing an offering, an audience or both | [`ansoff-matrix`](skills/ansoff-matrix/SKILL.md) |
 
 ## Better judgment and critical thinking
 
@@ -187,6 +190,8 @@ Use a **Pugh comparison** to compare proposals with today's arrangement. A **wei
 | [Integrative Thinking](https://rogerlmartin.com/thought-pillars/integrative-thinking) | Two unattractive trade-offs | [`integrative-thinking`](skills/integrative-thinking/SKILL.md) |
 | [Reversibility](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-reversibility/SKILL.md) | Decide how much deliberation a commitment deserves | In the guide |
 | [Thought experiment](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-thought-experiment/SKILL.md) | Isolate one trade-off when a real trial is out of reach | In the guide |
+| [Custom two-axis matrix](skills/socratic-rubber-duck/references/decisions.md#custom-two-axis-matrix) | Compare options on two dimensions chosen for this decision | [`custom-2x2-matrix`](skills/custom-2x2-matrix/SKILL.md) |
+| [Descartes square](skills/socratic-rubber-duck/references/decisions.md#descartes-square) | Uncover what might be lost on either side of a choice | [`descartes-square`](skills/descartes-square/SKILL.md) |
 
 ## Risk, uncertainty and resilience
 
@@ -210,6 +215,7 @@ Before a launch, a **pre-mortem** gives you warning signs to watch for. If the s
 | [Second-order thinking](https://github.com/jpconstantineau/working-partner/blob/9c7e3b4e5cd3c9930c7428cac36872e6bd138343/skills/second-order-thinking/SKILL.md) | Proposed change appears successful | [`second-order-thinking`](skills/second-order-thinking/SKILL.md) |
 | [OODA loop](https://www.airuniversity.af.edu/Portals/10/AUPress/Books/Boyd_Errata_page384.pdf) | Reorient a live decision when conditions change faster than a fixed plan or review cycle. | [`ooda-loop`](skills/ooda-loop/SKILL.md) |
 | [Margin of safety](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-margin-of-safety/SKILL.md) | Check how far an estimate can slip before a limit breaks | In the guide |
+| [Knowns and unknowns](skills/socratic-rubber-duck/references/risk.md#knowns-and-unknowns) | Separate verifiable gaps from uncertainty that needs a buffer | [`known-unknowns`](skills/known-unknowns/SKILL.md) |
 
 ## Planning and execution
 
@@ -263,11 +269,15 @@ Try **Humble Inquiry** to hear another person's perspective. Use **SBI feedback*
 | [Principled Negotiation / BATNA](https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/) | Incompatible positions may have overlapping interests | [`principled-negotiation`](skills/principled-negotiation/SKILL.md) |
 | [Nonviolent Communication](https://www.cnvc.org/about/purpose-of-nvc/) | Wants to express a conflict without blame | [`nonviolent-communication`](skills/nonviolent-communication/SKILL.md) |
 | [SBI / SBII feedback](https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/) | Giving specific feedback | [`sbi-feedback`](skills/sbi-feedback/SKILL.md) |
-| [Thomas–Kilmann conflict modes](https://kilmanndiagnostics.com/brief-overview-of-the-tki-assessment/) | Uncertain how strongly to push, compromise, accommodate, collaborate or withdraw | In the guide |
+| [Thomas–Kilmann conflict modes](https://kilmanndiagnostics.com/brief-overview-of-the-tki-assessment/) | Uncertain how strongly to push, compromise, accommodate, collaborate or withdraw | [`conflict-modes`](skills/conflict-modes/SKILL.md) |
 | [Psychological safety (Amy Edmondson)](https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f) | People reluctant to challenge authority or report mistakes | [`humble-inquiry`](skills/humble-inquiry/SKILL.md), [`process-consultation`](skills/process-consultation/SKILL.md) |
 | [1-2-4-All](https://www.liberatingstructures.com/1-2-4-all) | Dominant voices constrain discussion | In the guide |
 | [Appreciative Inquiry](https://appreciativeinquiry.champlain.edu/wp-content/uploads/2022/09/Your-Playbook-for-the-Business-of-Building-a-Better-World_CCAIedit.pdf#page=24) | Wants to reproduce a real success | [`appreciative-inquiry`](skills/appreciative-inquiry/SKILL.md) |
 | [Stakeholder mapping](https://analysisfunction.civilservice.gov.uk/policy-store/stakeholder-mapping/) | Find who is affected by a decision, whose voice is missing and how to involve them. | [`stakeholder-mapping`](skills/stakeholder-mapping/SKILL.md) |
+| [Johari window](skills/socratic-rubber-duck/references/relationships.md#johari-window) | Compare self-perception with feedback without assuming consensus | [`johari-window`](skills/johari-window/SKILL.md) |
+| [Working preferences](skills/socratic-rubber-duck/references/relationships.md#working-preferences) | Adapt collaboration and remember only requested preferences | [`working-preferences`](skills/working-preferences/SKILL.md) |
+| [Team contributions](skills/socratic-rubber-duck/references/relationships.md#team-contributions) | Find where a team loses work between idea and completion | [`team-contributions`](skills/team-contributions/SKILL.md) |
+| [Working agreements](skills/socratic-rubber-duck/references/relationships.md#working-agreements) | Turn different expectations into a reviewable proposal | [`working-agreements`](skills/working-agreements/SKILL.md) |
 
 ## Personal growth and learning
 
@@ -288,6 +298,8 @@ Use **GROW** to choose a next step toward a goal. Choose **deliberate practice**
 | [Distributed practice](https://dictionary.apa.org/distributed-practice) | Cramming or forgetting | In the guide |
 | [Revised Bloom's Taxonomy](https://assessment.ucdavis.edu/TaxonomyBloomRev) | Need meaningful probe | Guide with [`knowledge-calibration`](skills/knowledge-calibration/SKILL.md) |
 | [Kolb experiential learning](https://learningfromexperience.com/downloads/research-library/learning-styles-and-learning-spaces-chapter-3.pdf#page=4) | User wants transferable learning from real experience | [`experiential-learning`](skills/experiential-learning/SKILL.md) |
+| [Skill and will](skills/socratic-rubber-duck/references/learning.md#skill-and-will) | Distinguish a practice gap from motivation or a blocked environment | [`skill-will-matrix`](skills/skill-will-matrix/SKILL.md) |
+| [Situational leadership](skills/socratic-rubber-duck/references/learning.md#situational-leadership) | Choose how much direction and support to offer on this task | [`situational-leadership`](skills/situational-leadership/SKILL.md) |
 
 ## Communication and influence
 
@@ -309,6 +321,7 @@ The **Pyramid Principle** helps a decision-maker find your recommendation and re
 | [SBI/SBII](https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/) / [NVC](https://www.cnvc.org/about/purpose-of-nvc/) | Feedback or needs request | [`sbi-feedback`](skills/sbi-feedback/SKILL.md), [`nonviolent-communication`](skills/nonviolent-communication/SKILL.md) |
 | [Cialdini influence principles](https://www.influenceatwork.com/7-principles-of-persuasion/) | Make a credible case relevant to audience | In the guide |
 | [Storytelling with Data](https://community.storytellingwithdata.com/exercises/bring-the-data-to-life) | Chart correct but message unclear | [`data-storytelling`](skills/data-storytelling/SKILL.md) |
+| [Communication preferences](skills/socratic-rubber-duck/references/communication.md#communication-preferences) | Tailor one message to different readers without changing the facts | [`communication-preferences`](skills/communication-preferences/SKILL.md) |
 
 ## Reflection and sensemaking
 

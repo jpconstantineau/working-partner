@@ -5,7 +5,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from check import DUCK, ROOT, check_catalog, check_documentation, read
+from check import (
+    DUCK, ROOT, check_catalog, check_conversations, check_documentation,
+    check_standalone, read,
+)
 
 
 class CatalogTests(unittest.TestCase):
@@ -39,6 +42,25 @@ class CatalogTests(unittest.TestCase):
         broken = self.index.replace("references/learning.md", "references/reflection.md")
         with self.assertRaises(AssertionError):
             check_catalog(broken, self.catalog, self.guides)
+
+
+class ConversationTests(unittest.TestCase):
+    def test_missing_turn(self):
+        with self.assertRaises(AssertionError):
+            check_conversations("## A. Test\n1. Start\n3. Skip", "| A | Check |")
+
+    def test_unreviewed_case(self):
+        with self.assertRaises(AssertionError):
+            check_conversations("## A. Test\n1. Start", "| B | Check |")
+
+    def test_standalone_guide_cannot_depend_on_another_install(self):
+        with tempfile.TemporaryDirectory() as folder:
+            duck = Path(folder) / "duck"
+            duck.mkdir()
+            (Path(folder) / "companion.md").touch()
+            (duck / "SKILL.md").write_text("[Missing alone](../companion.md)")
+            with self.assertRaisesRegex(AssertionError, "companion.md"):
+                check_standalone(duck)
 
 
 class DocumentationTests(unittest.TestCase):

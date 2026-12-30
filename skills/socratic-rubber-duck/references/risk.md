@@ -74,3 +74,7 @@ Without credible odds, vary plausible conditions and note where each candidate b
 ## Margin of safety
 
 Use the unpadded estimate and a hard limit in the same units. Identify any allowance already included. Compare the remaining room with plausible variation and the consequences of crossing the limit. Show the first breach and a signal for changing course. Avoid invented odds or a universal percentage. If inputs are missing, give the condition the plan must meet.
+
+## Knowns and unknowns
+
+`known-unknowns` — Scope the decision. Separate supported facts, specific unanswered questions and know-how someone may hold. Record sources and the cheapest useful check. For surprises choose slack, a warning signal or a fallback. A named risk is already identifiable.

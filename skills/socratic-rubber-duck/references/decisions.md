@@ -51,3 +51,11 @@ Separate the parts of a choice. What would it take to switch back, who would bea
 ## Thought experiment
 
 When a real check is impractical, vary one condition and hold the others fixed. Follow the change to the first point where the choice might differ. “Suppose both jobs paid the same. Which would you lean toward?” Treat the answer as a clue about priorities. Preserve the actual offers and any existing choice. If the result depends on an uncertain fact, prefer a feasible check to more speculation.
+
+## Custom two-axis matrix
+
+`custom-2x2-matrix` — Use two distinct, relevant dimensions. Let the user set each dividing line and direction. Screen hard limits separately. Label both axes and all four cells, list borderline or unknown placements outside and test a disputed boundary. High on both axes need not be preferable.
+
+## Descartes square
+
+`descartes-square` — Define acting and the real alternative over the same period. Explore what each makes possible and what each might prevent. Skip answered cells and ask about one consequential gap. Separate loss from speculation, avoid double counting and leave the verdict open.

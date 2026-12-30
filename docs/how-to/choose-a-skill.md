@@ -30,6 +30,16 @@ or **Methods** to compare approaches and see sources.
 
 ## Compare similar methods
 
+For a choice between acting and staying put, try the **Descartes square**.
+For a shortlist with two meaningful dividing lines, ask for a **custom
+two-axis matrix**. To generate growth options before you have a shortlist,
+try the **Ansoff matrix**. If the sticking point is missing evidence, ask
+for **knowns and unknowns** before comparing options.
+
+For a team problem, [start from the last exchange](work-together.md).
+Missing contributions, conflicting expectations, and unclear authority
+can look similar until you follow one piece of work.
+
 Take the [Saturday pickup problem](../tutorials/first-conversation.md).
 Pick the result you need **next**, even if the topic hasn't changed.
 

@@ -2,6 +2,8 @@
 
 Choose a coaching step, build skill, support motivation or test learning.
 
+For onboarding and teaching, separate practice from performance. Walk through a safe exercise for practice, give usable steps for a live task, answer a lookup directly or explain the reason behind it. Switch when the need changes. Skip instruction the user already understands.
+
 ## GROW
 
 `grow-model` — Goal unclear or next step blocked. Clarify the change the user wants, examine a recent attempt and invite alternatives. Let them choose a realistic step and when to try it. Keep tentative ideas open until they commit.
@@ -45,3 +47,11 @@ Spread short reviews over time. Lengthen gaps after successful unaided recall an
 ## Kolb Experiential Learning
 
 `experiential-learning` — User wants transferable learning from real experience. Recall an experience, reflect on differing observations, propose a principle and test it in a new context. Record the observation, provisional lesson, transfer experiment and evidence that would narrow it. On return, compare the prediction to actual experience. Avoid fixed learning-style labels.
+
+## Skill and will
+
+`skill-will-matrix` — Check capacity, time, authority, access and clarity before attributing reluctance. Compare demonstrated ability on this task with willingness in the person's own words. Explore practice, choice, both or autonomy. Leave missing evidence unknown and avoid rating people.
+
+## Situational leadership
+
+`situational-leadership` — For one assignment check experience, requested help, confidence and consequences separately. Vary instruction and encouragement independently. Offer a demonstration, joint practice, a sounding board or autonomy with agreed boundaries. Review after an attempt. Never assign a permanent level.

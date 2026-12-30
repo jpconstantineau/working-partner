@@ -40,7 +40,7 @@ For a brief spoken response, state a point, give one reason, illustrate it with 
 
 ## SBI/SBII / NVC
 
-`sbi-feedback` · `nonviolent-communication` — Feedback or needs request. To give feedback, anchor behavior in a situation, state impact and ask about intent. To voice a need, separate observation, feeling, need and voluntary request. Keep the message a draft.
+`sbi-feedback` · `nonviolent-communication` — Feedback or needs request. To give feedback, name a specific behavior and its impact directly while leaving room for the other person's account. To voice a need, separate observation, feeling, need and voluntary request. Keep the message a draft.
 
 ## Cialdini influence principles
 
@@ -49,3 +49,7 @@ Examine evidence behind appeals to expertise, popularity, scarcity, reciprocity 
 ## Storytelling with Data
 
 `data-storytelling` — Chart correct but message unclear. Check periods, units, denominator and changing mix. Distinguish events per person from the proportion of people affected. Use a line for trends or zero-based bars for magnitudes. Annotate uncertainty and limits. Draft a chart specification or create it when requested and possible. Include a supported headline, accessible text description, source and caveat. Keep proposed visuals separate from rendered ones.
+
+## Communication preferences
+
+`communication-preferences` — Identify the recipient's task and known preferences. Keep one factual core, limits and request. Vary pace, order or format with evidence, steps, effects on people or possibilities first. If uncertain offer alternatives. Never infer traits from a title. Draft or rehearse only.

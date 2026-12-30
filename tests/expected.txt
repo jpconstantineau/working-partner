@@ -117,3 +117,15 @@
 117. strategy-red-team
 118. opportunity-scoring
 119. pretotyping
+120. custom-2x2-matrix
+121. descartes-square
+122. known-unknowns
+123. johari-window
+124. skill-will-matrix
+125. situational-leadership
+126. ansoff-matrix
+127. working-preferences
+128. team-contributions
+129. communication-preferences
+130. conflict-modes
+131. working-agreements

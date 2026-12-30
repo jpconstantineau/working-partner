@@ -206,6 +206,7 @@ For a project with a goal but no clear next step, see [GTD Natural Planning](#gt
 | [`integrative-thinking`](skills/integrative-thinking/SKILL.md) | Centralizing protects consistency and local control preserves responsiveness. Can we design a third model that preserves both? |
 | [`stacey-matrix`](skills/stacey-matrix/SKILL.md) | We know exactly what works technically, but two teams disagree on the outcome. Is this an alignment problem or do we need more evidence? |
 | [`force-field-analysis`](skills/force-field-analysis/SKILL.md) | Everyone supports the new handoff on paper. What’s pushing adoption forward and holding it back? |
+| [`ansoff-matrix`](skills/ansoff-matrix/SKILL.md) | We teach pottery locally. Compare expanding here, teaching online elsewhere, adding glazing classes and offering new classes to new groups. |
 
 ### Better judgment and critical thinking
 
@@ -276,6 +277,8 @@ a recurring pattern.
 | [`opportunity-scoring`](skills/opportunity-scoring/SKILL.md) | I care deeply about learning and flexibility. My job gives me plenty of flexibility but almost no learning. Which gap deserves attention without scoring job offers? |
 | [`cost-benefit-analysis`](skills/cost-benefit-analysis/SKILL.md) | Compare the extra benefit of a new van with keeping the old one for two years, including what else that cash could do. |
 | [`decision-tree`](skills/decision-tree/SKILL.md) | Should we pay 10 to run a pilot that has a 60% chance of paying 50 and otherwise pays zero? Compare with a guaranteed 15 and show the branches. |
+| [`custom-2x2-matrix`](skills/custom-2x2-matrix/SKILL.md) | Help me map volunteer roles by how much energy I have after work and how much schedule freedom they allow. No scores. |
+| [`descartes-square`](skills/descartes-square/SKILL.md) | I know why I might move. What could I regret giving up either way, including if I stay? |
 
 ### Risk, uncertainty and resilience
 
@@ -303,6 +306,7 @@ Either answer helps narrow what to test before committing.
 | [`inversion`](skills/inversion/SKILL.md) | Before we make a plan, what would guarantee we lose our volunteers’ trust? |
 | [`second-order-thinking`](skills/second-order-thinking/SKILL.md) | Suppose free returns boost sales. What happens next to buying habits and operations? |
 | [`ooda-loop`](skills/ooda-loop/SKILL.md) | The festival plan is going stale by the hour. Help us update our read of events, choose a response and watch what changes next. |
+| [`known-unknowns`](skills/known-unknowns/SKILL.md) | We have a backup report and no restore records. What do we really know, what might the night shift know and how can we prepare for surprises? |
 
 ### Planning and execution
 
@@ -343,6 +347,11 @@ speak freely, try [Humble Inquiry](#humble-inquiry).
 | [`nonviolent-communication`](skills/nonviolent-communication/SKILL.md) | Help me tell my housemate how I feel about the noise, explain my need for rest and make a request they can decline. |
 | [`sbi-feedback`](skills/sbi-feedback/SKILL.md) | Write feedback about Pat interrupting twice in yesterday’s review, its effect on the meeting and a way to ask what Pat intended. |
 | [`stakeholder-mapping`](skills/stakeholder-mapping/SKILL.md) | Who is affected by the move, who has influence and whose voice should we include before the decision? |
+| [`johari-window`](skills/johari-window/SKILL.md) | I thought I was making space for everyone, but one teammate felt rushed. Help me explore what I might be missing. |
+| [`working-preferences`](skills/working-preferences/SKILL.md) | I think best by sketching first. My partner wants a written brief. Help us find a way to start that works for both of us. |
+| [`team-contributions`](skills/team-contributions/SKILL.md) | We have a lot of ideas and plenty of volunteers, but no finished newsletter. Which contribution are we missing? |
+| [`conflict-modes`](skills/conflict-modes/SKILL.md) | We disagree about the launch. Should I hold my ground, look for a joint solution, meet halfway, yield or wait? |
+| [`working-agreements`](skills/working-agreements/SKILL.md) | Draft ground rules for quick experiments versus permanent tool choices. Neither of us has agreed to anything yet. |
 
 ### Personal growth and learning
 
@@ -355,6 +364,8 @@ to repeat a success.
 | --- | --- |
 | [`deliberate-practice`](skills/deliberate-practice/SKILL.md) | I already play piano. My left hand falls behind at transitions. Design short repetitions with specific feedback and a way to test improvement in a new piece. |
 | [`experiential-learning`](skills/experiential-learning/SKILL.md) | I learned something helping at a festival. Help me extract a principle and test whether it carries over to running a class. |
+| [`skill-will-matrix`](skills/skill-will-matrix/SKILL.md) | I can run workshops but keep putting off the next one. Help me separate what I know how to do from what gets in the way. |
+| [`situational-leadership`](skills/situational-leadership/SKILL.md) | She leads demos independently but has never run a cutover. How much direction should I give her for the first one? |
 
 ### Communication and influence
 
@@ -364,6 +375,7 @@ to repeat a success.
 | [`toulmin`](skills/toulmin/SKILL.md) | Attendance rose, so we claim teaching improved. Expose the hidden rule connecting that evidence to our claim and the strongest rebuttal. |
 | [`sbar`](skills/sbar/SKILL.md) | Help me escalate a late shipment to the night shift with the relevant background, our assessment, a request and a way to confirm they understood. |
 | [`data-storytelling`](skills/data-storytelling/SKILL.md) | I have monthly counts and changing enrollment. Which visual and headline would help trustees understand the trend without overstating it? |
+| [`communication-preferences`](skills/communication-preferences/SKILL.md) | Rewrite my update for a reader who wants the numbers first and one who needs the effect on volunteers first. |
 
 ### Reflection and sensemaking
 

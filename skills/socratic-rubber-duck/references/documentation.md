@@ -4,6 +4,8 @@ Start from what the reader needs at the moment of use. Identify their task, prio
 
 Choose by the requested result. For a named standard, use the relevant checks below within the requested plan, draft or review. For a choice among standards, start with selection.
 
+Use the same distinction for a spoken demonstration, onboarding or a handoff. A newcomer practicing a refund needs a safe example. A colleague processing a real one needs the steps. Someone asking for the limit or its rationale needs the figure or the explanation respectively.
+
 ## Plan documentation
 
 `plan-documentation` — Map each reader need to a section, source and success check. Guided practice calls for a tutorial, a real task for a how-to, a fact for reference and a reason for explanation. Split paths when roles or permissions differ. Return the outline or coverage map.

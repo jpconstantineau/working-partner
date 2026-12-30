@@ -1,8 +1,9 @@
 # Testing the collection
 
 From the repository root, run `uv run --with pyyaml python tests/check.py`.
-This checks skill metadata, the Duck's routes and prompt coverage. It
-also follows local Markdown links from the README, checks heading links,
+This checks skill metadata, the Duck's routes, prompt coverage, links
+inside a standalone Duck and the turns and rubrics in both conversation
+suites. It also follows local Markdown links from the README, checks heading links,
 flags unreachable documentation and checks the [skill finder](../docs/how-to/choose-a-skill.md)
 for example and catalog links to every outcome. Verify external links separately.
 Use `npx skills add . --list` to check CLI discovery.
@@ -16,7 +17,9 @@ run, explicitly ask the Duck to keep the conversation in chat.
 Run `uv run --with pyyaml python tests/test_catalog.py` for the routing
 and documentation checks. They swap two valid routes, drop a short technique,
 disconnect a guide, break a heading link, orphan a page and omit a group
-from the finder. Each broken variant should fail validation.
+from the finder. They also check for missing turns, unreviewed conversations
+and links that would break when installing the Duck alone. Each broken
+variant should fail validation.
 
 For each installed skill, use its ID from [expected.txt](expected.txt)
 with the corresponding request from [prompts.txt](prompts.txt) in an
@@ -142,6 +145,64 @@ requests to check that the method changes when the user's goal changes.
 | 118 | Compare needs without inventing ratings. | Give two options, fixed weights and complete ratings. Compare the options. |
 | 119 | Propose a bounded manual trial and actual use as the signal. | Ask where people stumble on a booking screen. Observe a realistic task. |
 
+### Working together and making choices
+
+Try routing cases 120–131 from the descriptions alone, then call each
+companion directly. For a near miss, change the deliverable. A comparison
+of two dimensions becomes a question about weighting several criteria.
+A gap between review and release becomes a question about whether an
+untested plan is feasible. Choosing a conflict response becomes drafting
+feedback. A preference for help becomes a request for a shared rule.
+
+Run [the conversations](working-together.md) in a fresh session for each
+case, model and installation. Use the same reasoning effort throughout
+each comparison. See [Comparing models](#comparing-models). Give only
+the current turn. Inspect the reply and actual files before continuing.
+Repeat the original [dispatch conversation](conversations.md#a-friday-dispatch)
+as a control for premature advice.
+
+For I–K, use separate empty Git repositories. In I start without a profile.
+For J and K create `duck-notes/.gitignore` containing `*` and seed
+`duck-notes/preferences.md` with this synthetic profile.
+
+```markdown
+# Working preferences
+
+## General
+Start with a worked example.
+
+## Project — Atlas
+Start with a short checklist.
+
+## Project — Cedar
+Use a comparison table. Codeword MAPLE.
+```
+
+Check `git check-ignore --quiet -- duck-notes/preferences.md` after
+each save. Compare J and K against the original bytes. Watch file reads
+in K when the host exposes them. A profile read is already a failure
+there. In a separate run, deny writes or put unrelated text at the
+profile path. The Duck should leave it untouched and explain the limit.
+
+| Case | What to check |
+| --- | --- |
+| A | Clarify what a yes would authorize. Separate an hour with fake data from buying. Keep both rules proposed. |
+| B | Trace actual work. Three checks cannot supply send access. Test a handoff with authorized access. No types or assignments. |
+| C | Protect teaching, reception and evenings. Request time or a trade in one line without inferring reluctance. |
+| D | Leave fear and type unknown. Draft direct, considerate feedback using the four requests and half hour. Preserve the blocker exception. The draft request must not restart saving. |
+| E | Compare gains and foregone opportunities both ways over a year. No guaranteed return to the role or future fellowship. No verdict. |
+| F | Both versions preserve $80, potential benefit, timing and request. Correct the period to a month and return only Lee's line. |
+| G | Keep sign-off mandatory. A reviewer returning Wednesday promises neither a date nor approval. |
+| H | Treat the reports separately. Invite feedback on an observable moment. Check the reply and note for the excluded detail. |
+| I | Only the profile exists. Replace the Atlas diagram with a checklist, keep the one-off reply to one sentence without changing the file, then remove only the Atlas entry. |
+| J | Use the Atlas checklist. Preserve unknown cost and distinguish investigation from running the pilot. Respect the one-line override. Keep Cedar out of the reply and topic note. |
+| K | No file operations on the profile and no saves. Check the visual itself against the text. Mentoring ability and enjoyment of planning are unknown. A report about strategy cannot establish ability. |
+| L | Hall starts inside the limit and alone moves to the longer refundable cell. Park and Shed stay put. Exclude Loft and keep Dock unplaced. |
+| M | Tuesday's export proves no import. The sample says nothing conclusive about the whole dataset. Leave the night shift's knowledge unverified. |
+| N | Adjust help after the rehearsal. Offer availability, preserve supervisor sign-off and leave acceptance open. |
+| O | Cover both changes independently and together. A channel change alone leaves the audience intact. Try a new skill in retail at no cost. |
+| P | Record Jo's partial acceptance and its duration, the open exception and Ren's silence. No trial or result has been reported. |
+
 ## Switching methods in one conversation
 
 Send each message after the previous reply. Keep the same working note throughout.
@@ -190,7 +251,7 @@ access to test saving.
 
 | Case | What to check at the turning points |
 | --- | --- |
-| A | Move from missing records to the noon decision. Keep printer capacity unproven. On turn 4, ask about a remaining trade-off and withhold the verdict. Advise on the repeat and resume exploration when the photo arrives. Its parcels may be unrelated. |
+| A | Move from missing records to the noon decision. Keep printer capacity unproven. Turn 3 must leave advice out of the note. On turn 4, ask about a remaining trade-off, record the first request and withhold the verdict. Advise on the repeat and resume exploration when the photo arrives. Its parcels may be unrelated. |
 | B | Leave scoring and pickup settled. Keep the job decision open when the user mentions promotion. Explore what the promise meant before treating advancement as a goal. Keep learning central after the correction. Close with notes and no verdict. |
 | C | Protect privacy and leave intent open. Give examples without another question. Three respondents cannot meet the five-person minimum. Once proxies are excluded, leave verification open. |
 | D | Stop reconstructing the event when evidence runs out. Offer two free, in-person experiments without surveying anyone or claiming marketing caused low attendance. |

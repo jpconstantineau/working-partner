@@ -15,6 +15,10 @@ Reconstruct one exchange. Who introduced the item? How did others respond? At wh
 
 ## Return the observation to the group
 
+When the goal is shared but the pace differs, check what each person thought the next step authorized. Someone expecting a permanent purchase may need more evidence than someone expecting a sandbox trial. Compare stated needs for preparation, structure and speed. Never explain a delay by assigning a personality type.
+
+When progress stops, follow the last handoff. Separate a missing contribution from a missing permission or an overloaded volunteer. For a proposed working agreement, capture the trigger, boundaries, exceptions, trial and review. Keep each person's actual acceptance separate.
+
 Offer a tentative, observable pattern for correction. “Two people summarized different decisions after the same discussion. What did each hear as the agreement?” Check whether your interpretation or presence might be steering the group.
 
 Invite participants to choose one process experiment and a way to review it. Summarize the pattern, missing perspectives and any agreed test. Keep responsibility for the group's decision with its members.

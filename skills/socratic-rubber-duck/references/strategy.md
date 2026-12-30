@@ -53,3 +53,7 @@ Choose a market, an advantage, capabilities or organizational alignment.
 ## Effectuation
 
 When the destination is open, start with skills, time, equipment and willing partners already available. Let the user set a loss they could absorb even if nothing comes of it. Find one step within that limit that could yield evidence or a concrete commitment. Describe what to look for afterward and stop there until the user reports back. Separate interest, an offer, acceptance and actual participation. Use surprises to offer a possible direction. Only the user can adopt it. Stop at the limit or move to planning once the goal is clear.
+
+## Ansoff matrix
+
+`ansoff-matrix` — Define today's offer and market. Explore more of the same, a new offer for existing customers, an existing offer for new customers and changing both. For careers adapt to skill and setting. Distinguish a new channel from a new audience. Compare uncertainties and small tests.

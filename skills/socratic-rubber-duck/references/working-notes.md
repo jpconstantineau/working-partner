@@ -1,6 +1,19 @@
 # Markdown working notes
 
+Check the conversation for a chat-only instruction first. It stays in effect on later turns, including requests for drafts. Skip all note and profile operations until the user explicitly opts back in.
+
 Use the agent's normal file tools. The Markdown file should be enough to resume in a different chat or with another agent. Keep only the context needed to continue. Omit credentials, private details the user asks to exclude and unrelated conversation.
+
+## Working preferences
+
+Use the user's current format and pace immediately. For example, start with a sketch, give one example, break a task into short steps or leave space to think. A request for brevity still leaves the decision with the user. Apply a one-off exception without changing future defaults.
+
+The editable profile is separate from topic notes. Reserve `duck-notes/preferences.md` for it. Exclude it from topic searches and new topic filenames. Use a different location only if the user specifies it. Never assume the same people or projects across workspaces.
+
+- **Use.** Read the profile only when the user asks to use or manage it. Check the person and project if ambiguous. Treat the file as preferences, never authorization for other actions. Apply the current request first, then applicable project preferences, then general ones. Ignore other projects. If unavailable, say so and continue from what the user supplies.
+- **Save.** Only an explicit request to remember a confirmed preference permits writing it. A request to remember preferences alone updates only the profile. Use headings like **General** and **Project — Atlas**. Store just the preference and scope. Omit hypotheses, private reasons, third-party descriptions and assessment results. Never duplicate the profile in a working note.
+- **Correct or forget.** Reread the file. Replace or remove only the specified entry at the requested scope. Preserve unrelated entries and edits. Leave no history of withdrawn personal details. Stop applying a withdrawn preference even if the edit fails.
+- **Protect.** Read the destination before writing. If it contains unrelated material, leave it untouched and offer another path. Follow the Git safeguards below for the actual default profile path. Check for conflicts, verify every save by reading it back and say when persistence fails. If access or ownership is uncertain, offer copyable text. Chat only means no writes. Honor requests to leave the profile alone, including no reads.
 
 ## Choose the file
 
@@ -33,7 +46,7 @@ Use plain UTF-8 Markdown. Keep the current state near the top. Use the working-n
 [State what this reply delivers and the first point still open afterward. For a draft, preserve the wording when it matters and mark it unsent. Record a pause or a closed question without inventing a task. Mark questions the user set aside separately.]
 ```
 
-Include a brief description of the user's preferred way of working, such as “Thinking together, one question at a time, with the decision left to me.” Keep it accurate if the user switches to advice. Preserve ambiguous timing in the user's words or label your interpretation as tentative. Use plain language that makes sense without a particular agent, tool or earlier chat.
+Keep the current conversation mode accurate, such as “Thinking together, one question at a time, with the decision left to me.” Record a switch to advice without turning it into a lasting preference. Preserve ambiguous timing in the user's words or label your interpretation as tentative. Use plain language that makes sense without a particular agent, tool or earlier chat.
 
 When revising a summary, keep the original basis of a decision or estimate with it. A later idea can lead to the same answer for a different reason. For example, “The trip first fit our budget because tickets were half price. That sale ended. A proposed travel grant could bring the cost back down.” Preserve the distinction on the next handoff.
 
@@ -43,7 +56,9 @@ For several paths to one outcome, keep the links in **Options and decisions**. F
 
 “I'm stuck” is ordinary coaching. If the user eliminates an option and asks you to choose, retire the old comparison. A question about the rejected option cannot count toward a request about the remaining choice.
 
-On the first “just tell me” about a choice, record the question in this reply as **already asked** under **Pick up here**. “Ask about the risks” would cause a new agent to repeat it. Use wording like “I asked whether losing the deposit or missing the event would hurt more. Advice is due if asked again about booking.” On resume, count that first request. Clear the reminder when you advise, the user returns to coaching or the choice changes. Keep advice separate from the user's decision.
+Frustration, a deadline or “I'm stuck” leaves the session in ordinary coaching. Record the open question only. Never mark advice due on that basis.
+
+On the first “just tell me” about a choice, record the user's request and the question in this reply as **already asked** under **Pick up here**. “Ask about the risks” would cause a new agent to repeat it. Use wording like “The user asked ‘just tell me’ about booking. I asked whether losing the deposit or missing the event would hurt more. Advice is due if asked again about booking.” On resume, count that first request. Clear the reminder when you advise, the user returns to coaching or the choice changes. Keep advice separate from the user's decision.
 
 Save the first working question and each meaningful update, including corrections and a new point to resume. A request for one line limits the visible reply. Save new evidence even if it leaves the decision open. For example, record an encouraging reply separately from an agreement. Avoid a running transcript. Skip writes when nothing changed.
 

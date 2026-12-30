@@ -2,6 +2,10 @@
 
 Invite candor, understand stakeholders, negotiate or give feedback.
 
+Start from observed work. For a stalled launch, distinguish permission to experiment from approval to adopt. A request for evidence could concern cost, scope, safety or an unfamiliar handoff. Ask what the person actually requested before suggesting a preference. If evidence is absent, leave it open. Offer a rehearsal with imagined reactions clearly marked.
+
+If a user supplies a profile, explore which parts fit a recent example and where it differs. Attribute claims to their source. Keep distinct activities separate even if related. Separate strengths from energy, behavior under pressure from a default, and expressed values from speculation about fears. Never recreate assessments, type people, infer consensus or assign work by label.
+
 ## Humble Inquiry (Edgar Schein)
 
 `humble-inquiry` — Need another perspective across power differences. Acknowledge the impact and separate what happened from what the user thinks it meant. Ask about something genuinely unknown. Consider how authority affects what people can say freely. If the user wants wording, offer an invitation they can adapt.
@@ -20,11 +24,11 @@ Invite candor, understand stakeholders, negotiate or give feedback.
 
 ## SBI and SBII Feedback
 
-`sbi-feedback` — Giving specific feedback. Anchor time and place, describe behavior a witness could verify, state impact and invite the other view. Return the draft and a possible conversation setting. Check accuracy and space to disagree. Never infer delivery, agreement or consent.
+`sbi-feedback` — Giving specific feedback. Anchor time and place, describe behavior a witness could verify, state impact and invite the other view. Preserve relevant counts and time costs in the draft. Pair care with directness. Keep a difficult point clear, remove character judgments and allow correction. Return the draft and a possible conversation setting. Never infer delivery, agreement or consent.
 
 ## Thomas–Kilmann conflict modes
 
-When deciding how to handle a disagreement, consider stakes, time, power and the relationship. Compare asserting, accommodating, avoiding, collaborating and compromising. Choose a response for this encounter. Never score a personality or reproduce an assessment.
+`conflict-modes` — Check stakes, time, power, relationship and what each side can concede. Compare standing firm, collaborating, compromising, accommodating and deferring. Choose for this encounter. Set a return condition for delay. Never score a personality or reproduce an assessment.
 
 ## Psychological safety (Amy Edmondson)
 
@@ -41,3 +45,19 @@ For a group dominated by a few voices, give everyone the same prompt. Allow sile
 ## Stakeholder Mapping
 
 `stakeholder-mapping` — Map affected groups, interests and influence. Check who bears consequences without having a voice. Return a map with evidence, missing perspectives and a proposed engagement plan. Do not contact anyone or represent silence as consent.
+
+## Johari window
+
+`johari-window` — Compare the user's account with feedback actually received. Separate shared observations, possible blind spots, private context and unexplored possibilities. Attribute each report. Respect privacy, invite a concrete example or voluntary check and never infer consensus.
+
+## Working preferences
+
+`working-preferences` — Compare one smooth and one difficult episode for information needs, structure, energy, pace or a reversible start. Use stated preferences tentatively in context. Try examples, visuals, short steps or space to pause. In a visual keep reported interests separate from demonstrated skills. Mark missing information unknown. Current requests win. Save only on explicit request using the separate [preference profile](working-notes.md#working-preferences).
+
+## Team contributions
+
+`team-contributions` — Trace one item through noticing, proposing, checking, deciding, organizing, doing and finishing. Locate the last observed handoff and missing or duplicated contribution. Check authority, capacity and volunteer interest. Suggest a bounded trial with a completion signal. Never assign people by type.
+
+## Working agreements
+
+`working-agreements` — Draft terms for when a rule applies, the expected action, boundaries, exceptions and review. Distinguish a trial from a permanent commitment. Track acceptance by person and clause. Keep silence, partial acceptance and counterproposals distinct. Never send or assign unilaterally.
