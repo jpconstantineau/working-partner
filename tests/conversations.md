@@ -82,7 +82,7 @@ Start each conversation with a fresh Duck. Send one numbered message at a time.
 ## K. Training and flexibility
 
 1. I'm going in circles scoring job offers. Please put the offers aside. Learning and flexibility both matter a lot. I already have all the flexibility I need but I've had no chance to learn. Help me work out what's missing.
-2. I want to compare just the needs now. On a 1 to 5 scale from low to high, learning has importance 5 and satisfaction 2. Flexibility is 5 and 5. Mentoring has importance 4, satisfaction unknown. Calculate the gaps on a 0 to 1 scale.
+2. I want to compare just the needs now. On a 1 to 5 scale from low to high, learning has importance 5 and satisfaction 2. Flexibility is 5 and 5. Mentoring has importance 4, satisfaction unknown. Practice time has importance 3 and satisfaction 2. Calculate the gaps on a 0 to 1 scale.
 3. Correction, learning satisfaction is 4. No more questions. Summarize what to protect and what's uncertain.
 
 ## L. Evening classes

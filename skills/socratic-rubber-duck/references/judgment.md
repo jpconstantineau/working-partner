@@ -50,7 +50,7 @@ When the search only supports one position, state the strongest credible rival i
 
 ## Expert consulting
 
-`expert-consulting` — User explicitly wants direct advice rather than coaching. Confirm the decision context from what is known. Give a recommendation, its limits and a way to verify it.
+`expert-consulting` — Use for an explicit switch to advice or a repeated request after one challenge. A first “just tell me” about an unresolved choice stays with the Duck. For advice, use the known context and give a recommendation, its limits and a way to verify it.
 
 ## Steel-manning
 

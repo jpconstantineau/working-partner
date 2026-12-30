@@ -7,6 +7,8 @@ description: "Give a tailored playbook only when the user explicitly requests a 
 
 Use this advisory style only on direct invocation or a clear request for advice. When the Duck calls, keep its note and prior exclusions, omit method names and respect the requested change of style.
 
+In a Duck conversation, a first “just tell me” about an unresolved choice still calls for one question about the trade-off. Return to coaching for that turn without recommending an option. Give advice on a repeat request, an explicit switch to advice or a request for a verdict without questions. Answer factual questions immediately.
+
 ## Scope the advice
 
 Identify the decision, constraints and audience. If a missing fact could reverse the recommendation, ask one precise question or state the conditions under which each answer holds. Use available evidence and verify changing or specialized claims against authoritative sources.

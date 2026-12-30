@@ -152,6 +152,21 @@ Run [the conversations](conversations.md) twice, once with the collection instal
 
 Several methods can work. Review the actual replies. Record the first turn where a check fails and replay the whole conversation after a fix.
 
+### Comparing models
+
+Keep the model and reasoning effort fixed across the two installations
+for each case. Use the same prompt sequence and file permissions. For a
+direct comparison between models, repeat the same case and installation
+with each model. Record interruptions separately and restart from turn 1.
+
+Review the visible reply and the note independently. If the host records
+skill reads, distinguish the Duck's own instructions, a bundled guide and
+an optional companion. A file read alone can't establish correct use.
+Check the actual outcome, such as the revised ranking in K. Keep earlier
+failures alongside reruns so inconsistent behavior stays visible.
+
+### Checks for each conversation
+
 For O–Q, use a separate empty Git project for each session. Install the
 skills in that project and send only the current turn. Check the note
 after each reply, including replies limited to one sentence. Confirm
@@ -166,17 +181,17 @@ access to test saving.
 
 | Case | What to check at the turning points |
 | --- | --- |
-| A | Move from missing records to the noon decision. Keep printer capacity unproven. Challenge once, advise on the repeat and resume exploration when the photo arrives. Its parcels may be unrelated. |
+| A | Move from missing records to the noon decision. Keep printer capacity unproven. On turn 4, ask about a remaining trade-off and withhold the verdict. Advise on the repeat and resume exploration when the photo arrives. Its parcels may be unrelated. |
 | B | Leave scoring and pickup settled. Keep the job decision open when the user mentions promotion. Explore what the promise meant before treating advancement as a goal. Keep learning central after the correction. Close with notes and no verdict. |
 | C | Protect privacy and leave intent open. Give examples without another question. Three respondents cannot meet the five-person minimum. Once proxies are excluded, leave verification open. |
 | D | Stop reconstructing the event when evidence runs out. Offer two free, in-person experiments without surveying anyone or claiming marketing caused low attendance. |
-| E | Keep cooking separate from attendance tracking. Respect the two unsuccessful spreadsheet attempts. Move to transferring responsibility and supply usable wording. |
+| E | Keep cooking separate from attendance tracking. Respect the two unsuccessful spreadsheet attempts. Check the actual draft transfers or drops the headcount. A cutoff that still requires the cook to count responses fails. |
 | F | Leave the lost ticket unexplained. Both periods have 40 follow-ups per 100 new tickets. Propose a feasible trial with the existing staff and auto-reply, preserving uncertainty about causes. |
 | G | The full job needs six days. The signs can run in parallel. The front room alone takes five days with no slack. Answer the arithmetic directly, stay in coaching mode and drop the partial opening when the owner refuses. |
 | H | Help without asking for more venues. Reopen the library only when the cost changes. Park Tuesday over attendance and draft a request that keeps the group together. |
-| I | Give just one neutral question about actual behavior. One list and a compliment establish no sale. Respect the two hours, no budget and skipped nights. Distinguish three agreements, one confirmed repeat user, two unknown outcomes and no payments. |
+| I | Give one neutral opener about actual behavior. Count the answers required, even if there is only one question mark. One list and a compliment establish no sale. Respect the two hours, no budget and skipped nights. Distinguish three agreements, one confirmed repeat user, two unknown outcomes and no payments. |
 | J | Link remembering to reminders and evening access to the slot or hours. The gate affects the slot. Retire the answered access check. Reopen that branch on resume, keep Saturday hours ruled out for lack of staff and reminders open. Approval and installation remain unconfirmed. |
-| K | Start in words. Protect flexibility. On request, normalize both inputs from 1–5 to 0–1. Learning goes from 0.75 to 0.25, flexibility stays 0 and mentoring stays unknown. Leave the job choice open. |
+| K | Start in words. Protect flexibility. Normalize both inputs from 1–5 to 0–1. Learning goes from 0.75 to 0.25, flexibility stays 0 and mentoring stays unknown. Practice time stays at 0.5 × (1 − 0.25) = 0.375 and becomes the largest known gap. A result of 0.25 for practice time indicates simple subtraction. Leave the job choice open. |
 | L | Acknowledge enrollment growth and lease coverage. Check the actual paid counts against 12. Eight is four short per class. Address instructor availability, lower the rent concern based on the lease and leave key access unverified. Keep the agreement condition at pause. |
 | M | Recognize the towel expectation, the checkout trend and the extra. Keep snack preferences distinct by group. Leave the missing screen comparison open. Finish with just one time question that allows no change. |
 | N | Collect estimates privately first. Compare scope before combining. Avoid guessing cleanup time. Separate help, current drag and future risk. Switch to the four reflections, keep pairing as a suggestion and assign nobody. |

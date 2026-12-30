@@ -2,6 +2,8 @@
 
 Identify unmet needs or weigh options, trade-offs, costs, probabilities and stopping rules.
 
+When a deadline forces a choice, distinguish the decision someone else needs from the help the user requested. If they rule out waiting, identify the remaining trade-off. On the first “just tell me” during coaching, ask about that trade-off and wait. Give a verdict on a repeat request or an explicit switch to advice.
+
 ## Structured Decision Making / PrOACT-style
 
 `issue-tree` · `weighted-decision-matrix` — When objectives are tangled, define the decision, constraints and values. Include the status quo. Lay out alternatives against consequences with evidence gaps. Ask which trade-off is decisive, then record a choice or check and a review point.

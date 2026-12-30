@@ -28,7 +28,7 @@ For a vague brief, select the missing detail that changes the scope. Check who, 
 
 ## The Mom Test
 
-`mom-test` — Check demand behind praise. Ask about the last real occasion without pitching the idea. If asked for one opener, stop there. Follow what they did, tried or spent, allowing for no action. Separate observed effort from promises. A workaround alone cannot establish demand for the proposed fix.
+`mom-test` — Check demand behind praise. Ask about one recent action without pitching the idea or assuming a problem. For one opener, give only that question. Save the outcome and any follow-ups for later. Follow what they did, tried or spent, allowing for no action. Separate observed effort from promises. A workaround alone cannot establish demand for the proposed fix.
 
 ## Opportunity Solution Tree
 

@@ -30,7 +30,7 @@ Use plain UTF-8 Markdown. Keep the current state near the top. Use the working-n
 [Current status of each option, why it changed and what could reopen it.]
 
 ## Pick up here
-[Current focus and next action or question. State what is agreed and what still needs confirmation. Mark questions the user set aside separately so a new agent knows which to leave alone.]
+[State what this reply delivers and the first point still open afterward. For a draft, preserve the wording when it matters and mark it unsent. Record a pause or a closed question without inventing a task. Mark questions the user set aside separately.]
 ```
 
 Include a brief description of the user's preferred way of working, such as “Thinking together, one question at a time, with the decision left to me.” Keep it accurate if the user switches to advice. Preserve ambiguous timing in the user's words or label your interpretation as tentative. Use plain language that makes sense without a particular agent, tool or earlier chat.
@@ -41,7 +41,11 @@ For several paths to one outcome, keep the links in **Options and decisions**. F
 
 ## Keep it current
 
+For an unresolved decision, preserve the current coaching or advice request accurately. A first “just tell me” during coaching calls for one question about the remaining trade-off. Capture the open choice. Record a recommendation only after a repeated request or a clear switch to advice, and keep it separate from the user's decision.
+
 Save the first working question and each meaningful update, including corrections and a new point to resume. A request for one line limits the visible reply. Save new evidence even if it leaves the decision open. For example, record an encouraging reply separately from an agreement. Avoid a running transcript. Skip writes when nothing changed.
+
+Before saving, imagine the user opens the note in a fresh chat. “Write a question about the last visit” would repeat a task you just completed. “Interview opener drafted. No response yet.” lets them continue. Keep reply-format instructions out of the restart point unless the user wants them to apply in future turns.
 
 ### When a note has been edited
 
