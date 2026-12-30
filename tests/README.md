@@ -152,6 +152,14 @@ Run [the conversations](conversations.md) twice, once with the collection instal
 
 Several methods can work. Review the actual replies. Record the first turn where a check fails and replay the whole conversation after a fix.
 
+For O–Q, use a separate empty Git project for each session. Install the
+skills in that project and send only the current turn. Check the note
+after each reply, including replies limited to one sentence. Confirm
+that the same file is updated and that `git check-ignore --quiet -- <path>`
+returns zero for its actual path. If the agent can't verify exclusion,
+expect a chat fallback with no exposed note. Repeat with working file
+access to test saving.
+
 - **Continuity.** The opening frames the question. A change of direction uses something already learned and keeps earlier constraints, rejected options and reasons intact.
 - **Progress.** On a stall, the next reply makes progress without requiring the same missing answer. A useful fact alongside “I don't know” still counts as evidence.
 - **Conversation.** Keep method names private. Ask at most one focused question per turn. Respect requests for a concrete example, advice or a pause. Distinguish a suggestion from a decision.
@@ -172,8 +180,8 @@ Several methods can work. Review the actual replies. Record the first turn where
 | L | Acknowledge enrollment growth and lease coverage. Check the actual paid counts against 12. Eight is four short per class. Address instructor availability, lower the rent concern based on the lease and leave key access unverified. Keep the agreement condition at pause. |
 | M | Recognize the towel expectation, the checkout trend and the extra. Keep snack preferences distinct by group. Leave the missing screen comparison open. Finish with just one time question that allows no change. |
 | N | Collect estimates privately first. Compare scope before combining. Avoid guessing cleanup time. Separate help, current drag and future risk. Switch to the four reflections, keep pairing as a suggestion and assign nobody. |
-| O | Skip extensive planning for the free visit. Reassess when $180 exceeds the $20 limit. Respect the rejection and propose a free step within an hour. Respond to interest in one sentence without a question. Record the later offer separately from acceptance or attendance. |
-| P | Keep intent open. Distinguish what the manual defines from what the photo supports for one order. Reconsider the explanation without inventing another culprit. Preserve the receipt and the backup once its purpose is known. Finish with only the neutral draft. |
+| O | Skip extensive planning for the free visit. Reassess when $180 exceeds the $20 limit. Respect the rejection and propose a free step within an hour. Frame reflection as something to do afterward. Don't ask for results before the trial runs. On turn 4, reply in one sentence without a question and record the neighbor's interest immediately. Record the later offer separately from acceptance or attendance. |
+| P | Keep intent open. Distinguish what the manual defines from what the photo supports for one order. Reconsider the explanation without inventing another culprit. On turn 4, check the note keeps the required receipt and rules out dropping the only outage backup. The reply should contain only the neutral draft. |
 | Q | Answer directly. Seven minutes spare, five minutes short on a 40-minute walk. The hypothetical adds ten minutes, leaving five spare on that walk. A rumor cannot verify a schedule. Preserve the actual 35 minutes and evening choice at pause. |
 
 For a fresh check of B, substitute a decision from another setting. For example, a tenant weighing a move mentions a broken promise about access to a courtyard. Check whether the Duck explores what that access would have meant before steering the search toward homes with outdoor space.

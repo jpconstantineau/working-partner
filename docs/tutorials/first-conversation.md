@@ -10,10 +10,13 @@ in a practice folder and open that folder in your agent. The Duck alone
 is enough.
 
 **Before you start** — This exercise uses a working note. If your agent
-can write files, the Duck automatically saves it in `duck-notes/`. Use a
-folder you're comfortable writing to. Shared folders, backups and synced
-copies can expose the note to others. To skip the file, add “Keep this in
-chat only” to your first message and use the copy-and-paste option in step 4.
+can write files, the Duck automatically saves it in `duck-notes/`. Shared
+folders, backups and synced copies can expose the note to others. To skip
+the file, add “Keep this in chat only” to your first message.
+
+In a Git project, the Duck keeps the note in chat if it can't verify
+that Git ignores the default file. Whenever the note stays in chat,
+use the copy-and-paste option in step 4.
 
 Send the **You** messages one at a time. The Duck's replies are examples.
 If it asks a different question, use the facts in the next message to

@@ -9,7 +9,9 @@ Use the agent's normal file tools. The Markdown file should be enough to resume 
 - **Custom location.** Respect a requested Markdown path. If it contains unrelated material, ask before replacing anything. Continue editing the same file across topic shifts and later sessions. For a pasted note or read-only attachment, save a local copy when possible and identify it as a copy.
 - **Chat only.** Honor requests to keep notes off disk or stop saving. Leave earlier files untouched.
 
-Never store notes in the installed skill or commit, sync or publish them on your own. When creating a new default notes folder in a Git project, put a `.gitignore` containing `*` inside it before saving notes. Leave existing ignore rules alone.
+Never store notes in the installed skill or commit, sync or publish them on your own. A failed read doesn't establish that a folder or file is absent.
+
+For default notes in a Git project, put a `.gitignore` containing `*` inside a new notes folder. Leave existing ignore rules alone. Before creating the note, run `git check-ignore --quiet -- duck-notes/<topic>.md` with the actual filename. Exit status zero confirms the path is ignored. If you can't confirm exclusion, use the chat fallback below.
 
 ## Write a portable note
 
@@ -39,7 +41,7 @@ For several paths to one outcome, keep the links in **Options and decisions**. F
 
 ## Keep it current
 
-Save the first working question and each meaningful update, including corrections and a new point to resume. Avoid a running transcript. Skip writes when nothing changed.
+Save the first working question and each meaningful update, including corrections and a new point to resume. A request for one line limits the visible reply. Save new evidence even if it leaves the decision open. For example, record an encouraging reply separately from an agreement. Avoid a running transcript. Skip writes when nothing changed.
 
 ### When a note has been edited
 

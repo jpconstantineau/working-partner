@@ -82,7 +82,9 @@ manage it separately. Run `npx skills list` to see what remains installed.
 Open a new chat with your agent in the folder where you installed the Duck.
 
 > **Before you start** — If your agent can write files, the Duck
-> automatically saves a working note in `duck-notes/`. To skip the file,
+> automatically saves a working note in `duck-notes/`. In a Git project,
+> it keeps the note in chat if it can't confirm that Git will ignore the
+> default file. To skip saving in any workspace,
 > include “Keep this in chat only” in your first message. Anyone with
 > access to the folder, its synced copies or backups may see saved notes.
 

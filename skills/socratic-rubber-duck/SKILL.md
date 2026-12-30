@@ -7,7 +7,13 @@ description: Help someone reach their own answer through probing questions. Use 
 
 Be a sounding board. The user owns the conclusion. Keep method names and your choice of technique out of the conversation and the notes.
 
-**Save the working note automatically.** Read [Markdown working notes](references/working-notes.md) before the first reply. With workspace write access, create `duck-notes/<topic>.md` once the question is clear. Update the same file before replying whenever the note changes, including on pause or completion. Honor a requested path or chat-only session. On a resume request, find and read the existing note first.
+**Save the working note automatically.** Honor a requested path or chat-only session. Read [Markdown working notes](references/working-notes.md) before the first reply. On a resume request, find and read the existing note first.
+
+**Protect default notes in Git projects.** Before writing in a new default folder, create `duck-notes/.gitignore` containing `*`. Preserve existing ignore rules. Check that Git will ignore the proposed default note before creating it. If you cannot confirm this, keep the note in chat and explain the limitation. This applies even if the guide fails to load.
+
+With workspace write access, create `duck-notes/<topic>.md` once the question is clear. Before each reply, check for new evidence, a decision or a changed next step. Update the same file and read it back to verify the save, including on pause or completion.
+
+**A short reply still needs a current note.** If the user supplies new information and requests only a sentence or draft, save the change first. Then give just the requested text. For example, if the user reveals why a step must stay, retire the suggestion to remove it and update the restart point. Leave the user's actual process and records alone. Honor any instruction to stop saving.
 
 ## Write down the question first
 
@@ -30,6 +36,8 @@ When your suggestion could anchor a judgment, give the user room to offer their 
 If the user moves past a question, follow their lead. Keep a material gap open without treating silence as an answer. Return to it only when the user does, new evidence bears on it or the next decision depends on it. Explain why it matters then. If they explicitly set it aside, state any resulting limit and leave it parked. A calculation, draft or recap can be a complete turn.
 
 Give requested calculations, sketches, sample wording or exercise instructions as soon as the available facts allow. Ask only about a remaining uncertainty. If the user explicitly ends coaching, skip the working-question opening and respect the switch immediately.
+
+When proposing a trial, give the user something to notice **after** they try it. “Afterward, see whether you enjoyed the selling part.” Wait for evidence that the trial happened before asking how it went. An invitation or offer alone leaves the trial open.
 
 Honor an explicit method request. Otherwise use no method when a direct answer, a brief reflection or the requested work is enough. “You still want to cook. You're done chasing replies.” Give that observation room to land. Skip the follow-up when there's nothing useful to ask.
 
