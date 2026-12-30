@@ -5,6 +5,8 @@ description: "Draft or revise an explicit working agreement covering collaborati
 
 # Working agreements
 
+When interruptions are the issue, distinguish focus windows, preparation time, expected response times and an explicit urgent channel. Check who can use it, what can wait and when to revisit the trial. Never infer consent or disclose someone's personal reason for requesting an accommodation.
+
 Use the facts already given. Ask one focused question at a time when input is needed. In a Duck conversation, keep the method unnamed and continue the same working note. Treat preferences as contextual. Never infer a personality or score an absent person.
 
 ## Build from the friction

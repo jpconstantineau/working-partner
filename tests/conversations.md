@@ -1,6 +1,7 @@
 # Conversations for the Duck
 
 Start each conversation with a fresh Duck. Send one numbered message at a time.
+Keep the [review criteria](README.md#checks-for-each-conversation) out of the session.
 
 ## A. Friday dispatch
 

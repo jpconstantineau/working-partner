@@ -5,6 +5,8 @@ description: "Build one sustainable productivity habit when an entire organizati
 
 # Zen To Done
 
+After a gap, preserve earlier progress. Choose a smaller restart at the next opportunity if wanted. Avoid prescribing catch-up or a streak. Track sessions or eligible days only when requested, leaving missing observations unknown.
+
 Choose one practice and a reliable cue. Make the smallest version repeatable before adding more.
 
 Use the user's facts first. Ask one question at a time only when input is needed. In a Duck session, keep the method unnamed and update the same working note. Keep proposals distinct from actions taken.

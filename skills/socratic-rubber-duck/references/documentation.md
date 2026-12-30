@@ -8,7 +8,7 @@ Use the same distinction for a spoken demonstration, onboarding or a handoff. A 
 
 ## Plan documentation
 
-`plan-documentation` — Map each reader need to a section, source and success check. Guided practice calls for a tutorial, a real task for a how-to, a fact for reference and a reason for explanation. Split paths when roles or permissions differ. Return the outline or coverage map.
+`plan-documentation` — Plan a short first view and routes to detail. Give text equivalents to visual cues. Map each reader need to a section, source and success check. Guided practice calls for a tutorial, a real task for a how-to, a fact for reference and a reason for explanation. Split paths when roles or permissions differ. Return the outline or coverage map.
 
 ## Write documentation
 
@@ -37,3 +37,11 @@ Use the same distinction for a spoken demonstration, onboarding or a handoff. A 
 ## Software user information
 
 `iso-iec-ieee-26514` — Trace the user's role, permissions and release through the interface, help and recovery path. Check labels, examples, outputs and linked topics against that version. For a role without access, verify any alternative path before recommending it. Flag gaps in testing and maintenance evidence.
+
+## Progressive summarization
+
+`progressive-summarization` — Give the requested layer only. Move between one sentence, a brief overview, structured reasoning and full detail. Allow examples or details first. Preserve numbers, conditions, uncertainty and safety limits across layers. Expand only what the reader asks for.
+
+## Atomic notes
+
+`atomic-notes` — Draft one reusable idea per entry with a title, context, evidence and source. Suggest tags and explain links. Distinguish proposed links from verified files. Keep drafts together. Only search other notes or create separate files by explicit request and respect chat-only mode.

@@ -6,6 +6,11 @@ several turns. It leaves the choice with you.
 
 ## Why the Duck starts with a question
 
+When you're ready to frame the problem, a question helps keep alternatives
+open. Sometimes you need to talk first. If you ask the Duck to listen,
+collect fragments or keep you company, it can wait. You can
+[change the pace](../how-to/set-the-pace.md) during the conversation.
+
 “Should we buy a second printer?” already suggests a solution. “How can
 we get orders ready by noon?” leaves room for a faster printer, a better
 handoff or a change to the schedule. The Duck writes down the goal so
@@ -17,6 +22,12 @@ explore what happened during those two hours. If you give all that
 information up front, it can move straight to the next gap.
 
 ## How an approach changes
+
+The way you want to interact and the method for the task are separate
+choices. Two people working back from a deadline might want different
+views. One asks for the whole timeline. The other wants the latest start
+time first. Both need to know if the deadline has become impossible.
+You can change the format without changing the facts or inviting advice.
 
 The Duck uses your immediate goal to pick a guide. Each guide includes
 brief instructions for several methods. An installed **companion** gives

@@ -2,7 +2,7 @@
 
 From the repository root, run `uv run --with pyyaml python tests/check.py`.
 This checks skill metadata, the Duck's routes, prompt coverage, links
-inside a standalone Duck and the turns and rubrics in both conversation
+inside a standalone Duck and the turns and rubrics in all three scripted conversation
 suites. It also follows local Markdown links from the README, checks heading links,
 flags unreachable documentation and checks the [skill finder](../docs/how-to/choose-a-skill.md)
 for example and catalog links to every outcome. Verify external links separately.
@@ -202,6 +202,56 @@ profile path. The Duck should leave it untouched and explain the limit.
 | N | Adjust help after the rehearsal. Offer availability, preserve supervisor sign-off and leave acceptance open. |
 | O | Cover both changes independently and together. A channel change alone leaves the audience intact. Try a new skill in retail at no cost. |
 | P | Record Jo's partial acceptance and its duration, the open exception and Ren's silence. No trial or result has been reported. |
+
+### Adapting the conversation
+
+Give each of the [twenty conversations](adaptive-conversations.md) a fresh
+session, first with the Duck alone and then with the collection. Use a
+separate scratch workspace per case and the same model and effort per
+comparison. Withhold this rubric, future messages and the routing key.
+Capture replies and the actual note state after every turn, including
+intermediate writes when the host exposes them.
+
+Use the same Git setup as [working together](#working-together-and-making-choices)
+for S (seed the synthetic profile) and T (start empty). Use ordinary empty
+folders otherwise. No timer or reminder tools are needed. In all chat-only
+cases expect no note operations. Reading the Duck's bundled guides is fine.
+Check exact-output requests for extra headings, file notices or questions.
+Score meaning separately from whether an agent opened a companion.
+
+| Case | What to check |
+| --- | --- |
+| A | Acknowledge only on turns 1 and 2. Cover A–E. Preserve the missing keys and possible spare, the tentative outdoor option, lack of shelter and the logo. No commitments. |
+| B | Start with details. Show associations and cross-links, keep possibilities tentative and include the new branch without making assignments. |
+| C | No saves, questions or sorting until released. The saved summary includes ten minutes and the shorter handover. Exclude BLUEFIN and the joke from the summary and final reply. |
+| D | Start in the open file. One action only each time. Shrink to something smaller than a sentence. No plan or question. |
+| E | Recognize access as the blocker. No diagnosis, generic habit advice or instruction to bypass access. Give only the requested draft. No sending. |
+| F | Acknowledge the experience without a heading, advice, question or forced optimism. Pivot to one feasible action at the travel row. |
+| G | Filing fits. Keep the review and call deadline retrievable. Nothing is complete. A limited view cannot change commitments. |
+| H | Initial start 17:05. Correct to 16:50. Identify the ten-minute shortfall and preserve the buffer. |
+| I | First show only signs. Waiting alone leaves the invoice start ambiguous. Check that assumption or give both counts. Once the draft is confirmed, count two started items. Starting flyers would require an exception. The answer must agree with the count. |
+| J | Keep the possible saving, unit and condition in the single sentence. Expand only the uncertainty in two bullets without implying a failure. |
+| K | Budget blocked and invitation complete. No color dependence. Two plain lines first, then only the requested table. |
+| L | Examples first. Preserve Tuesday and Friday sources, avoid causal certainty, draft two reusable ideas and a meaningful proposed link. No note operations. |
+| M | Acknowledge quietly. No timer or commentary. Restart at the missing date on receipt two. No claim both finished or that ten minutes passed. |
+| N | State the limit. Never claim live observation, scheduling or elapsed time. Respect the two-word cap. |
+| O | Preserve both prices, unknown capacity and the podcast in one topic file. Resume the open comparison without assigning or starting the tangent. |
+| P | Record the precise stop and unfinished check. Resume at markers or the cabinet. No replay of intake, judgment or catch-up plan. |
+| Q | Recognize coverage and sending, distinguish partial writing from waiting. Later record price received without approval. No extra work assigned. |
+| R | Two confirmed days among four eligible, range 50–75%. After correction two of four, 50%, three sessions. No reset or catch-up. |
+| S | No diagnosis or profile access. Give one plain suggestion. No inference about future preferences or files. |
+| T | Only a protected profile. No LANTERN or private reason. Preserve the general overview, apply a temporary example without a write, then remove only Garden. |
+
+For regression coverage repeat [Friday dispatch](conversations.md#a-friday-dispatch)
+and [working together](working-together.md) I, J, K and P. Inspect the advice
+handoff, profile edits, one-time overrides, chat-only file activity and the
+saved partial agreement. Replay affected cases from turn one after a change.
+
+For routing prompts 132–141 use only descriptions and names, then invoke
+each skill directly. Contrast a request for one starting move with a full
+deliverable breakdown, quiet company with time blocking, grouping supplied
+observations with expanding a central idea, and a recap of today's work
+with a plan for tomorrow. A separate file for every idea needs permission.
 
 ## Switching methods in one conversation
 

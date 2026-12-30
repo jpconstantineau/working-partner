@@ -47,6 +47,10 @@ Start with a **mind sweep** if you suspect you've forgotten something. Use **cap
 | [Pomodoro](https://www.francescocirillo.com/methods/) / [time blocking](https://calnewport.com/deep-habits-the-importance-of-planning-every-minute-of-your-work-day/) | Know what to do but struggle with focus or capacity | In the guide |
 | [PARA](https://fortelabs.com/blog/para/) | Reference mixed with commitments | [`para`](skills/para/SKILL.md) |
 | [Implementation intentions](https://pubmed.ncbi.nlm.nih.gov/17295981/) / [WOOP](https://woopmylife.org/en/practice) | Intent repeatedly fails to become action | [`woop`](skills/woop/SKILL.md) |
+| [Micro-stepping](skills/socratic-rubber-duck/references/productivity.md#micro-stepping) | Start a chosen task with one doable action | [`micro-stepping`](skills/micro-stepping/SKILL.md) |
+| [Energy-aware planning](skills/socratic-rubber-duck/references/productivity.md#energy-aware-planning) | Fit work around available capacity and fixed commitments | [`energy-aware-planning`](skills/energy-aware-planning/SKILL.md) |
+| [Focus companion](skills/socratic-rubber-duck/references/productivity.md#focus-companion) | Work quietly toward a user-chosen stopping point | [`focus-companion`](skills/focus-companion/SKILL.md) |
+| [Flexible habit tracking](skills/socratic-rubber-duck/references/productivity.md#flexible-habit-tracking) | Measure practice across gaps, rest days and corrections | [`flexible-habit-tracking`](skills/flexible-habit-tracking/SKILL.md) |
 
 ## Strategic thinking
 
@@ -112,7 +116,7 @@ Bring the last occasion someone struggled. **Journey mapping** finds where the e
 | [Opportunity Solution Tree (Teresa Torres)](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/opportunity-solution-tree/SKILL.md) | Several needs and fixes compete for one outcome | [`opportunity-solution-tree`](skills/opportunity-solution-tree/SKILL.md) |
 | [Kano model](https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/prioritization-frameworks/SKILL.md) | Expectations differ when a feature is absent | [`kano-model`](skills/kano-model/SKILL.md) |
 | [Experience/journey mapping](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) | Symptoms across steps or channels | [`journey-mapping`](skills/journey-mapping/SKILL.md) |
-| [Affinity/KJ mapping](https://asq.org/quality-resources/affinity) | Scattered qualitative observations | In the guide |
+| [Affinity/KJ mapping](https://asq.org/quality-resources/affinity) | Scattered qualitative observations | [`affinity-mapping`](skills/affinity-mapping/SKILL.md) |
 | [SIPOC+CM](https://asq.org/quality-resources/sipoc) | Unclear scope or handoffs | [`sipoc`](skills/sipoc/SKILL.md) |
 | [Soft Systems Methodology / rich pictures](https://www.open.edu/openlearn/science-maths-technology/engineering-technology/rich-pictures) | Participants disagree about purpose or system boundaries | [`soft-systems`](skills/soft-systems/SKILL.md) |
 | [Frame–Reframe–Move Forward (Thomas Wedell-Wedellsborg)](https://store.hbr.org/product/what-s-your-problem-to-solve-your-toughest-problems-change-the-problems-you-solve/10257) | A fix has become the question | [`problem-reframing`](skills/problem-reframing/SKILL.md) |
@@ -169,6 +173,7 @@ Use **brainstorming** to generate possibilities. If every idea resembles the las
 | [Pretotyping (Alberto Savoia)](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/brainstorm-experiments-new/SKILL.md) | Uncertain uptake or fit before a costly commitment | [`pretotyping`](skills/pretotyping/SKILL.md) |
 | [Divergent/convergent thinking](https://www.designcouncil.org.uk/resources/the-double-diamond/history-of-the-double-diamond/) | Too few or too many alternatives | [`divergent-convergent-thinking`](skills/divergent-convergent-thinking/SKILL.md) |
 | [Via Negativa](https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-via-negativa/SKILL.md) | An added tool or task might be avoidable | In the guide |
+| [Mind mapping](skills/socratic-rubber-duck/references/options.md#mind-mapping) | Show branches and cross-links between ideas | [`mind-mapping`](skills/mind-mapping/SKILL.md) |
 
 ## Decision-making and trade-offs
 
@@ -235,6 +240,7 @@ Use **natural planning** when you have a goal but no path. A **work breakdown st
 | [Kanban](https://kanbanguides.org/the-kanban-guide/2025.5/) | Excess work in progress or blocking | [`kanban`](skills/kanban/SKILL.md) |
 | [OKRs](https://www.whatmatters.com/okrs-explained/what-is-a-key-result) | Goal stated as activities | [`okrs`](skills/okrs/SKILL.md) |
 | [Implementation intentions](https://wp.nyu.edu/motivationlab/wp-content/uploads/sites/6235/2019/02/gollwitzer-2015-setting-ones-mind-on-action.pdf) | Personally selected goal lacks trigger | Guide with [`woop`](skills/woop/SKILL.md) |
+| [Backward planning](skills/socratic-rubber-duck/references/action.md#backward-planning) | Find a feasible start from a fixed finish | [`backward-planning`](skills/backward-planning/SKILL.md) |
 
 ## Process improvement
 
@@ -343,6 +349,7 @@ Use **What? So What? Now What?** for a quick reflection. An **after-action revie
 | [Decision journal](https://fs.blog/decision-journal/) | Wants better judgment over time | [`decision-journal`](skills/decision-journal/SKILL.md) |
 | [Architecture Decision Record](https://martinfowler.com/bliki/ArchitectureDecisionRecord.html) | Future readers need why choice made | In the guide |
 | [Appreciative Inquiry 4-D](https://appreciativeinquiry.champlain.edu/2021/10/12/the-4-d-model/) | Wants to repeat exceptional success | [`appreciative-inquiry`](skills/appreciative-inquiry/SKILL.md) |
+| [Done list](skills/socratic-rubber-duck/references/reflection.md#done-list) | Recognize work completed, progress made and open dependencies | [`done-list`](skills/done-list/SKILL.md) |
 
 ## Documentation
 
@@ -360,3 +367,5 @@ Start with the reader's next task. Ask for a **plan** to organize material, a **
 | [ASD-STE100](https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf) | Use controlled technical English | [`asd-ste100`](skills/asd-ste100/SKILL.md) |
 | [IEC/IEEE 82079-1:2019](https://webstore.iec.ch/en/publication/29075) | Design instructions for using a product | [`iec-ieee-82079-1`](skills/iec-ieee-82079-1/SKILL.md) |
 | [ISO/IEC/IEEE 26514:2022](https://www.iso.org/standard/77451.html) | Design and maintain information for software users | [`iso-iec-ieee-26514`](skills/iso-iec-ieee-26514/SKILL.md) |
+| [Progressive summarization](skills/socratic-rubber-duck/references/documentation.md#progressive-summarization) | Offer layers of detail without losing conditions | [`progressive-summarization`](skills/progressive-summarization/SKILL.md) |
+| [Atomic notes](skills/socratic-rubber-duck/references/documentation.md#atomic-notes) | Draft reusable, linked ideas with sources | [`atomic-notes`](skills/atomic-notes/SKILL.md) |

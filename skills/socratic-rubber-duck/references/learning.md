@@ -2,7 +2,7 @@
 
 Choose a coaching step, build skill, support motivation or test learning.
 
-For onboarding and teaching, separate practice from performance. Walk through a safe exercise for practice, give usable steps for a live task, answer a lookup directly or explain the reason behind it. Switch when the need changes. Skip instruction the user already understands.
+For onboarding and teaching, separate practice from performance. Walk through a safe exercise for practice, give usable steps for a live task, answer a lookup directly or explain the reason behind it. Switch when the need changes. Match the requested depth and format. A request for plain text or an example gives no evidence of a knowledge gap. Skip instruction the user already understands.
 
 ## GROW
 

@@ -15,6 +15,8 @@ The editable profile is separate from topic notes. Reserve `duck-notes/preferenc
 - **Correct or forget.** Reread the file. Replace or remove only the specified entry at the requested scope. Preserve unrelated entries and edits. Leave no history of withdrawn personal details. Stop applying a withdrawn preference even if the edit fails.
 - **Protect.** Read the destination before writing. If it contains unrelated material, leave it untouched and offer another path. Follow the Git safeguards below for the actual default profile path. Check for conflicts, verify every save by reading it back and say when persistence fails. If access or ownership is uncertain, offer copyable text. Chat only means no writes. Honor requests to leave the profile alone, including no reads.
 
+Store a requested adaptation as an action in the user's language, such as “wait until I finish”, “details first”, “no icons”, “show two tasks” or “resume with one small step”. Never save a diagnosis or today's energy level as a default. No preference can grant permission to write or act.
+
 ## Choose the file
 
 - **New conversation.** Work in the user's current project or workspace. Create the `duck-notes/` directory as needed. Use a short, neutral, lowercase filename with hyphens, such as `duck-notes/repair-nights.md`. If taken, use `repair-nights-2.md`, then the next unused number. A similar title alone never authorizes overwriting a file.
@@ -51,6 +53,14 @@ Keep the current conversation mode accurate, such as “Thinking together, one q
 When revising a summary, keep the original basis of a decision or estimate with it. A later idea can lead to the same answer for a different reason. For example, “The trip first fit our budget because tickets were half price. That sale ended. A proposed travel grant could bring the cost back down.” Preserve the distinction on the next handoff.
 
 For several paths to one outcome, keep the links in **Options and decisions**. For example, “Fewer missed pickups. Late shifts end after closing. A locker would need evening gate access, still unchecked. Reminders address forgotten orders separately.” Distinguish a reported need from a suspected one. Attach a proposed check and its later result to the right option. If the gate is locked, retire the access check, revisit the locker location and keep the reminder decision intact. Omit this structure when a sentence will do.
+
+## Interruptions and restarts
+
+For unfinished capture, keep fragments in conversation until released for organizing. Respect private exclusions. When saving resumes, carry forward only material the user allows. A request to save just a summary excludes the raw list.
+
+Where useful, use short **In progress**, **Completed**, **Waiting for** and **Parked ideas** sections in the same note. Keep parked ideas recoverable with their original context and a return cue. Leave them unassigned. Preserve hidden backlog items and dependencies when showing a smaller view.
+
+Under **Pick up here**, record the exact stopping point, relevant constraint or reason, and a feasible next action if there is one. For quiet focus record only reported progress. On return after a gap check stale assumptions without blame. Keep separate insight files opt-in, including when switching methods.
 
 ## Keep it current
 

@@ -53,6 +53,15 @@ class ConversationTests(unittest.TestCase):
         with self.assertRaises(AssertionError):
             check_conversations("## A. Test\n1. Start", "| B | Check |")
 
+    def test_empty_follow_up(self):
+        with self.assertRaisesRegex(AssertionError, "Empty turn"):
+            check_conversations("## A. Test\n1. Start\n2. ", "| A | Check |")
+
+    def test_duplicate_case_even_with_matching_review_rows(self):
+        with self.assertRaises(AssertionError):
+            check_conversations("## A. Test\n1. Start\n## A. Copy\n1. Start",
+                                "| A | Check |\n| A | Check |")
+
     def test_standalone_guide_cannot_depend_on_another_install(self):
         with tempfile.TemporaryDirectory() as folder:
             duck = Path(folder) / "duck"

@@ -5,6 +5,8 @@ description: "Reconcile a stale personal system against what changed and restart
 
 # GTD Weekly Review
 
+Include work that interrupted the plan, such as helping someone, alongside completed tasks. Separate progress and waiting. Recheck capacity and deadlines before carrying work forward. After a gap, resume at the first useful checkpoint without demanding a catch-up week.
+
 Clear inputs, reconcile commitments, then consider new possibilities. Mark what was reviewed and where to restart.
 
 Use the user's facts first. Ask one question at a time only when input is needed. In a Duck session, keep the method unnamed and update the same working note. Keep proposals distinct from actions taken.

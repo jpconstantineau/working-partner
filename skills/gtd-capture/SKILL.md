@@ -5,6 +5,8 @@ description: "Clarify and organize an existing inbox of reminders, projects, com
 
 # GTD Capture and Clarification
 
+Keep capture, clarification and organization separate. During multi-message capture wait for the finish signal and give only the requested acknowledgment. Keep fragments in chat until released. If the user wants a raw inventory, stop there. A smaller visible list leaves the full inventory intact.
+
 Use the details already given. In conversation, ask one focused question at a time and wait. When the Duck calls, continue its working note, keep the method unnamed and preserve the user’s decisions.
 
 ## Capture first

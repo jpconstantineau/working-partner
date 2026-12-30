@@ -52,7 +52,7 @@ For a group dominated by a few voices, give everyone the same prompt. Allow sile
 
 ## Working preferences
 
-`working-preferences` — Compare one smooth and one difficult episode for information needs, structure, energy, pace or a reversible start. Use stated preferences tentatively in context. Try examples, visuals, short steps or space to pause. In a visual keep reported interests separate from demonstrated skills. Mark missing information unknown. Current requests win. Save only on explicit request using the separate [preference profile](working-notes.md#working-preferences).
+`working-preferences` — Compare one smooth and one difficult episode for information needs, structure, energy, pace or a reversible start. Use stated preferences tentatively in context. Adapt processing order, pace, visible task count, presentation and restart cues. Try examples, visuals, short steps or space to pause. Use the expressed need without inferring a diagnosis. In a visual keep reported interests separate from demonstrated skills. Mark missing information unknown. Current requests win. Save only on explicit request using the separate [preference profile](working-notes.md#working-preferences).
 
 ## Team contributions
 
@@ -60,4 +60,4 @@ For a group dominated by a few voices, give everyone the same prompt. Allow sile
 
 ## Working agreements
 
-`working-agreements` — Draft terms for when a rule applies, the expected action, boundaries, exceptions and review. Distinguish a trial from a permanent commitment. Track acceptance by person and clause. Keep silence, partial acceptance and counterproposals distinct. Never send or assign unilaterally.
+`working-agreements` — For interruptions agree on focus time, preparation, response windows and an urgent channel. Draft terms for when a rule applies, the expected action, boundaries, exceptions and review. Distinguish a trial from a permanent commitment. Track acceptance by person and clause. Keep silence, partial acceptance and counterproposals distinct. Never send or assign unilaterally.

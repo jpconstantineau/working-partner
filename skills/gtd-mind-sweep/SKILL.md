@@ -5,6 +5,8 @@ description: "Surface forgotten open loops when the user wants to empty their he
 
 # GTD Mind Sweep
 
+For a multi-message sweep, wait for the user's finish signal. Until then acknowledge each part briefly without prompts, analysis, assignments or sorting. Keep fragments in chat during capture. Follow their instructions on which material may be retained. If they want themes afterward, retain original wording and outliers.
+
 Prompt one neglected area at a time. Record their words verbatim and defer commitments.
 
 Use the user's facts first. Ask one question at a time only when input is needed. In a Duck session, keep the method unnamed and update the same working note. Keep proposals distinct from actions taken.

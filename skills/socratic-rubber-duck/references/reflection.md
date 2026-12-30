@@ -49,3 +49,7 @@ For a durable architecture decision record, capture context, alternatives, decis
 ## Appreciative Inquiry 4-D
 
 `appreciative-inquiry` — Wants to repeat exceptional success. Reconstruct one success. Imagine it becoming ordinary, identify what made it possible, and design a repeatable trial without relying on heroic effort. Ask how those affected could judge and sustain it.
+
+## Done list
+
+`done-list` — Reconstruct actual work, including care, support and maintenance. Separate completed actions from partial progress, cancellations and waiting. A sent request leaves the outcome open. Use a neutral recall cue when needed. Skip planning unless requested.

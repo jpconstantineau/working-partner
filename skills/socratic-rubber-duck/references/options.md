@@ -55,3 +55,7 @@ For a group dominated by a few voices, give everyone the same prompt. Allow sile
 ## Via Negativa
 
 Before adding work, identify what the user wants to keep and what creates the burden. “What could you stop doing and still have the dinner you want?” Check who depends on it and whether the work would simply move to someone else. Favor one reversible omission with a way to notice harm and restore it. Protect safeguards and obligations. If a gap remains, explore the smallest addition that fills it.
+
+## Mind mapping
+
+`mind-mapping` — Start with a central idea and branch into associations. Name cross-links, mark guesses and retain tangents. Use a diagram or a linear text outline with the same relationships. Do not infer causes, priorities or commitments.

@@ -28,6 +28,23 @@ or **Methods** to compare approaches and see sources.
 | The event is over. What should we repeat or change next time? | [Reflection and sensemaking](../../EXAMPLES.md#reflection-and-sensemaking) | [Methods](../../METHODS.md#reflection-and-sensemaking) |
 | New volunteers keep getting stuck. Help me improve the desk guide. | [Documentation](../../EXAMPLES.md#documentation) | [Methods](../../METHODS.md#documentation) |
 
+## When the pace or format is the problem
+
+Try [setting the pace](set-the-pace.md) before choosing a method.
+
+| If you want to | Try |
+| --- | --- |
+| Find patterns in fragments you already have | [Affinity mapping](../../skills/affinity-mapping/SKILL.md) |
+| Branch out from an idea and connect related branches | [Mind mapping](../../skills/mind-mapping/SKILL.md) |
+| Work out what fits your current capacity | [Energy-aware planning](../../skills/energy-aware-planning/SKILL.md) |
+| Find the latest start for a fixed finish | [Backward planning](../../skills/backward-planning/SKILL.md) |
+| Start a task you've chosen | [Micro-stepping](../../skills/micro-stepping/SKILL.md) |
+| Work quietly until you check back in | [Focus companion](../../skills/focus-companion/SKILL.md) |
+| Read an explanation in layers | [Progressive summarization](../../skills/progressive-summarization/SKILL.md) |
+| Turn a discussion into linked ideas you can reuse | [Atomic notes](../../skills/atomic-notes/SKILL.md) |
+| Reconstruct what you accomplished | [Done list](../../skills/done-list/SKILL.md) |
+| Track a practice by days, sessions or volume | [Flexible habit tracking](../../skills/flexible-habit-tracking/SKILL.md) |
+
 ## Compare similar methods
 
 For a choice between acting and staying put, try the **Descartes square**.

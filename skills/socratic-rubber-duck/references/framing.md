@@ -44,7 +44,7 @@ For a vague brief, select the missing detail that changes the scope. Check who, 
 
 ## Affinity/KJ mapping
 
-Scattered qualitative observations. Cluster fragments by affinity, retaining source IDs and dissenting examples. Label each emerging theme with the user. Allow overlaps, keep outliers and avoid reading frequency or consensus into a cluster.
+`affinity-mapping` — After capture is finished, cluster fragments by shared meaning. Preserve original IDs, overlapping items, contradictions and outliers. Offer tentative labels and check coverage. Frequency establishes neither consensus nor priority.
 
 ## SIPOC+CM
 

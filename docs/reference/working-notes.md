@@ -30,10 +30,22 @@ shared folder. [Manage your preferences](../how-to/work-together.md#use-a-prefer
 | Working question | The outcome, limits and what counts as success |
 | Evidence | Observations, estimates, corrections and remaining doubts |
 | Options and decisions | Choices, reasons, rejected alternatives and conditions for reconsideration |
+| In progress | Started work and the point where it stopped |
+| Completed | Reported actions and results, including support work |
+| Waiting for | Dependencies and outcomes that remain open |
+| Parked ideas | Tangents worth revisiting, without an implied commitment |
 | Pick up here | The next question or action, who agreed to it and what remains unconfirmed |
 
 The Duck can omit empty sections. You can add your own entries. A
 correction to a number should update the conclusions that used it.
 If sources disagree, keep the uncertainty visible until it is resolved.
+
+When you ask to send fragments in several messages, the Duck should wait
+for your finish signal before saving. Specify any exclusions before
+sharing and review the resulting file. A smaller visible list leaves
+other items in the note. Asking to draft reusable ideas keeps them
+together unless you explicitly request separate files.
+
+[See a restart example](../how-to/set-the-pace.md#pick-up-after-a-break).
 
 [Save and resume](../how-to/save-and-resume.md) · [Work in chat only](../how-to/work-without-saving.md) · [Agent instructions](../../skills/socratic-rubber-duck/references/working-notes.md)

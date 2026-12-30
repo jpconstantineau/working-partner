@@ -92,7 +92,10 @@ def check_conversations(script, criteria):
     rows = re.findall(r"^\| ([A-Z]) \| .+ \|$", criteria, re.M)
     assert letters and len(letters) == len(set(letters)) and letters == rows, (letters, rows)
     for letter, body in zip(letters, parts[2::2]):
-        turns = [int(n) for n in re.findall(r"^(\d+)\. .+", body, re.M)]
+        prompts = re.findall(r"^(\d+)\.(.*)$", body, re.M)
+        assert all(text.strip() for _, text in prompts), (letter, "Empty turn")
+        assert all(text.startswith(" ") for _, text in prompts), (letter, "Missing space")
+        turns = [int(n) for n, _ in prompts]
         assert turns and turns == list(range(1, len(turns) + 1)), (letter, turns)
 
 
@@ -154,9 +157,14 @@ def check_collection():
     for script, heading in [
         ("conversations.md", "### Checks for each conversation"),
         ("working-together.md", "### Working together and making choices"),
+        ("adaptive-conversations.md", "### Adapting the conversation"),
     ]:
         criteria = review.split(heading + "\n", 1)[1].split("\n##", 1)[0]
-        check_conversations(read(TESTS / script), criteria)
+        path = TESTS / script
+        text = read(path)
+        check_conversations(text, criteria)
+        anchor = heading_id(heading.removeprefix("### "))
+        assert f"](README.md#{anchor})" in text, f"Check the review link in {script}"
 
     techniques = numbered(TESTS / "techniques.txt")
     key = numbered(TESTS / "technique-key.txt")

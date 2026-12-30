@@ -129,3 +129,13 @@
 129. communication-preferences
 130. conflict-modes
 131. working-agreements
+132. micro-stepping
+133. energy-aware-planning
+134. backward-planning
+135. affinity-mapping
+136. progressive-summarization
+137. focus-companion
+138. done-list
+139. mind-mapping
+140. atomic-notes
+141. flexible-habit-tracking

@@ -5,6 +5,8 @@ description: "Gauge topic-specific understanding so a question or explanation fi
 
 # Knowledge Calibration
 
+Offer a concrete example, a brief overview or the reasoning at the requested depth. Respect a request to start with details or to skip the probe. A request for brevity, plain text, repetition or a different format is no evidence of a knowledge gap.
+
 When it matters, invite a single low-pressure application. Separate familiarity, performance, transfer and later retention from confidence.
 
 Use the user's facts first. Ask one question at a time only when input is needed. In a Duck session, keep the method unnamed and update the same working note. Keep proposals distinct from actions taken.

@@ -16,7 +16,7 @@ When the goal is agreed but parts of the work are unproven, [check what the plan
 
 ## Critical Path Method
 
-`critical-path-method` — Dependent schedule. Identify dependencies, durations and work that can overlap. Work forward from zero using the latest predecessor finish, then back from the project finish using the earliest successor start. Total float is latest minus earliest start. Trace every tied zero-float path. Flag unknowns and shared resources.
+`critical-path-method` — Dependent schedule. Include setup, transitions and availability. Identify dependencies, durations and work that can overlap. Work forward from zero using the latest predecessor finish, then back from the project finish using the earliest successor start. Total float is latest minus earliest start. Trace every tied zero-float path. Flag unknowns and shared resources.
 
 ## PERT/three-point estimates and schedule risk
 
@@ -36,7 +36,7 @@ When the goal is agreed but parts of the work are unproven, [check what the plan
 
 ## Kanban Flow
 
-`kanban` — Excess work in progress or blocking. Count every started unfinished item, including blocked work. At the limit, finish before pulling more or explicitly agree an exception. Inspect age, cycle time, throughput and work in progress. Show a workflow, bottlenecks and a proposed change. Measure started but unfinished items, completed items per period, elapsed age of open work and cycle times of completed work. Review evidence before promising dates.
+`kanban` — Excess work in progress or blocking. A limit on visible items only changes the view. Retain hidden work and urgent constraints. Count every started unfinished item, including blocked work. Waiting alone leaves the start unknown. Clarify or show both counts. Compare the proposed total with the limit before giving the answer. At the limit, finish before pulling more or explicitly agree an exception. Inspect age, cycle time, throughput and work in progress. Show a workflow, bottlenecks and a proposed change. Measure started but unfinished items, completed items per period, elapsed age of open work and cycle times of completed work. Review evidence before promising dates.
 
 ## Objectives and Key Results
 
@@ -45,3 +45,7 @@ When the goal is agreed but parts of the work are unproven, [check what the plan
 ## Implementation intentions
 
 `woop` — For an already chosen behavior, connect a visible cue to one specific response and rehearse a fallback. Leave it as a plan until the user reports doing it. Ask separately before creating a reminder.
+
+## Backward planning
+
+`backward-planning` — From a fixed finish, count back through required work, setup, handoffs, travel and explicit buffers. Respect availability. Verify forward and report the latest start or shortfall. Use dependency analysis for parallel paths. Replace corrected times and compare the revised total with available minutes. Distinguish arrival from the end of a buffer.

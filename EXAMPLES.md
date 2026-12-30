@@ -189,6 +189,10 @@ For a project with a goal but no clear next step, see [GTD Natural Planning](#gt
 | [`bullet-journal`](skills/bullet-journal/SKILL.md) | Help me make a rapid daily log and decide which unfinished entries to migrate to next month. |
 | [`para`](skills/para/SKILL.md) | I have folders of client notes, hobbies and finished work. Design a filing layout based on what I’ll need them for. |
 | [`woop`](skills/woop/SKILL.md) | I want to write, but every time I sit down my self-doubt gets in the way. Help me imagine success and plan for that moment. |
+| [`micro-stepping`](skills/micro-stepping/SKILL.md) | My notes app is open. Starting the whole article feels impossible. Give me one smaller move. |
+| [`energy-aware-planning`](skills/energy-aware-planning/SKILL.md) | After a long shift I have enough focus for ten minutes of filing but no calls. What could I realistically do before dinner? |
+| [`focus-companion`](skills/focus-companion/SKILL.md) | I'm going to pack until the box is full. Just acknowledge and let me return when I'm ready. |
+| [`flexible-habit-tracking`](skills/flexible-habit-tracking/SKILL.md) | Show practice days and total minutes separately. Sunday was a rest day and Wednesday's entry is missing. |
 
 ### Strategic thinking
 
@@ -239,6 +243,7 @@ To break a broad question into smaller ones, see [Issue Trees](#issue-trees-mece
 | [`soft-systems`](skills/soft-systems/SKILL.md) | Residents, operators and council describe three different systems with different purposes. Sketch each worldview, its boundaries and who could stop a change. |
 | [`problem-reframing`](skills/problem-reframing/SKILL.md) | We keep saying we need another developer. Can you challenge the way we’ve defined the problem and compare other ways of seeing it? |
 | [`organizational-four-frames`](skills/organizational-four-frames/SKILL.md) | Why is the reorg failing? Explore roles, staff needs, power struggles and the symbolic meaning of the old office as different explanations. |
+| [`affinity-mapping`](skills/affinity-mapping/SKILL.md) | Group these interview fragments by theme. Preserve the one person who liked waiting and keep each reference number. |
 
 ### Diagnosis and systems thinking
 
@@ -266,6 +271,7 @@ a recurring pattern.
 | [`pretotyping`](skills/pretotyping/SKILL.md) | Before buying a cargo bike I want to experience a real week of school runs. Help me design a cheap reversible trial. |
 | [`six-thinking-hats`](skills/six-thinking-hats/SKILL.md) | Our debate keeps mixing risks, gut feelings and facts. Can we all examine one perspective at a time? |
 | [`triz`](skills/triz/SKILL.md) | A case must be rigid in transit but flexible during loading. How could we resolve the physical contradiction without settling for a midpoint? |
+| [`mind-mapping`](skills/mind-mapping/SKILL.md) | Draw branches for materials, volunteers and costs around our shed project. Show where the branches overlap. |
 
 ### Decision-making and trade-offs
 
@@ -322,6 +328,7 @@ still working out what a finished project looks like.
 | [`agile-planning`](skills/agile-planning/SKILL.md) | Our requirements keep changing. How little could we ship to learn what to build next? |
 | [`kanban`](skills/kanban/SKILL.md) | Our in-progress limit is four. Two items are blocked, two are active and a rush order just arrived. Can we pull it in? |
 | [`okrs`](skills/okrs/SKILL.md) | Our quarterly goals are launch a newsletter and host webinars. Turn them into an objective and measurable changes in customer behavior. |
+| [`backward-planning`](skills/backward-planning/SKILL.md) | Doors open at seven. Allow half an hour to set up, 20 minutes to travel and 15 minutes spare. When should we leave? |
 
 ### Process improvement
 
@@ -385,6 +392,7 @@ to repeat a success.
 | [`orid`](skills/orid/SKILL.md) | Our volunteers reacted very differently to the meeting. Facilitate rounds for facts, feelings, meaning and a group decision. |
 | [`after-action-review`](skills/after-action-review/SKILL.md) | Now that the exercise is over, compare the team’s original plan with what actually happened and choose what to sustain or improve. |
 | [`double-loop-learning`](skills/double-loop-learning/SKILL.md) | We follow our targets perfectly and every fix still makes things worse. Which governing assumption or goal should we question? |
+| [`done-list`](skills/done-list/SKILL.md) | I barely touched my list, but I coached a colleague and arranged a repair. Help me reconstruct today. |
 
 ### Documentation
 
@@ -397,6 +405,8 @@ each task a permanent number, even when two tasks have the same name.
 | A volunteer needs to finish a real task | Write a how-to for marking the right task complete when names repeat. |
 | A new volunteer needs one fact | Write a reference entry for the task number. Can it change? |
 | A maintainer is trying to understand the design | Explain why a task name alone cannot identify a task. |
+| [`progressive-summarization`](skills/progressive-summarization/SKILL.md) | Give me a one-line finding first. Expand only the assumptions when I ask. |
+| [`atomic-notes`](skills/atomic-notes/SKILL.md) | Draft reusable entries for the two observations from this diary. Give each a source and suggest links between them. |
 
 For a comparison that keeps the reader and purpose fixed, see
 [one task under four standards](skills/choose-documentation-standards/references/comparison.md).

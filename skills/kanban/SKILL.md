@@ -5,6 +5,8 @@ description: "Manage blocked or aging work through explicit pull policies and li
 
 # Kanban Flow
 
+For a personal view show only as many items as the user requests, even one. Retain the rest and keep real deadlines visible when relevant. Count all unfinished work when checking capacity. A display limit changes neither the actual limit nor the status of hidden items.
+
 Define started and finished. Count blocked items inside work in progress and ask what must finish before another start.
 
 Use the user's facts first. Ask one question at a time only when input is needed. In a Duck session, keep the method unnamed and update the same working note. Keep proposals distinct from actions taken.
@@ -21,6 +23,6 @@ For team events around a Sprint Goal use Scrum.
 
 ## Check the limit
 
-Pausing or unblocking an unfinished item does not make a slot available. If the limit is four, two blocked and two active items already fill it. Finishing one releases a slot.
+Waiting for an input could mean work has yet to begin or that started work is blocked. Check which applies or show both counts. Pausing or unblocking an unfinished item does not make a slot available. If the limit is four, two blocked and two active items already fill it. Finishing one releases a slot. Compare the proposed total with the limit before giving a verdict.
 
 Further reading — [Kanban](https://kanbanguides.org/the-kanban-guide/2025.5/)

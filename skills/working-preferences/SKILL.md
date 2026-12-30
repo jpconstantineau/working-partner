@@ -5,6 +5,8 @@ description: "Discover and adapt to stated working preferences, such as how to s
 
 # Working preferences
 
+Use the user's preferred order, pace, response length, visual or text format and restart cues. They may want fragments first, a summary first, time to vent, a smaller visible list or quiet companionship. Adapt now without a questionnaire. Keep the workload intact. A temporary need or disclosed diagnosis never becomes a saved profile. Ask to clarify only if the format would change your next move.
+
 Use the facts already given. Ask one focused question at a time when input is needed. In a Duck conversation, keep the method unnamed. A request about the profile alone needs no topic note.
 
 ## Discover a usable preference

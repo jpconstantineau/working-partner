@@ -8,7 +8,7 @@ Unload thoughts, sort lists, check direction, protect time or review commitments
 
 ## GTD Mind Sweep
 
-`gtd-mind-sweep` — Unarticulated mental load. Prompt one neglected area at a time. Record their words verbatim and defer commitments.
+`gtd-mind-sweep` — Unarticulated mental load. Let them finish across turns. Acknowledge only until their signal. Offer one cue at a time if invited. Keep raw words in chat during capture. Defer sorting and commitments.
 
 ## GTD Horizons of Focus
 
@@ -20,7 +20,7 @@ Unload thoughts, sort lists, check direction, protect time or review commitments
 
 ## GTD Weekly Review
 
-`gtd-weekly-review` — Trusted system becoming stale. Check loose inputs, past and future calendar, completed items, waiting, projects missing next actions and possibilities. Respect an abbreviated review. Record confirmed completions, outstanding waits, proposed list changes and the next unchecked area. Keep skipped areas pending. Seek approval before changing any external list.
+`gtd-weekly-review` — Trusted system becoming stale. Check loose inputs, past and future calendar, completed items, waiting, projects missing next actions and possibilities. Respect an abbreviated review. Include support work and available capacity. Offer a restart without catch-up demands. Record confirmed completions, outstanding waits, proposed list changes and the next unchecked area. Keep skipped areas pending. Seek approval before changing any external list.
 
 ## Weekly roles and Eisenhower priorities
 
@@ -28,11 +28,11 @@ Unload thoughts, sort lists, check direction, protect time or review commitments
 
 ## Zen To Done
 
-`zen-to-done` — Comprehensive system feels overwhelming. Choose one practice and a reliable cue. Make the smallest version repeatable before adding more. Record the cue, habit, recovery after a miss and evidence to review. Add another practice only when the first feels sustainable.
+`zen-to-done` — Comprehensive system feels overwhelming. Choose one practice and a reliable cue. Make the smallest version repeatable before adding more. Record the cue, habit, recovery after a miss and evidence to review. Resume at the next opportunity without penalties. Add another practice only when the first feels sustainable.
 
 ## Bullet Journal
 
-`bullet-journal` — Need lightweight daily capture and reconsideration. Distinguish actions, events and notes. For each unfinished entry ask whether to migrate, schedule, defer or drop. Cross-reference moves and keep unconfirmed entries. Return the proposed daily log, migrations with destinations and undecided entries. Leave original records intact until approved.
+`bullet-journal` — Need lightweight daily capture and reconsideration. Distinguish actions, events and notes. For each unfinished entry ask whether to migrate, schedule, defer or drop. Cross-reference moves and keep unconfirmed entries. Retain completed work and parked ideas without automatic rollover. Return the proposed daily log, migrations with destinations and undecided entries. Leave original records intact until approved.
 
 ## Pomodoro / time blocking
 
@@ -45,3 +45,19 @@ If work is clear but attention drifts, pick one finish line and a short interval
 ## WOOP and Mental Contrasting
 
 `woop` — Intent repeatedly fails to become action. For a realistic wish, picture the best outcome and identify the inner obstacle. Separate external constraints. Agree an if–then response to the moment it appears. A known action may just need a cue.
+
+## Micro-stepping
+
+`micro-stepping` — For a chosen task that still feels too big, start from the actual stopping point. Give one concrete action they can finish now. Shrink it again on request, skip completed steps and address missing access separately. Wait for their report.
+
+## Energy-aware planning
+
+`energy-aware-planning` — Match focus, physical or social effort and recovery to capacity the user reports. Check setup time, dependencies and deadlines first. Offer a manageable view and a fallback. Flag work that no longer fits. Preserve the backlog.
+
+## Focus companion
+
+`focus-companion` — For quiet company agree a stopping point or use the supplied one, acknowledge and end the turn. Wait for the user to return. Never imply monitoring or a scheduled check-in without actual support and confirmation. Resume from reported progress.
+
+## Flexible habit tracking
+
+`flexible-habit-tracking` — Use the chosen window and unit. Separate sessions, distinct days, agreed rest days, confirmed misses and missing records. With gaps show the range from confirmed successes to successes plus unknowns, each divided by all eligible opportunities. No eligible days means no rate. Recalculate corrections. Preserve progress after gaps and use streaks only by choice.

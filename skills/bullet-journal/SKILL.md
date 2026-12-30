@@ -5,6 +5,8 @@ description: "Rapidly log daily tasks, events and notes and deliberately migrate
 
 # Bullet Journal
 
+A brief daily view can show completed work, partial progress, waiting and parked ideas. Preserve tangents as notes unless the user chooses an action. On return after a gap, reconsider only what still matters. Avoid automatic rollover or treating missing records as failed days.
+
 Record tasks, events and notes distinctly. Review unfinished items individually before carrying them forward.
 
 Use the user's facts first. Ask one question at a time only when input is needed. In a Duck session, keep the method unnamed and update the same working note. Keep proposals distinct from actions taken.

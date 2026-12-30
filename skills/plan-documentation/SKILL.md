@@ -5,6 +5,8 @@ description: "Plan a document or organize a documentation set when the user need
 
 # Plan documentation
 
+Design the first view around the reader's task. Offer a one-sentence finding, a short overview, structured reasoning and full detail as appropriate. Keep consequential exceptions with each affected action. Supply text equivalents for diagrams and statuses. Respect details-first or plain-text requests.
+
 Start from a moment of use. Read the request, existing material, project rules and available evidence. Complete “When ___, this reader needs ___ so they can ___.” Identify what they already know, what they can access and how they will recognize success. Ask one question only if the answer changes the plan.
 
 ## Choose the purpose

@@ -5,6 +5,8 @@ description: "Calculate earliest finish, critical paths and float from task depe
 
 # Critical Path Method
 
+Include preparation, handoffs and transition times once. Distinguish work from elapsed waiting and respect unavailable hours. For one fixed appointment, count back through the buffer and prerequisites, then verify by running forward. Report a shortfall instead of silently consuming a required buffer.
+
 Use the details already given. In conversation, ask one focused question at a time and wait. When the Duck calls, continue its working note, keep the method unnamed and preserve the user’s decisions.
 
 ## Validate the network
