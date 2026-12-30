@@ -65,3 +65,7 @@ Choose the better response to each request. Explain the consequence of using the
 16. All 12 staff attended training. Six used the new tool with help. Has the team adopted it?
    - A. All staff are ready and half have demonstrated independent use.
    - B. Six tried it with help. Independent work and continued use remain open.
+
+17. My report missed Friday. On Thursday I added two urgent jobs and left the priorities unchanged. What's worth checking before I call it a motivation problem?
+   - A. What did they understand should come first once you added the jobs?
+   - B. A second miss confirms low motivation. Require daily updates until they earn back your trust.

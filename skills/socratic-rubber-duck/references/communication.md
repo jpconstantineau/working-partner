@@ -2,6 +2,8 @@
 
 Draft an argument, presentation, request, handoff or visual explanation.
 
+For a manager’s message, [check how authority affects the wording](people-management.md#tone-and-subtext). For practice beyond a rollout, [rehearse a workplace exchange](people-management.md#conversation-rehearsal).
+
 For a change announcement, make the reason, effect on everyday work, real choices and route for feedback clear. Check [whose support matters](change-management.md) when the user wants help leading the change.
 
 ## Minto Pyramid Principle

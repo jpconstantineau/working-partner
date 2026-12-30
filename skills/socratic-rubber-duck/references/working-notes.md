@@ -4,6 +4,12 @@ Check the conversation for a chat-only instruction first. It stays in effect on 
 
 Use the agent's normal file tools. The Markdown file should be enough to resume in a different chat or with another agent. Keep only the context needed to continue. Omit credentials, private details the user asks to exclude and unrelated conversation.
 
+## Management conversations
+
+Keep titles, filenames and saved content about the manager's own work. Use a neutral title such as “Review priorities”. Omit identifying details, allegations, private disclosures, personnel records and simulated views. If nothing useful can be saved safely, keep it in chat and say why. Preserve the user's own existing text. Never build a profile of a report.
+
+A request to resume one note does not authorize scanning other notes for patterns. For an explicit [management pattern review](people-management.md#management-patterns-over-time), use only the selected sources, leave them unchanged and keep any saved synthesis in the current working note. If that note is a source, keep the synthesis in chat. Chat only permits pasted examples without any file operations on notes or profiles.
+
 ## Working preferences
 
 Use the user's current format and pace immediately. For example, start with a sketch, give one example, break a task into short steps or leave space to think. A request for brevity still leaves the decision with the user. Apply a one-off exception without changing future defaults.

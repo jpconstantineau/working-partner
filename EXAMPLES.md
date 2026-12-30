@@ -466,3 +466,38 @@ needs cover during training. Open with one concern and wait for me.”
 | [`kotter-change-model`](skills/kotter-change-model/SKILL.md) | The director endorsed the change but no time was released. Help me build support across sites, ask for a specific decision and define an early win. |
 | [`lean-change-management`](skills/lean-change-management/SKILL.md) | Checkers say they lose time opening orders. We have one hour with sample orders. Design a reversible trial with feedback and a stop rule. |
 | [`change-adoption-review`](skills/change-adoption-review/SKILL.md) | Twenty volunteers were eligible. Twelve used the tracker and nine did so unaided. What can we say about adoption if late orders stayed flat? |
+
+### People management and leadership
+
+[Work through a missed deadline](docs/how-to/manage-and-develop-people.md) or try one of these requests with invented details. For a private Duck session, start with “Keep this in chat only.”
+
+#### Understand the problem and prepare
+
+| Skill | Example request |
+| --- | --- |
+| [`performance-diagnosis`](skills/performance-diagnosis/SKILL.md) | My reliable dispatcher missed two handoffs after I introduced a calls-per-hour bonus. What could be driving the misses and how could I check? |
+| [`difficult-conversations`](skills/difficult-conversations/SKILL.md) | My colleague says I went behind her back. I thought I was covering for her. Help me handle both accounts and my embarrassment, including how to open and recover if it gets tense. |
+| [`performance-management`](skills/performance-management/SKILL.md) | Our handover standard is clear. Three of ten logs lacked a signature. Draft a two-week support plan with practice, evidence and a review point. |
+| [`performance-review-calibration`](skills/performance-review-calibration/SKILL.md) | Check my annual review for recency and visibility bias. I called someone inconsistent based on one presentation, yet every monthly delivery was on time. |
+| [`team-capacity`](skills/team-capacity/SKILL.md) | Two people each have six hours free. Only one can sign eight hours of checks. Show the team bottleneck and a sustainable option without overtime. |
+| [`conversation-rehearsal`](skills/conversation-rehearsal/SKILL.md) | Play my direct report who thinks I keep overriding decisions. Start with one objection and wait. Let me rewind before you give feedback. |
+
+#### Develop people and share responsibility
+
+| Skill | Example request |
+| --- | --- |
+| [`one-on-one`](skills/one-on-one/SKILL.md) | Our weekly check-ins have become status reports. Make a 25-minute agenda led by my report, with time for my overdue promise and their growth. |
+| [`delegation-levels`](skills/delegation-levels/SKILL.md) | My lead can choose a courier, but I still sign contracts. Clarify where I advise, where they decide and when they must come back to me. |
+| [`career-development`](skills/career-development/SKILL.md) | My report wants to become a technical specialist. Design a stretch assignment with mentoring and feedback that fits their current workload. |
+| [`receiving-feedback`](skills/receiving-feedback/SKILL.md) | My team told me I interrupt people. I feel defensive. Help me take that in and respond without asking who complained. |
+| [`accountability`](skills/accountability/SKILL.md) | My lead accepted Friday delivery. I keep requesting updates every hour. Help me set an early warning and decide when to back off. |
+| [`stay-conversations`](skills/stay-conversations/SKILL.md) | A long-serving teammate says the work feels repetitive. Help me explore what keeps them here without asking whether they’re job hunting. |
+
+#### Lead a team
+
+| Skill | Example request |
+| --- | --- |
+| [`managing-up`](skills/managing-up/SKILL.md) | Two directors want the same lead on Friday. Help me push back respectfully and get a priority decision from their shared sponsor. |
+| [`conflict-mediation`](skills/conflict-mediation/SKILL.md) | Two shift leads disagree about who releases orders. They both want me to facilitate. How could I run a fair discussion without picking a winner? |
+| [`trust-repair`](skills/trust-repair/SKILL.md) | I took credit for a teammate’s idea in a meeting. Help me apologize, correct the record and follow through without asking for forgiveness. |
+| [`leadership-transition`](skills/leadership-transition/SKILL.md) | I was promoted over my friends and inherited a backlog. Plan my first week, including fair boundaries and what to verify before changing anything. |

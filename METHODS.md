@@ -407,3 +407,34 @@ Start with **impact** for a proposed change, **ADKAR** for a gap in readiness or
 | [Kotter change model](https://www.kotterinc.com/methodology/8-steps/) | Build sponsorship and sustain a wider change | [`kotter-change-model`](skills/kotter-change-model/SKILL.md) |
 | [Lean change management](https://leanchange.org/download-details/what-is-lean-change-management) | Design a reversible change with feedback and limits | [`lean-change-management`](skills/lean-change-management/SKILL.md) |
 | [Change adoption review](https://www.prosci.com/blog/metrics-for-measuring-change-management) | Compare uptake, independent use and results over time | [`change-adoption-review`](skills/change-adoption-review/SKILL.md) |
+
+## People management and leadership
+
+For a missed expectation, check the working conditions first. Use an improvement plan for a confirmed gap and calibration for a review of past work.
+
+[Example requests](EXAMPLES.md#people-management-and-leadership) · [Duck instructions](skills/socratic-rubber-duck/references/people-management.md) · [Manage and develop people](docs/how-to/manage-and-develop-people.md)
+
+| Method and source | Starting point | Where to use it |
+| --- | --- | --- |
+| [Performance diagnosis](https://sixboxes.com/_customelements/uploadedResources/Measurement_and_Evaluation.pdf#page=17) | Investigate a missed expectation before choosing support | [`performance-diagnosis`](skills/performance-diagnosis/SKILL.md) |
+| [Difficult conversations](https://www.pon.harvard.edu/daily/mediation/think-like-a-mediator/) | Prepare for conflicting accounts and emotional stakes | [`difficult-conversations`](skills/difficult-conversations/SKILL.md) |
+| [Performance improvement planning](skills/socratic-rubber-duck/references/people-management.md#performance-improvement-planning) | Agree on support, observable improvement and a review point | [`performance-management`](skills/performance-management/SKILL.md) |
+| [Performance review calibration](skills/socratic-rubber-duck/references/people-management.md#performance-review-calibration) | Check appraisal claims against evidence and opportunities | [`performance-review-calibration`](skills/performance-review-calibration/SKILL.md) |
+| [Team capacity and overload](skills/socratic-rubber-duck/references/people-management.md#team-capacity-and-overload) | Find overload and gaps in qualified cover | [`team-capacity`](skills/team-capacity/SKILL.md) |
+| [Conversation rehearsal](skills/socratic-rubber-duck/references/people-management.md#conversation-rehearsal) | Practice one exchange at a time and retry | [`conversation-rehearsal`](skills/conversation-rehearsal/SKILL.md) |
+| [One-on-one meetings](https://www.mbs.works/how-to-become-a-great-leader/) | Protect the employee’s agenda and follow up on promises | [`one-on-one`](skills/one-on-one/SKILL.md) |
+| [Delegation levels](https://management30.com/practice/delegation-poker/) | Decide how much authority to hand over | [`delegation-levels`](skills/delegation-levels/SKILL.md) |
+| [Career development](skills/socratic-rubber-duck/references/people-management.md#career-development) | Explore growth through supported practice | [`career-development`](skills/career-development/SKILL.md) |
+| [Receiving feedback](skills/socratic-rubber-duck/references/people-management.md#receiving-feedback) | Respond to criticism from a report | [`receiving-feedback`](skills/receiving-feedback/SKILL.md) |
+| [Accountability without micromanagement](skills/socratic-rubber-duck/references/people-management.md#accountability-without-micromanagement) | Review accepted work without taking over | [`accountability`](skills/accountability/SKILL.md) |
+| [Stay conversations](skills/socratic-rubber-duck/references/people-management.md#stay-conversations) | Learn what helps someone stay | [`stay-conversations`](skills/stay-conversations/SKILL.md) |
+| [Managing up](skills/socratic-rubber-duck/references/people-management.md#managing-up) | Request a decision from a senior leader | [`managing-up`](skills/managing-up/SKILL.md) |
+| [Conflict mediation](skills/socratic-rubber-duck/references/people-management.md#conflict-mediation) | Facilitate between colleagues when appropriate | [`conflict-mediation`](skills/conflict-mediation/SKILL.md) |
+| [Trust repair](skills/socratic-rubber-duck/references/people-management.md#trust-repair) | Apologize and make a repair visible | [`trust-repair`](skills/trust-repair/SKILL.md) |
+| [Leadership transitions](skills/socratic-rubber-duck/references/people-management.md#leadership-transitions) | Take over a team or start managing former peers | [`leadership-transition`](skills/leadership-transition/SKILL.md) |
+| [Check the manager’s interpretation](https://www.theempowermentdynamic.com/about/) | Examine assumptions and the manager’s contribution | In the guide |
+| [Tone and subtext](skills/socratic-rubber-duck/references/people-management.md#tone-and-subtext) | Check how a message might sound to a report | In the guide |
+| [Management patterns over time](skills/socratic-rubber-duck/references/people-management.md#management-patterns-over-time) | Compare selected examples of the manager’s actions | In the guide |
+| [Team dynamics](https://www.tablegroup.com/product/dysfunctions/) | Investigate a recurring group interaction | In the guide |
+| [Decision roles](https://media.bain.com/Images/Bain_2010_Decision_Insights_3.pdf#page=4) | Separate advice, required consent and final authority | In the guide |
+| [Formal management boundaries](skills/socratic-rubber-duck/references/people-management.md#formal-management-boundaries) | Recognize a matter for an authorized process | In the guide |

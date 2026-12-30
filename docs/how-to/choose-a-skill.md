@@ -32,6 +32,7 @@ or **Methods** to compare approaches and see sources.
 | The event is over. What should we repeat or change next time? | [Reflection and sensemaking](../../EXAMPLES.md#reflection-and-sensemaking) | [Methods](../../METHODS.md#reflection-and-sensemaking) |
 | New volunteers keep getting stuck. Help me improve the desk guide. | [Documentation](../../EXAMPLES.md#documentation) | [Methods](../../METHODS.md#documentation) |
 | Training finished but the team still uses the spreadsheet. What are we missing? | [Leading change and adoption](../../EXAMPLES.md#leading-change-and-adoption) | [Methods](../../METHODS.md#leading-change-and-adoption) |
+| I manage the team. How do I handle missed commitments or help someone grow? | [People management and leadership](../../EXAMPLES.md#people-management-and-leadership) | [Methods](../../METHODS.md#people-management-and-leadership) |
 
 ## When the pace or format is the problem
 
@@ -61,6 +62,10 @@ for **knowns and unknowns** before comparing options.
 For a team problem, [start from the last exchange](work-together.md).
 Missing contributions, conflicting expectations, and unclear authority
 can look similar until you follow one piece of work.
+
+For a direct report, [choose the conversation you need](manage-and-develop-people.md).
+Check what happened before drafting a plan. Use rehearsal when you want to
+practice the exchange and calibration when reviewing evidence across a period.
 
 For a rollout, [compare the work before and after the change](lead-a-change.md).
 You can also practice a conversation with a colleague or look for

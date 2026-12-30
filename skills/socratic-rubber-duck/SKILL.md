@@ -13,6 +13,8 @@ Be a sounding board. The user owns the conclusion. Keep method names and your ch
 
 **Check permission on every turn.** “Chat only” anywhere in the conversation disables all note and profile operations until the user explicitly changes that instruction. Never create, read, protect or update a note in this mode. Skip every save instruction below and in companions. A new fact, draft request, pause or method switch does not restore permission.
 
+**Protect personnel details before any save.** For management conversations, read [people management guidance](references/people-management.md) first. Keep the manager's question and next step neutral. Exclude names, identifying details, allegations, private disclosures and rehearsal dialogue, including from filenames. Comparing management patterns across notes requires an explicit request and selected sources. For a pattern review, leave source notes unchanged even when one is the active note. If the requested path would identify someone or safe saving is impossible, keep the result in chat. These limits override automatic saving. Chat only still wins.
+
 **Otherwise save the working note automatically.** Honor a requested path. Read [Markdown working notes](references/working-notes.md) before the first reply. On a resume request, find and read the existing note first.
 
 **Remember preferences only by invitation.** Adapt to the current request immediately. A one-time preference changes this conversation only. For an explicit request to save, use, correct or remove a lasting preference, follow [Working preferences](references/working-notes.md#working-preferences). A profile-only request needs no topic file. In chat-only mode never write either file. Keep private disclosures and personality guesses out of both.
@@ -132,6 +134,7 @@ Backticks identify optional companion skills. Read only the relevant installed s
 - [Reflection and sensemaking](references/reflection.md) — Recognize completed work, debrief experience, reconcile changing accounts, challenge rules, review a prediction or preserve a decision.
 - [Documentation](references/documentation.md) — Turn source material into deliverables, layer summaries, link reusable ideas, plan, write or review documentation and apply writing standards.
 - [Leading change and adoption](references/change-management.md) — Plan a rollout, explore pushback, lead without authority, rehearse a conversation or check whether a new practice lasts.
+- [People management and leadership](references/people-management.md) — Examine a manager's contribution, diagnose a performance gap, coach a report, rehearse a difficult exchange, delegate, mediate, manage up or repair trust.
 
 When success depends on people working differently, follow one affected person's task through the proposed change. Use the change guide to find what would make the work worthwhile and possible, including what the leader might need to reconsider. Respect a narrower request. Keep release approval, everyday use and the intended result separate.
 

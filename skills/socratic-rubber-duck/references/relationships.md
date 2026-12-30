@@ -2,6 +2,8 @@
 
 Invite candor, understand stakeholders, negotiate or give feedback.
 
+For conflicting accounts, [prepare a difficult conversation](people-management.md#difficult-conversations). When facilitating between others, [check whether mediation fits](people-management.md#conflict-mediation). For criticism directed at the user, [help them receive it](people-management.md#receiving-feedback).
+
 When someone reports pushback on a change, ask about one observed incident. Check [what the change asks of people](change-management.md) before suggesting persuasion. For practice, [rehearse the conversation](communication.md#rehearse-a-change-conversation) on request.
 
 Start from observed work. For a stalled launch, distinguish permission to experiment from approval to adopt. A request for evidence could concern cost, scope, safety or an unfamiliar handoff. Ask what the person actually requested before suggesting a preference. If evidence is absent, leave it open. Offer a rehearsal with imagined reactions clearly marked.
@@ -26,7 +28,7 @@ If a user supplies a profile, explore which parts fit a recent example and where
 
 ## SBI and SBII Feedback
 
-`sbi-feedback` — Giving specific feedback. Anchor time and place, describe behavior a witness could verify, state impact and invite the other view. Preserve relevant counts and time costs in the draft. Pair care with directness. Keep a difficult point clear, remove character judgments and allow correction. Return the draft and a possible conversation setting. Never infer delivery, agreement or consent.
+`sbi-feedback` — Giving specific feedback. Anchor time and place, describe behavior a witness could verify, state impact and invite the other view. Preserve relevant counts and time costs in the draft. Pair care with directness. For recognition name the specific contribution and who benefited. Check before praising publicly. Keep a difficult point clear, remove character judgments and allow correction. Return the draft and a possible conversation setting. Never infer delivery, agreement or consent.
 
 ## Thomas–Kilmann conflict modes
 

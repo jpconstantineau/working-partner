@@ -11,6 +11,18 @@ A Duck working note is a Markdown summary you can read and edit.
 | What if saving fails? | The Duck keeps the latest summary in chat and can provide copyable Markdown. |
 | Who can read it? | Anyone with access to the file or a copy. A new default folder in a Git project gets a local ignore rule. Existing folders and custom paths may have different rules. Ignoring a file in Git doesn't prevent sharing or backups. |
 
+## Management notes
+
+The Duck keeps the manager's question, decisions and restart point in
+neutral terms. It omits identifying details, allegations, private
+disclosures and simulated dialogue from its entries and filenames.
+Existing text you supplied may still contain sensitive information.
+Review the file before sharing it.
+
+[Comparing management habits](../how-to/manage-and-develop-people.md#look-for-habits-in-your-own-management)
+requires an explicit request and specific examples. Source notes stay
+unchanged. In chat-only mode, paste anonymized examples instead.
+
 ## Optional working preferences
 
 `duck-notes/preferences.md` is reserved for preferences you explicitly

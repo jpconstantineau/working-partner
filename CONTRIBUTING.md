@@ -117,7 +117,7 @@ the [goal map](skills/socratic-rubber-duck/references/user-goals.md) and
 in sync. Link each route to a bundled heading containing the named
 companion. Update the phase and practice counts when changing the source
 inventory. Supporting pages are listed in `SUPPORT_GUIDES` in
-[check.py](tests/check.py). They sit outside the 16 outcome groups.
+[check.py](tests/check.py). They sit outside the 17 outcome groups.
 
 Pair each new [conversation](tests/productivity-conversations.md) with
 a [review row](tests/README.md#productivity-conversations). Include a

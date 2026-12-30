@@ -32,7 +32,7 @@ def numbered(path):
 def check_catalog(index, catalog, guides):
     """Compare each catalog row with the companion routes in its guide."""
     sections = catalog.split("\n## ")[1:]
-    assert len(sections) == len(guides) == 16, "Missing or extra outcome group"
+    assert len(sections) == len(guides) == 17, "Missing or extra outcome group"
     seen = set()
     count = 0
     for section in sections:
@@ -210,6 +210,7 @@ def check_collection():
         ("adaptive-conversations.md", "### Adapting the conversation"),
         ("productivity-conversations.md", "### Productivity conversations"),
         ("change-conversations.md", "### Leading change and adoption"),
+        ("people-management.md", "### People management and leadership"),
     ]:
         criteria = review.split(heading + "\n", 1)[1].split("\n##", 1)[0]
         path = TESTS / script

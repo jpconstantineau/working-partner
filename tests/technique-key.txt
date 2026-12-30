@@ -73,3 +73,9 @@
 73. risk / Stacey matrix and layered implementation
 74. risk / Stacey matrix and layered implementation
 75. communication / Rehearse a change conversation
+76. people-management / Check the manager’s interpretation
+77. people-management / Tone and subtext
+78. people-management / Management patterns over time
+79. people-management / Team dynamics
+80. people-management / Decision roles
+81. people-management / Formal management boundaries

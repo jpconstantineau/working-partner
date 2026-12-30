@@ -2,6 +2,8 @@
 
 Debrief experience, challenge rules, review a prediction or preserve a decision.
 
+For an explicit request to compare the manager’s own habits across examples, [check scope and counterexamples](people-management.md#management-patterns-over-time) before using any notes.
+
 For a rollout, [review adoption](change-management.md#change-adoption-review) when the question is whether people kept using the new practice or the original result improved.
 
 ## What? So What? Now What?

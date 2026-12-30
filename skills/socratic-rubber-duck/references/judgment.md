@@ -2,6 +2,8 @@
 
 Challenge a claim or strategy, compare certainty with evidence or record a forecast.
 
+When an incident becomes a character judgment, [test a situational explanation](people-management.md#check-the-managers-interpretation). For a written appraisal [check evidence across the review period](people-management.md#performance-review-calibration).
+
 When a summary conflicts with experience, [compare the record with the same event](diagnosis.md#map-and-territory) before judging either account.
 
 ## Socratic questioning

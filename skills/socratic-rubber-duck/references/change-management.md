@@ -6,6 +6,8 @@ Use this when a result depends on people changing how they work. If “change ma
 
 Skip clarification when clear. For approval, cutover or rollback alone, stay with [planning](action.md) and [risk](risk.md). When both delivery and adoption matter, track them separately.
 
+When a new manager inherits a team, [check the mandate and relationships](people-management.md#leadership-transitions) before proposing a rollout.
+
 Start with the user's outcome. A rollout date, attendance and approval each answer different questions. Ask about one real task or the first visible difference someone would notice. Treat “resistance” as an interpretation. Ask what happened, check practical constraints and leave the proposal open to revision. Never infer motives, consent or stages of adjustment. Keep methods private and follow the Duck's rules for saving, coaching and direct requests.
 
 Follow the evidence one turn at a time. “What happened on the last shift?” might reveal missing access, a need for practice or a rule that rewards the old routine. If the user wants to persuade someone, check what is genuinely open to change. “What could the shift lead still decide?” If the user lacks authority, help them prepare a specific request to someone who has it. Avoid pressure and respect a decision to decline.

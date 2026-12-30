@@ -61,6 +61,35 @@ class CatalogTests(unittest.TestCase):
                 with self.subTest(guide=name):
                     self.assertIn("](change-management.md", read(duck / "references" / f"{name}.md"))
 
+    def test_management_guide_is_available_to_a_duck_installed_alone(self):
+        with tempfile.TemporaryDirectory() as folder:
+            duck = shutil.copytree(DUCK, Path(folder) / DUCK.name)
+            check_standalone(duck)
+            for name in ("action", "change-management", "communication", "decisions",
+                         "judgment", "learning",
+                         "relationships", "reflection", "working-notes"):
+                with self.subTest(guide=name):
+                    page = read(duck / "references" / f"{name}.md")
+                    self.assertIn("](people-management.md#", page)
+
+    def test_management_companions_work_as_separate_installs(self):
+        guide = self.guides["references/people-management.md"]
+        names = re.findall(r"`([a-z0-9-]+)`", guide)
+        self.assertEqual(len(set(names)), 16)
+        for name in names:
+            with self.subTest(skill=name), tempfile.TemporaryDirectory() as folder:
+                skill = shutil.copytree(DUCK.parent / name, Path(folder) / name)
+                self.assertTrue((skill / "SKILL.md").is_file())
+                check_standalone(skill)
+
+    def test_management_guide_distinguishes_diagnosis_and_improvement(self):
+        path = "references/people-management.md"
+        self.guides[path] = self.guides[path].replace(
+            "`performance-diagnosis`", "`performance-management`"
+        )
+        with self.assertRaisesRegex(AssertionError, "Performance diagnosis"):
+            check_catalog(self.index, self.catalog, self.guides)
+
     def test_productivity_indexes(self):
         goals = read(DUCK / "references/user-goals.md")
         practices = read(DUCK / "references/method-crosswalk.md")

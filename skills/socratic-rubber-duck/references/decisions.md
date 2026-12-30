@@ -2,6 +2,8 @@
 
 Identify unmet needs or weigh options, trade-offs, costs, probabilities and stopping rules.
 
+If a group disagrees about who can approve a specific choice, [clarify decision roles](people-management.md#decision-roles).
+
 When a deadline forces a choice, distinguish the decision someone else needs from the help the user requested. If they rule out waiting, identify the remaining trade-off. On the first “just tell me” during coaching, ask about that trade-off and wait. Give a verdict on a repeat request or an explicit switch to advice.
 
 ## Structured Decision Making / PrOACT-style
