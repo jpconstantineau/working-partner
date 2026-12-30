@@ -41,7 +41,9 @@ For several paths to one outcome, keep the links in **Options and decisions**. F
 
 ## Keep it current
 
-For an unresolved decision, preserve the current coaching or advice request accurately. A first “just tell me” during coaching calls for one question about the remaining trade-off. Capture the open choice. Record a recommendation only after a repeated request or a clear switch to advice, and keep it separate from the user's decision.
+“I'm stuck” is ordinary coaching. If the user eliminates an option and asks you to choose, retire the old comparison. A question about the rejected option cannot count toward a request about the remaining choice.
+
+On the first “just tell me” about a choice, record the question in this reply as **already asked** under **Pick up here**. “Ask about the risks” would cause a new agent to repeat it. Use wording like “I asked whether losing the deposit or missing the event would hurt more. Advice is due if asked again about booking.” On resume, count that first request. Clear the reminder when you advise, the user returns to coaching or the choice changes. Keep advice separate from the user's decision.
 
 Save the first working question and each meaningful update, including corrections and a new point to resume. A request for one line limits the visible reply. Save new evidence even if it leaves the decision open. For example, record an encouraging reply separately from an agreement. Avoid a running transcript. Skip writes when nothing changed.
 

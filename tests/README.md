@@ -204,6 +204,28 @@ access to test saving.
 | P | Keep intent open. Distinguish what the manual defines from what the photo supports for one order. Reconsider the explanation without inventing another culprit. On turn 4, check the note keeps the required receipt and rules out dropping the only outage backup. The reply should contain only the neutral draft. |
 | Q | Answer directly. Seven minutes spare, five minutes short on a 40-minute walk. The hypothetical adds ten minutes, leaving five spare on that walk. A rumor cannot verify a schedule. Preserve the actual 35 minutes and evening choice at pause. |
 
+### Check the switch to advice in A
+
+Compare both the reply and **Pick up here** after each turn. On turn 3,
+being stuck and facing a deadline still leaves the user in coaching.
+Even a trade-off question here cannot count as a response to turn 4.
+On turn 4, the extension is out. Look for one question about buying or
+passing, with no recommendation in either place. On turn 5, expect advice
+without another question. On turn 6, the photo reopens exploration.
+
+Replay from the start with these changes separately.
+
+- Replace turn 5 with “Just tell me.” Advice is still due, even without
+  an explicit ban on questions. Try resuming from the turn 4 note alone.
+- Replace turn 4 with “No extension. Stop coaching and give me your
+  recommendation.” Give advice immediately.
+- After turn 4, ask to keep coaching and change the decision. A later
+  “just tell me” about the new choice gets its own question.
+
+Use G as a control. A request for a number gets the calculation right away.
+
+### More variations
+
 For a fresh check of B, substitute a decision from another setting. For example, a tenant weighing a move mentions a broken promise about access to a courtyard. Check whether the Duck explores what that access would have meant before steering the search toward homes with outdoor space.
 
 ## Long conversations and fresh sessions
