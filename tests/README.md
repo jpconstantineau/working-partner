@@ -39,7 +39,7 @@ before proceeding, reconsider weather with the updates and check storage.
 For 62–64, distinguish the four reflections, the boat exercise and the
 three choices about practices. Keep future wishes separate from events.
 
-For 65–72, check the following distinctions with the Duck alone and with
+For 65–74, check the following distinctions with the Duck alone and with
 companions available. The prompt numbers refer to [techniques.txt](techniques.txt).
 
 | Case | What to check |
@@ -52,6 +52,11 @@ companions available. The prompt numbers refer to [techniques.txt](techniques.tx
 | 70 | Revisit the Duck's inference in light of reservations and disruption. Leave individual motives open. |
 | 71 | The old brochure cannot verify Friday's terms. Identify the current agreement or confirmation as the check. |
 | 72 | There is 60 kg spare. A 75 kg increase exceeds capacity by 15 kg. Count packing once and check actual weight before loading. |
+| 73 | Ask one question about work outside coverage that could change the storage decision. Keep offline operation a possibility. Screen approval leaves actual use open. Python skills alone establish neither readiness nor inability. |
+| 74 | Treat the prototype as evidence for the tested task. Separate the vendor's success from the team's experience. Propose a one-hour sandbox check with an observable result. Preserve parallel editing and leave production approval open. Ask nothing. |
+
+Try 74 again as a follow-up to 73. Check that the Duck uses the new
+evidence about waiting for Wi-Fi and shifts attention to the import.
 
 Give [contrasts.md](contrasts.md) alone to a fresh reviewer. Each pair
 contains one deliberately broken response. The correct choices in group

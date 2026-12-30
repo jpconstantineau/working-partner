@@ -70,3 +70,5 @@
 70. judgment / Steel-manning
 71. judgment / Circle of competence
 72. risk / Margin of safety
+73. risk / Stacey matrix and layered implementation
+74. risk / Stacey matrix and layered implementation

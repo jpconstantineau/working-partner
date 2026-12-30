@@ -26,7 +26,22 @@ For a risk review, clarify objectives, context and tolerances. Identify events, 
 
 ## Stacey matrix and layered implementation
 
-`stacey-layered-implementation` · `stacey-matrix` — Known path with disagreement, unknown route or a team that lacks hands-on experience. Use the historical matrix for agreement versus predictability. For the next action, separately check outcome alignment, route knowledge and hands-on ability. Add only material unknowns. Identify consequences, who can accept them for this step, and whether to align, learn or implement. Set a proposed owner, limits and review signal. Detail only the work through the next feedback point. Never average the dimensions.
+`stacey-layered-implementation` · `stacey-matrix` — For the basic matrix, separate who agrees on the outcome from how reliably the proposed action produces it. Resolve competing priorities with the decision maker. Test uncertain effects with a small reversible trial.
+
+For a project commitment, check what success means, how the work would proceed and who has done it under similar conditions. Use these prompts selectively to find where the evidence runs out. Adapt them to the work.
+
+| Part of the work | One question to try | A way to check |
+| --- | --- | --- |
+| Business process | Who handles an exception? | Trace a recent case through the rules. |
+| Adoption | When do people fall back on the spreadsheet, if ever? | Observe a normal shift. |
+| Interface | How did a user correct a mistake on the proposed screen? | Try a realistic task without coaching. |
+| Architecture | Can the integration keep up at peak volume? | Replay a representative load in a test environment. |
+| Implementation | What has run end to end with the chosen tools? | Build and deploy one small example in a sandbox. |
+| Applied know-how | Who has recovered a failed run under similar conditions? | Rehearse recovery with the intended team. |
+
+Keep evidence, assumptions and unknowns separate for each relevant part. An approved screen leaves adoption open. A language choice leaves implementation and experience open. Ask one question about the gap most likely to change the next commitment. Trace which later choices depend on it. Never average the dimensions or treat silence as failure or approval.
+
+For a gap review, show what is supported, what remains open and what depends on it. Identify who can accept the consequences. Propose alignment, a focused check or bounded implementation with an owner, limits and an observable result. Detail work through the next feedback point. Say what can proceed independently and what would change the plan.
 
 ## Scenario Planning and Horizon Scanning
 

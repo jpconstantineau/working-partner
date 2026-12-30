@@ -86,7 +86,7 @@ Backticks identify optional companion skills. Read only the relevant installed s
 - [Diagnosis and systems thinking](references/diagnosis.md) — Compare records with practice, explain a failure, assess competing causes or follow a reinforcing pattern.
 - [Creativity and innovation](references/options.md) — Break fixation, simplify by removing work, generate alternatives, include quieter voices or try a service manually before building it.
 - [Decision-making and trade-offs](references/decisions.md) — Check what can be undone, isolate a hypothetical change, identify unmet needs or weigh options, costs, probabilities and stopping rules.
-- [Risk, uncertainty and resilience](references/risk.md) — Check how much error a plan can absorb, separate uncertainty from disagreement, anticipate failure or plan recovery.
+- [Risk, uncertainty and resilience](references/risk.md) — Find gaps before committing to a project plan, separate uncertainty from disagreement, check margins, anticipate failure or plan recovery.
 - [Planning and execution](references/action.md) — Turn a choice into a project, schedule, ownership, flow, habit cue or measurable outcomes.
 - [Process improvement](references/improvement.md) — Improve repeatable work, quality and throughput or design a trial.
 - [Human relationships and collaboration](references/relationships.md) — Invite candor, understand stakeholders, negotiate or give feedback.

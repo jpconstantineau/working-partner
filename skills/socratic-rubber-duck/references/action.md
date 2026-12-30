@@ -4,6 +4,8 @@ Turn a choice into a project, schedule, ownership, flow or measurable outcomes.
 
 If the destination is still open, [start with available resources](strategy.md#effectuation) and plan only through the next chance to learn. For a firm deadline, [check how much delay the plan can absorb](risk.md#margin-of-safety).
 
+When the goal is agreed but parts of the work are unproven, [check what the plan depends on](risk.md#stacey-matrix-and-layered-implementation) before promising dates. Keep the parts you can schedule.
+
 ## Natural Planning
 
 `gtd-natural-planning-model` — Project is desired but vague. Clarify the purpose and principles, picture a finished result, collect ideas freely, then organize by dependency. For each part ready to start, find a visible next action.

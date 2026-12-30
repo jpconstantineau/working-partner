@@ -259,6 +259,17 @@ folder name, or give the Duck the situation in your own words.
 
 ### Risk, uncertainty and resilience
 
+> Be my Socratic Rubber Duck. We agree on the returns process. The
+> screens are approved and our team knows Python. Staff sometimes work
+> through Wi-Fi outages. What do we need to settle before we agree on
+> the data model tomorrow?
+
+The Duck might ask, “The last time Wi-Fi went down, how did staff
+handle a return?” If staff issued paper receipts, the design may need
+to match each receipt to a later entry. If they waited for service to
+resume, the first decision is whether that delay is still acceptable.
+Either answer helps narrow what to test before committing.
+
 | Skill | Example request |
 | --- | --- |
 | [`pre-mortem`](skills/pre-mortem/SKILL.md) | Assume our September launch failed. What warning signs could we watch for now? |
