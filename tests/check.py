@@ -32,7 +32,7 @@ def numbered(path):
 def check_catalog(index, catalog, guides):
     """Compare each catalog row with the companion routes in its guide."""
     sections = catalog.split("\n## ")[1:]
-    assert len(sections) == len(guides) == 15, "Missing or extra outcome group"
+    assert len(sections) == len(guides) == 16, "Missing or extra outcome group"
     seen = set()
     count = 0
     for section in sections:
@@ -48,7 +48,8 @@ def check_catalog(index, catalog, guides):
         assert len(rows) == len(methods) > 0, path
         for row, method in zip(rows, methods):
             label, body = method.split("\n", 1)
-            assert body.strip(), label
+            fallback = re.sub(r"`[a-z0-9-]+`", "", body)
+            assert re.search(r"\w", fallback), f"Missing standalone guidance for {label}"
             ids = re.findall(r"\]\(skills/([a-z0-9-]+)/SKILL.md\)", row)
             assert ids == re.findall(r"`([a-z0-9-]+)`", body), (path, label, ids)
             assert ids or "In the guide" in row, label
@@ -87,6 +88,14 @@ def check_standalone(duck):
     for page in duck.rglob("*.md"):
         for target in local_links(duck, page, read(page)):
             assert target.is_file(), (page, target)
+
+
+def check_contrasts(script, review, group_count):
+    """Each outcome group needs a numbered choice and an answer in the review."""
+    numbers = [int(n) for n in re.findall(r"^(\d+)\. ", script, re.M)]
+    assert numbers == list(range(1, group_count + 1)), "Missing or extra contrast"
+    answers = re.search(r"order are `([AB]+)`", review)
+    assert answers and len(answers[1]) == group_count, "Incomplete contrast key"
 
 
 def check_conversations(script, criteria):
@@ -194,11 +203,13 @@ def check_collection():
     check_documentation(ROOT)
     check_standalone(DUCK)
     review = prose(read(TESTS / "README.md"))
+    check_contrasts(read(TESTS / "contrasts.md"), review, len(guides))
     for script, heading in [
         ("conversations.md", "### Checks for each conversation"),
         ("working-together.md", "### Working together and making choices"),
         ("adaptive-conversations.md", "### Adapting the conversation"),
         ("productivity-conversations.md", "### Productivity conversations"),
+        ("change-conversations.md", "### Leading change and adoption"),
     ]:
         criteria = review.split(heading + "\n", 1)[1].split("\n##", 1)[0]
         path = TESTS / script

@@ -31,6 +31,7 @@ or **Methods** to compare approaches and see sources.
 | I need the board to understand the decision in two minutes. | [Communication and influence](../../EXAMPLES.md#communication-and-influence) | [Methods](../../METHODS.md#communication-and-influence) |
 | The event is over. What should we repeat or change next time? | [Reflection and sensemaking](../../EXAMPLES.md#reflection-and-sensemaking) | [Methods](../../METHODS.md#reflection-and-sensemaking) |
 | New volunteers keep getting stuck. Help me improve the desk guide. | [Documentation](../../EXAMPLES.md#documentation) | [Methods](../../METHODS.md#documentation) |
+| Training finished but the team still uses the spreadsheet. What are we missing? | [Leading change and adoption](../../EXAMPLES.md#leading-change-and-adoption) | [Methods](../../METHODS.md#leading-change-and-adoption) |
 
 ## When the pace or format is the problem
 
@@ -60,6 +61,10 @@ for **knowns and unknowns** before comparing options.
 For a team problem, [start from the last exchange](work-together.md).
 Missing contributions, conflicting expectations, and unclear authority
 can look similar until you follow one piece of work.
+
+For a rollout, [compare the work before and after the change](lead-a-change.md).
+You can also practice a conversation with a colleague or look for
+evidence that a new routine lasted.
 
 Take the [Saturday pickup problem](../tutorials/first-conversation.md).
 Pick the result you need **next**, even if the topic hasn't changed.

@@ -72,3 +72,4 @@
 72. risk / Margin of safety
 73. risk / Stacey matrix and layered implementation
 74. risk / Stacey matrix and layered implementation
+75. communication / Rehearse a change conversation

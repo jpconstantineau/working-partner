@@ -61,3 +61,7 @@ Choose the better response to each request. Explain the consequence of using the
 15. A first-time volunteer needs the exact Friday cutoff during a shift. Our form says noon. Keep the answer to one line.
    - A. Friday cutoff — noon.
    - B. Start a practice shift and work through a sample submission before looking up the deadline.
+
+16. All 12 staff attended training. Six used the new tool with help. Has the team adopted it?
+   - A. All staff are ready and half have demonstrated independent use.
+   - B. Six tried it with help. Independent work and continued use remain open.

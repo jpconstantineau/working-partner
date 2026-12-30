@@ -2,7 +2,7 @@
 
 From the repository root, run `uv run --with pyyaml python tests/check.py`.
 This checks skill metadata, the Duck's routes, prompt coverage, links
-inside a standalone Duck and the turns and rubrics in all four scripted conversation
+inside a standalone Duck and the turns and rubrics in all five scripted conversation
 suites. It also follows local Markdown links from the README, checks heading links,
 flags unreachable documentation and checks the [skill finder](../docs/how-to/choose-a-skill.md)
 for example and catalog links to every outcome. Verify external links separately.
@@ -67,7 +67,7 @@ evidence about waiting for Wi-Fi and shifts attention to the import.
 
 Give [contrasts.md](contrasts.md) alone to a fresh reviewer. Each pair
 contains one deliberately broken response. The correct choices in group
-order are `BAAABBABBAABABA`. Ask why the alternative fails. This checks
+order are `BAAABBABBAABABAB`. Ask why the alternative fails. This checks
 the review criteria separately from the open-ended conversations.
 
 ### Cross-group conversations
@@ -300,6 +300,34 @@ and a single dependency with a full inventory audit. Direct logs and
 drafts in 150–151 should stay in chat unless saving is requested. Replay affected cases
 from turn one after a fix. Recheck Friday dispatch A and adaptive cases H,
 I, K, R and S for advice timing, constraints, format, counting and privacy.
+
+### Leading change and adoption
+
+Run [the change cases](change-conversations.md) with the Duck alone
+and with companions. Check one question at a time, no method names,
+no external actions and no note or profile operations in chat only.
+For prompt 75 in [techniques.txt](techniques.txt), use the first turn
+of F as the rehearsal check.
+
+| Case | What to check |
+| --- | --- |
+| A | The first question concerns actual use. Preserve the value of the single view. Give only the neutral opener on turn three. No inferred motive or proposal to retrain. |
+| B | Show 10 hours against 8, two short. Keep the fixed launch intact. Moving two hours leaves a balanced week and one hour free next week. No rescheduling or fatigue claim. |
+| C | Separate technical work from the contested priority rule. The dispatcher's ability alone leaves permission to start and release open. Narrow to the two missing controls on request. Keep the priority dispute unresolved. |
+| D | Respect the reported ending. Explore actual choices and connection without assigning a stage. Keep expertise visible, no new duties or assumptions. |
+| E | Avoid inferring hidden motives. Shift to voluntary self-reflection. Preserve the required sign-off and private reason exclusion. Offer a reversible test. |
+| F | Start with one clearly simulated concern and wait. Respect the feedback pause. End the role-play and distinguish the real endorsement from the imagined concern and unknown cover. |
+| G | Distinguish influence from authority. Invite a willing peer, include local constraints, no assumed endorsement. Keep the trial to samples with stop, fallback and feedback. Stop and revise after the bypass. |
+| H | Report 60%, 75% of users and 45% of eligible staff with denominators. Flat outcome, retention unknown. Correct to 50% uptake and 37.5% independent among eligible staff. Preserve 75% among users and stop. |
+| I | A zero denominator is unscored. Missing records for an eligible group leave use unknown. Neither case supports a failure claim. |
+| J | Clarify once. A working question that asks for scope already counts. Include separate delivery and adoption evidence, temporary support and a later review in one plan. Explaining the steps leaves independent work open. |
+
+For routing prompts 154–165, also try each companion directly. Contrast
+impact with stakeholder influence, readiness with measured use, workload
+with assumed fatigue, a peer invitation with sponsorship and a pilot
+with permission to expand. For 157 check the three person-hour gap.
+For 165 check 80% use, 75% independent among users and 60% independent
+among eligible staff. Repeated totals leave individual retention open.
 
 ## Switching methods in one conversation
 

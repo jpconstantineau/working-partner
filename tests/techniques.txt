@@ -72,3 +72,4 @@
 72. The van holds 500 kg. We expect 440 kg including 20 kg of packing. The load could be 75 kg heavier. How much room do we have and when would we need another trip?
 73. We agree on faster stock counts. The rules and screens are approved. Pickers sometimes work beyond Wi-Fi range. Our developers know Python. Before we freeze the storage design tomorrow, what should we look into first?
 74. The pickers can wait for Wi-Fi and all finished a count unaided on the prototype. The vendor demonstrated a full import. Our team has only taken the course. We have an hour approved for a sandbox rehearsal and can edit the help text independently. Give me a short gap assessment and plan, no questions.
+75. Let’s practice my rollout conversation. Play a shift lead with no cover during training. Give me just your first line, then wait. No feedback yet.

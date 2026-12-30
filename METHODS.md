@@ -343,6 +343,7 @@ The **Pyramid Principle** helps a decision-maker find your recommendation and re
 | [Cialdini influence principles](https://www.influenceatwork.com/7-principles-of-persuasion/) | Make a credible case relevant to audience | In the guide |
 | [Storytelling with Data](https://community.storytellingwithdata.com/exercises/bring-the-data-to-life) | Chart correct but message unclear | [`data-storytelling`](skills/data-storytelling/SKILL.md) |
 | [Communication preferences](skills/socratic-rubber-duck/references/communication.md#communication-preferences) | Tailor one message to different readers without changing the facts | [`communication-preferences`](skills/communication-preferences/SKILL.md) |
+| [Rehearse a change conversation](skills/socratic-rubber-duck/references/communication.md#rehearse-a-change-conversation) | Practice a conversation one exchange at a time | In the guide |
 
 ## Reflection and sensemaking
 
@@ -385,3 +386,24 @@ Start with the reader's next task. Ask for a **plan** to organize material, a **
 | [Progressive summarization](skills/socratic-rubber-duck/references/documentation.md#progressive-summarization) | Offer layers of detail without losing conditions | [`progressive-summarization`](skills/progressive-summarization/SKILL.md) |
 | [Atomic notes](skills/socratic-rubber-duck/references/documentation.md#atomic-notes) | Draft reusable, linked ideas with sources | [`atomic-notes`](skills/atomic-notes/SKILL.md) |
 | [Building a Second Brain](skills/socratic-rubber-duck/references/documentation.md#building-a-second-brain) | Use CODE to capture, organize and distill source material into something useful to share. Create reusable intermediate packets and a clear restart point. | [`building-a-second-brain`](skills/building-a-second-brain/SKILL.md) |
+
+## Leading change and adoption
+
+Start with **impact** for a proposed change, **ADKAR** for a gap in readiness or an **adoption review** for what happened after rollout. For a release window or rollback alone, see [risk](#risk-uncertainty-and-resilience).
+
+[Example requests](EXAMPLES.md#leading-change-and-adoption) · [Duck instructions](skills/socratic-rubber-duck/references/change-management.md) · [Plan a change](docs/how-to/lead-a-change.md)
+
+| Method and source | Starting point | Where to use it |
+| --- | --- | --- |
+| [Change impact assessment](https://www.prosci.com/blog/defining-change-impact) | Compare tasks, decisions and costs across groups | [`change-impact-assessment`](skills/change-impact-assessment/SKILL.md) |
+| [ADKAR](https://www.prosci.com/methodology/adkar) | Locate a gap between understanding and independent work | [`adkar`](skills/adkar/SKILL.md) |
+| [Adaptive leadership](https://cambridge-leadership.com/what-is-adaptive-leadership/) | Separate a repair from choices people must work out together | [`adaptive-leadership`](skills/adaptive-leadership/SKILL.md) |
+| [Change saturation](https://www.prosci.com/blog/6-strategies-for-reducing-change-saturation) | Check capacity when several changes overlap | [`change-saturation`](skills/change-saturation/SKILL.md) |
+| [Bridges transition model](https://wmbridges.com/about/what-is-transition/) | Support people as a familiar routine ends | [`bridges-transition-model`](skills/bridges-transition-model/SKILL.md) |
+| [SCARF model](https://hub.neuroleadership.com/hubfs/09_SCARF%20in%202012_US-3.pdf) | Review recognition, certainty, choice, connection and fairness | [`scarf-model`](skills/scarf-model/SKILL.md) |
+| [Immunity to Change](https://www.mindsatwork.com/faq) | Explore a competing commitment in your own behaviour | [`immunity-to-change`](skills/immunity-to-change/SKILL.md) |
+| [Switch framework](https://www.penguinrandomhouse.com/books/77696/switch-by-chip-heath-and-dan-heath/9780385528757/) | Make the intended practice easier at the moment of choice | [`switch-framework`](skills/switch-framework/SKILL.md) |
+| [Diffusion of innovations](https://www.simonandschuster.com/books/Diffusion-of-Innovations-4th-Edition/Everett-M-Rogers/9781451602470) | Help peers try a local success on their own terms | [`diffusion-of-innovations`](skills/diffusion-of-innovations/SKILL.md) |
+| [Kotter change model](https://www.kotterinc.com/methodology/8-steps/) | Build sponsorship and sustain a wider change | [`kotter-change-model`](skills/kotter-change-model/SKILL.md) |
+| [Lean change management](https://leanchange.org/download-details/what-is-lean-change-management) | Design a reversible change with feedback and limits | [`lean-change-management`](skills/lean-change-management/SKILL.md) |
+| [Change adoption review](https://www.prosci.com/blog/metrics-for-measuring-change-management) | Compare uptake, independent use and results over time | [`change-adoption-review`](skills/change-adoption-review/SKILL.md) |

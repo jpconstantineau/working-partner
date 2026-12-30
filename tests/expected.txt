@@ -151,3 +151,15 @@
 151. building-a-second-brain
 152. waiting-for-review
 153. project-coverage-review
+154. change-impact-assessment
+155. adkar
+156. adaptive-leadership
+157. change-saturation
+158. bridges-transition-model
+159. scarf-model
+160. immunity-to-change
+161. switch-framework
+162. diffusion-of-innovations
+163. kotter-change-model
+164. lean-change-management
+165. change-adoption-review

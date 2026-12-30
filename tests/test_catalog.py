@@ -1,12 +1,13 @@
 """Exercise catalog and documentation validation on isolated examples."""
 
 import re
+import shutil
 import tempfile
 import unittest
 from pathlib import Path
 
 from check import (
-    DUCK, ROOT, SUPPORT_GUIDES, check_catalog, check_conversations,
+    DUCK, ROOT, SUPPORT_GUIDES, check_catalog, check_contrasts, check_conversations,
     check_documentation, check_productivity, check_standalone, read,
 )
 
@@ -43,6 +44,23 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaises(AssertionError):
             check_catalog(broken, self.catalog, self.guides)
 
+    def test_change_route_needs_more_than_a_companion_name(self):
+        path = "references/change-management.md"
+        self.guides[path] = re.sub(
+            r"## ADKAR\n.*?(?=\n## )", "## ADKAR\n\n`adkar` —\n",
+            self.guides[path], flags=re.S,
+        )
+        with self.assertRaisesRegex(AssertionError, "Missing standalone guidance for ADKAR"):
+            check_catalog(self.index, self.catalog, self.guides)
+
+    def test_change_guide_is_reachable_from_project_and_coaching_guides(self):
+        with tempfile.TemporaryDirectory() as folder:
+            duck = shutil.copytree(DUCK, Path(folder) / DUCK.name)
+            check_standalone(duck)
+            for name in ("action", "risk", "relationships", "communication", "reflection"):
+                with self.subTest(guide=name):
+                    self.assertIn("](change-management.md", read(duck / "references" / f"{name}.md"))
+
     def test_productivity_indexes(self):
         goals = read(DUCK / "references/user-goals.md")
         practices = read(DUCK / "references/method-crosswalk.md")
@@ -59,6 +77,12 @@ class CatalogTests(unittest.TestCase):
 
 
 class ConversationTests(unittest.TestCase):
+    def test_new_group_needs_contrast_and_key(self):
+        with self.assertRaisesRegex(AssertionError, "Missing or extra contrast"):
+            check_contrasts("1. First", "order are `AB`", 2)
+        with self.assertRaisesRegex(AssertionError, "Incomplete contrast key"):
+            check_contrasts("1. First\n2. Second", "order are `A`", 2)
+
     def test_missing_turn(self):
         with self.assertRaises(AssertionError):
             check_conversations("## A. Test\n1. Start\n3. Skip", "| A | Check |")

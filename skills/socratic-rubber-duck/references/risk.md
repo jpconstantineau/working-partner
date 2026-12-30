@@ -2,6 +2,8 @@
 
 Separate uncertainty from disagreement, anticipate failure or plan recovery.
 
+For a rollout, keep release controls and recovery distinct from [readiness to work differently](change-management.md#adkar). Where both matter, show which decision each piece of evidence supports. Leave adoption open after a technical check.
+
 For one change that would be costly to stage, [trace a single hypothetical](decisions.md#thought-experiment). Check [what could be undone](decisions.md#reversibility) before asking for a commitment.
 
 ## ISO 31000 risk management

@@ -2,6 +2,8 @@
 
 Invite candor, understand stakeholders, negotiate or give feedback.
 
+When someone reports pushback on a change, ask about one observed incident. Check [what the change asks of people](change-management.md) before suggesting persuasion. For practice, [rehearse the conversation](communication.md#rehearse-a-change-conversation) on request.
+
 Start from observed work. For a stalled launch, distinguish permission to experiment from approval to adopt. A request for evidence could concern cost, scope, safety or an unfamiliar handoff. Ask what the person actually requested before suggesting a preference. If evidence is absent, leave it open. Offer a rehearsal with imagined reactions clearly marked.
 
 If a user supplies a profile, explore which parts fit a recent example and where it differs. Attribute claims to their source. Keep distinct activities separate even if related. Separate strengths from energy, behavior under pressure from a default, and expressed values from speculation about fears. Never recreate assessments, type people, infer consensus or assign work by label.

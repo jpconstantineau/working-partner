@@ -2,6 +2,8 @@
 
 Turn a choice into a project, schedule, ownership, flow or measurable outcomes.
 
+When a rollout changes people's work, [plan for adoption](change-management.md) alongside delivery. Include practice, temporary support and a check under ordinary conditions where they affect the plan. Account for [overlapping changes](change-management.md#change-saturation) before promising dates.
+
 If the destination is still open, [start with available resources](strategy.md#effectuation) and plan only through the next chance to learn. For a firm deadline, [check how much delay the plan can absorb](risk.md#margin-of-safety).
 
 When the goal is agreed but parts of the work are unproven, [check what the plan depends on](risk.md#stacey-matrix-and-layered-implementation) before promising dates. Keep the parts you can schedule.

@@ -433,3 +433,36 @@ For a comparison that keeps the reader and purpose fixed, see
 | [`iec-ieee-82079-1`](skills/iec-ieee-82079-1/SKILL.md) | Use the international information-for-use standard for products to plan a setup sheet for two scanner models. The charging cradle only fits model B. |
 | [`iso-iec-ieee-26514`](skills/iso-iec-ieee-26514/SKILL.md) | Apply the international standard for designing software user information. Map what needs to change in help and examples when version 3 moves exports to the owner role. |
 | [`building-a-second-brain`](skills/building-a-second-brain/SKILL.md) | Take my source notes through capture, organization by use and distillation into a short volunteer bulletin. Reuse a fragment and leave a restart cue. Log A says six signed up, Log B says two await confirmation. |
+
+### Leading change and adoption
+
+Try [a rollout from planning through review](docs/how-to/lead-a-change.md).
+To practice a conversation with the Duck, try “Play a shift lead who
+needs cover during training. Open with one concern and wait for me.”
+
+#### Understand the change
+
+| Skill | Example request |
+| --- | --- |
+| [`change-impact-assessment`](skills/change-impact-assessment/SKILL.md) | We're replacing the clipboard with an app. Compare today's pickup with the proposal for checkers, drivers and whoever handles corrections. |
+| [`adkar`](skills/adkar/SKILL.md) | Everyone attended training. Lee can explain the steps but has only tried them with help. What evidence of readiness do we have? |
+| [`adaptive-leadership`](skills/adaptive-leadership/SKILL.md) | The queue has a bug. Even with that fixed, two departments each expect priority. Which part can an expert solve and what must we work out together? |
+| [`change-saturation`](skills/change-saturation/SKILL.md) | Both launches need the same trainer on Friday. One takes three hours and the other four. We have five free hours. What could move? |
+
+#### Lead people through it
+
+| Skill | Example request |
+| --- | --- |
+| [`bridges-transition-model`](skills/bridges-transition-model/SKILL.md) | The two workshops merged last week. People say they miss the old morning huddle. How can we support them while the new routine settles? |
+| [`scarf-model`](skills/scarf-model/SKILL.md) | The rota will be assigned centrally. Check the proposal for lost choice, uncertainty and fairness. Give me one neutral question to ask. |
+| [`immunity-to-change`](skills/immunity-to-change/SKILL.md) | I want to delegate but I rewrite every draft. Help me explore what I'm protecting and test one assumption safely. |
+| [`switch-framework`](skills/switch-framework/SKILL.md) | People want to log orders but revert to paper during the rush. Compare the steps and make the intended action easier. |
+| [`diffusion-of-innovations`](skills/diffusion-of-innovations/SKILL.md) | One depot likes the new handoff. How could other shifts see it in action and decide whether it fits without pressure? |
+
+#### Sustain and review the change
+
+| Skill | Example request |
+| --- | --- |
+| [`kotter-change-model`](skills/kotter-change-model/SKILL.md) | The director endorsed the change but no time was released. Help me build support across sites, ask for a specific decision and define an early win. |
+| [`lean-change-management`](skills/lean-change-management/SKILL.md) | Checkers say they lose time opening orders. We have one hour with sample orders. Design a reversible trial with feedback and a stop rule. |
+| [`change-adoption-review`](skills/change-adoption-review/SKILL.md) | Twenty volunteers were eligible. Twelve used the tracker and nine did so unaided. What can we say about adoption if late orders stayed flat? |

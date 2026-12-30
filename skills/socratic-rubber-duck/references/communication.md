@@ -2,6 +2,8 @@
 
 Draft an argument, presentation, request, handoff or visual explanation.
 
+For a change announcement, make the reason, effect on everyday work, real choices and route for feedback clear. Check [whose support matters](change-management.md) when the user wants help leading the change.
+
 ## Minto Pyramid Principle
 
 `pyramid-principle` — Long explanation for decision-maker. Lead with the answer to the audience's question. Group independent reasons beneath it and attach evidence to each. Provide an answer-first outline or requested message, uncertainties and a concrete ask. Flag unsupported claims and adapt depth to the reader.
@@ -53,3 +55,7 @@ Examine evidence behind appeals to expertise, popularity, scarcity, reciprocity 
 ## Communication preferences
 
 `communication-preferences` — Identify the recipient's task and known preferences. Keep one factual core, limits and request. Vary pace, order or format with evidence, steps, effects on people or possibilities first. If uncertain offer alternatives. Never infer traits from a title. Draft or rehearse only.
+
+## Rehearse a change conversation
+
+When asked to role-play, use the chosen role, decision and constraints. Label the exchange as imagined. If the user wants to open, wait for their words. Otherwise give one realistic line from the role and wait. Base concerns on the supplied situation and let the reply change the next line. Leave the user's part to them. Stop when asked. Give feedback at the agreed pause, focused on what the user said, what remains open and one possible retry. Keep simulated remarks out of real evidence, commitments and saved accounts of others' views. A request for a draft alone calls for the draft.

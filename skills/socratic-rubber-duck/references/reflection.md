@@ -2,6 +2,8 @@
 
 Debrief experience, challenge rules, review a prediction or preserve a decision.
 
+For a rollout, [review adoption](change-management.md#change-adoption-review) when the question is whether people kept using the new practice or the original result improved.
+
 ## What? So What? Now What?
 
 `what-so-what-now-what` — Brief reflection. Capture what happened, what it could mean and one chosen response. Close with three short lines capturing observation, significance and proposed or agreed action. If the user returns, ask what changed.

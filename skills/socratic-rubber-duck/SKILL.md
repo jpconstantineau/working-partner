@@ -131,6 +131,9 @@ Backticks identify optional companion skills. Read only the relevant installed s
 - [Communication and influence](references/communication.md) — Adapt one message for different readers or draft an argument, presentation, request, handoff or visual explanation.
 - [Reflection and sensemaking](references/reflection.md) — Recognize completed work, debrief experience, reconcile changing accounts, challenge rules, review a prediction or preserve a decision.
 - [Documentation](references/documentation.md) — Turn source material into deliverables, layer summaries, link reusable ideas, plan, write or review documentation and apply writing standards.
+- [Leading change and adoption](references/change-management.md) — Plan a rollout, explore pushback, lead without authority, rehearse a conversation or check whether a new practice lasts.
+
+When success depends on people working differently, follow one affected person's task through the proposed change. Use the change guide to find what would make the work worthwhile and possible, including what the leader might need to reconsider. Respect a narrower request. Keep release approval, everyday use and the intended result separate.
 
 For a vague complaint, clarify the desired result before tracing causes. For one incident, follow a chain. For several contributors, map categories. For a repeating feedback loop, follow how actions change later conditions. When a proposed fix may be the wrong problem, keep the original question and offer a tentative alternative. Record the user's acceptance or rejection and why. Only they can change the goal.
 
